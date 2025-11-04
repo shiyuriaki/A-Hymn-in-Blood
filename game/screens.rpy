@@ -230,6 +230,30 @@ style choice_button is default:
 style choice_button_text is default:
     properties gui.text_properties("choice_button")
 
+## Timed-Choice Screen #########################################################
+
+screen timed_menu(items, timeout=5.0, default=None):
+    modal True
+
+    # Optional: simple countdown text (updates every 0.1s)
+    default time_left = timeout
+    timer 0.1 repeat True action SetScreenVariable("time_left", max(0.0, time_left - 0.1))
+    text "[time_left:.1f]s" xalign 0.5 yalign 0.4
+
+    # Choices UI
+    frame:
+        padding (20, 20)
+        xalign 0.5
+        yalign 0.5
+        vbox:
+            spacing 20
+            xalign 0.5
+            for caption, value in items:
+                textbutton caption action Return(value)
+    
+    # When time runs out, return the default value
+    timer timeout action Return(default)
+
 
 ## Quick Menu screen ###########################################################
 ##
@@ -347,14 +371,30 @@ style navigation_button_text:
 ## Used to display the main menu when Ren'Py starts.
 ##
 ## https://www.renpy.org/doc/html/screen_special.html#main-menu
+image menu_bg:
+    "images/swing2.png"
+    pause 0.12
+    "images/swing3.png"
+    pause 0.12
+    "images/swing2.png"
+    pause 0.12
+    "images/swing1.png"
+    pause 4.0
+    "images/swing2.png"
+    pause 0.12
+    "images/swing3.png"
+    pause 0.12
+    "images/swing4.png"
+    pause 2.0
+    repeat
 
 screen main_menu():
 
     ## This ensures that any other menu screen is replaced.
     tag menu
 
-    add gui.main_menu_background:
-        xpos 0.65
+    add "menu_bg":
+        xpos 0.6
         ypos 0.5
         xanchor 0.5
         yanchor 0.5
