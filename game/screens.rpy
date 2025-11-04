@@ -353,7 +353,11 @@ screen main_menu():
     ## This ensures that any other menu screen is replaced.
     tag menu
 
-    add gui.main_menu_background
+    add gui.main_menu_background:
+        xpos 0.65
+        ypos 0.5
+        xanchor 0.5
+        yanchor 0.5
 
     ## This empty frame darkens the main menu.
     frame:
