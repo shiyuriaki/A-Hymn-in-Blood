@@ -4,9 +4,9 @@ Setting up is kinda weird... Here's how to set up Github in Ren'Py
 ---
 ### Requirements
 - Ren'Py
-- Github
+- Github Desktop Software
 ---
-1. Clone repo
+1. Clone repo (using Desktop software)
 2. It will be under your Github folder
 3. Move YuriGame folder to Ren'Py folder (where all the project folders are)
 4. If the folder does not have a `.git` folder...
