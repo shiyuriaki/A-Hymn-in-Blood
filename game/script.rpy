@@ -1,78 +1,65 @@
 ﻿# SCRIPT OF THE GAME GOES IN THIS FILE ##################################
 
-# The script of the game goes in this file.
-
-# Declare characters used by this game. The color argument colorizes the
-# name of the character.
 # CHARACTERS ############################################################
 
-define e = Character("Eileen")
+define h = Character("Hero")
+define v = Character("Voice")
 
 # IMAGES ################################################################
 
 image dialogue1 = "images/dialogue1.jpg"
 image deadending1 = "images/hang1.png"
 
+#########################################################################
 # GAME STATES HERE ######################################################
 label start:
+    default looping = 0
+    stop music fadeout 1.0
+    scene black with fade
 
-    # Show a background. This uses a placeholder by default, but you can
-    # add a file (named either "bg room.png" or "bg room.jpg") to the
-    # images directory to show it.
-
-    scene black
-
-    # This shows a character sprite. A placeholder is used, but you can
-    # replace it by adding a file named "eileen happy.png" to the images
-    # directory.
-
-    # These display lines of dialogue.
-
-    "GAME START"
+    play music ""
+    "-- GAME START"
     "Game starts with a map of the world."
+    
+    ## Transition to HERO - Appointment Ceremony
+    "Accept the Goddess's appointment of you as the HERO to slay the VAMPIRE."
 
-    "Accept the Goddess' appointment of you as the hero to slay the Vampire."
+    ## HERO traverses through the forest and arrives before the castle wall
+    label loopingpoint:
+        "A voice inside HERO's head is introduced."
+        "Voice encourages her to enter the castle and kill the VAMPIRE."
 
-    menu s1_choice1:
-        "excitedly nods & recklessly barge into the castle doors":
-            jump deathending
-            "death ending"
+        $ loop1_choices_1 = []
+        menu loop1_choice_1:
+            set loop1_choices_1
+            "Excitedly nods and barges in":
+                "Excitedly nods and recklessly barges into the castle doors, causing damage and noise."
+                jump death_ending_1 # deathendings.rpy
 
-        "gaze and carefully enter the castle":
-            jump dialogue
+            "Solemnly gazes and steadily opens the entrance":
+                "Solemnly gazes at the castle entrance and carefully goes in without making a single noise."
+                jump loop1_enterhallway # enterhallway.rpy
 
-    label deathending:
-        show deadending1 at truecenter
-        with fade 
+            "Hesitates because it's rude to barge in":
+                "Hesitates and scratches head because I have been raised right and it's rude to barge into people's homes, even if it's a vampire."
+                jump loop1_choice1_response1
 
-        "You see the vampire hung..."
+            "Shivers and scared to face the vampire":
+                "Shivers and takes a step back."
+                "The reality of having to slay a vampire finally settling in..."
+                jump loop1_choice1_response1
 
-        $ choice = renpy.call_screen(
-            "timed_menu",
-            items=[("Kill", "kill"), ("\"Why's the Vampire on the ceiling?\"", "think")],
-            timeout=3.0,          # seconds before auto-pick
-        )
+            "Wait.. this happened before" if looping > 0:
+                "Voice questions. No, you just got appointed as the Hero."
+                jump loop1_choice_1
 
-        if choice == "kill":
-            jump killending
-        elif choice == "think":
-            jump deadending
-        else:
-            jump deadending            
+        label loop1_choice1_response1:
+            "Voice whispers:"
+            v "You are the hero chosen to save the world."
+            v "If the vampire is not killed, then your village, everyone you care about will die!"
+            v "So step forward and kill the vampire!"
 
-    label killending:
-        "You kill the vampire..."
-        "YOU DIE.."
-        return
-
-    label deadending:
-        "VAMPIRE KILLS YOU"
-        "YOU DIE..."
-        return
-
-    label dialogue:
-        show dialogue1 at truecenter
-        with fade
-    # This ends the game.
+            "Hero straightens her back and carefully enters the castle"
+            jump loop1_enterhallway
 
     return
