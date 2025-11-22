@@ -42,37 +42,37 @@ label start:
     
     c "Good. May the goddess be with you."
 
-        $ loop1_choices_1 = []
-        menu loop1_choice_1:
-            set loop1_choices_1
-            "Excitedly nods and barges in":
-                "Excitedly nods and recklessly barges into the castle doors, causing damage and noise."
-                jump death_ending_1 # deathendings.rpy
+    $ loop1_choices_1 = []
+    menu loop1_choice_1:
+        set loop1_choices_1
+        "Excitedly nods and barges in":
+            "Excitedly nods and recklessly barges into the castle doors, causing damage and noise."
+            jump death_ending_1 # deathendings.rpy
 
-            "Solemnly gazes and steadily opens the entrance":
-                "Solemnly gazes at the castle entrance and carefully goes in without making a single noise."
-                jump loop1_enterhallway # enterhallway.rpy
+        "Solemnly gazes and steadily opens the entrance":
+            "Solemnly gazes at the castle entrance and carefully goes in without making a single noise."
+            jump loop1_enterhallway # enterhallway.rpy
 
-            "Hesitates because it's rude to barge in":
-                "Hesitates and scratches head because I have been raised right and it's rude to barge into people's homes, even if it's a vampire."
-                jump loop1_choice1_response1
+        "Hesitates because it's rude to barge in":
+            "Hesitates and scratches head because I have been raised right and it's rude to barge into people's homes, even if it's a vampire."
+            jump loop1_choice1_response1
 
-            "Shivers and scared to face the vampire":
-                "Shivers and takes a step back."
-                "The reality of having to slay a vampire finally settling in..."
-                jump loop1_choice1_response1
+        "Shivers and scared to face the vampire":
+            "Shivers and takes a step back."
+            "The reality of having to slay a vampire finally settling in..."
+            jump loop1_choice1_response1
 
-            "Wait.. this happened before" if looping > 0:
-                "Voice questions. No, you just got appointed as the Hero."
-                jump loop1_choice_1
+        "Wait.. this happened before" if looping > 0:
+            "Voice questions. No, you just got appointed as the Hero."
+            jump loop1_choice_1
 
-        label loop1_choice1_response1:
-            "Voice whispers:"
-            v "You are the hero chosen to save the world."
-            v "If the vampire is not killed, then your village, everyone you care about will die!"
-            v "So step forward and kill the vampire!"
+    label loop1_choice1_response1:
+        "Voice whispers:"
+        v "You are the hero chosen to save the world."
+        v "If the vampire is not killed, then your village, everyone you care about will die!"
+        v "So step forward and kill the vampire!"
 
-            "Hero straightens her back and carefully enters the castle"
-            jump loop1_enterhallway
+        "Hero straightens her back and carefully enters the castle"
+        jump loop1_enterhallway
 
     return
