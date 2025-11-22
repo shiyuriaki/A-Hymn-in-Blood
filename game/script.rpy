@@ -6,7 +6,11 @@
 # name of the character.
 # CHARACTERS ############################################################
 
-define e = Character("Eileen")
+define l = Character("Litch")
+define h = Character("Hero")
+define v = Character("Voice")
+define c = Character("Chief")
+
 
 # IMAGES ################################################################
 
@@ -20,18 +24,23 @@ label start:
     # add a file (named either "bg room.png" or "bg room.jpg") to the
     # images directory to show it.
 
-    scene black
-
-    # This shows a character sprite. A placeholder is used, but you can
-    # replace it by adding a file named "eileen happy.png" to the images
-    # directory.
+    scene black #this should be a map of the world
 
     # These display lines of dialogue.
 
-    "GAME START"
-    "Game starts with a map of the world."
+    "Once upon a time, there existed a village found in utopia. It was a land blessed by the sun where the people were happy and prosperous."
 
-    "Accept the Goddess' appointment of you as the hero to slay the Vampire."
+    "But there is a tradition in this village that once every century, a hero must be chosen to go conquer a great evil for the safety of the village's prosperity."
+
+    scene yellow with fade #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief
+
+    c "MC, you have been chosen by the Goddess as the hero who will save this world from descruction. Here's the holy sword that can purify even the most evil of beings."
+
+    c "Do you swear on your life to accept this duty and eradicate the evil that threatens our village?"
+
+    h "Yes chief, I swear on my life and the goddess's honor that I will complete this task. I won't let you down."
+    
+    c "Good. May the goddess be with you."
 
     menu s1_choice1:
         "excitedly nods & recklessly barge into the castle doors":
