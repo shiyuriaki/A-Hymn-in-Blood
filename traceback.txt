@@ -1,76 +1,23 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "game/script.rpy", line 50, in script
-    $ choice = renpy.call_screen(
-  File "game/script.rpy", line 50, in <module>
-    $ choice = renpy.call_screen(
-  File "game/screens.rpy", line 235, in execute
-    screen timed_menu(items, timeout=5.0, default=None):
-  File "game/screens.rpy", line 235, in execute
-    screen timed_menu(items, timeout=5.0, default=None):
-  File "game/screens.rpy", line 244, in execute
-    frame:
-  File "game/screens.rpy", line 246, in execute
-    vbox:
-  File "game/screens.rpy", line 248, in execute
-    for i in items:
-  File "game/screens.rpy", line 249, in execute
-    textbutton i.caption action i.action
-  File "game/screens.rpy", line 249, in <module>
-    textbutton i.caption action i.action
-AttributeError: 'tuple' object has no attribute 'caption'
+  File "game/script.rpy", line 40, in script
+    jump loop1_enterhallway
+renpy.script.LabelNotFound: could not find label 'loop1_enterhallway'.
 
 -- Full Traceback ------------------------------------------------------------
 
-Full traceback:
-  File "game/script.rpy", line 50, in script
-    $ choice = renpy.call_screen(
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\ast.py", line 821, in execute
-    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\python.py", line 1178, in py_exec_bytecode
-    exec(bytecode, globals, locals)
-  File "game/script.rpy", line 50, in <module>
-    $ choice = renpy.call_screen(
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\exports\statementexports.py", line 345, in call_screen
-    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\ui.py", line 301, in interact
-    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\display\core.py", line 2215, in interact
-    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\display\core.py", line 2745, in interact_core
-    root_widget.visit_all(lambda d : d.per_interact())
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\display\displayable.py", line 434, in visit_all
-    d.visit_all(callback, seen)
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\display\displayable.py", line 434, in visit_all
-    d.visit_all(callback, seen)
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\display\displayable.py", line 434, in visit_all
-    d.visit_all(callback, seen)
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\display\screen.py", line 480, in visit_all
-    callback(self)
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\display\core.py", line 2745, in <lambda>
-    root_widget.visit_all(lambda d : d.per_interact())
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\display\screen.py", line 491, in per_interact
-    self.update()
-  File "C:\Users\annag\OneDrive\Desktop\Ren'Py\renpy-8.3.2-sdk\renpy\display\screen.py", line 697, in update
-    self.screen.function(**self.scope)
-  File "game/screens.rpy", line 235, in execute
-    screen timed_menu(items, timeout=5.0, default=None):
-  File "game/screens.rpy", line 235, in execute
-    screen timed_menu(items, timeout=5.0, default=None):
-  File "game/screens.rpy", line 244, in execute
-    frame:
-  File "game/screens.rpy", line 246, in execute
-    vbox:
-  File "game/screens.rpy", line 248, in execute
-    for i in items:
-  File "game/screens.rpy", line 249, in execute
-    textbutton i.caption action i.action
-  File "game/screens.rpy", line 249, in <module>
-    textbutton i.caption action i.action
-AttributeError: 'tuple' object has no attribute 'caption'
+Traceback (most recent call last):
+  File "game/script.rpy", line 40, in script
+    jump loop1_enterhallway
+  File "renpy/ast.py", line 1928, in execute
+    rv = renpy.game.script.lookup(target)
+         ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "renpy/script.py", line 1161, in lookup
+    raise LabelNotFound(original)
+renpy.script.LabelNotFound: could not find label 'loop1_enterhallway'.
 
-Windows-10-10.0.26100 AMD64
-Ren'Py 8.3.2.24090902
-YuriGame 1.0
-Mon Nov  3 21:06:32 2025
+Windows-11-10.0.26100-SP0 AMD64
+Ren'Py 8.4.1.25072401
+AHymninBlood 1.0
+Wed Nov  5 18:57:39 2025
