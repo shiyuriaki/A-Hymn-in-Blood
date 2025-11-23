@@ -12,7 +12,14 @@
 ##
 ## The _() surrounding the string marks it as eligible for translation.
 
+define config.screen_width = 1920
+define config.screen_width = 1080
+
+init python:
+    gui.init(1920, 1080)
+
 define config.name = _("AHymninBlood")
+define gui.window_title = _("A Hymn In Blood")
 
 
 ## Determines if the title given above is shown on the main menu screen. Set
