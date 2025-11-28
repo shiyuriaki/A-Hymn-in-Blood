@@ -126,6 +126,8 @@ label start:
                         return
 
     label loopingpoint:
+        stop sound
+        hide screen overload_sequence
         scene bg door with fade
         $ loop1_choices_1 = []
         menu loop1_choice_1:

@@ -34,12 +34,19 @@ label forest_adv:
             window show
             h "Ugh what is this noise"
 
-            g "Remember, don't stop ^v^"
+            g "Remember, don't stop walking ^v^"
+
+            h "Right, I have to focus on my mission."
+
+            h "Sorry, I don't have time to help you guys"
+            jump forest_ending
 
         "Stop walking and turn around":
             stop sound
             window show
             h "What is going on?"
+
+            hide screen overload_sequence
 
             scene bg blood
 
@@ -51,7 +58,15 @@ label forest_adv:
 
         "Keep walking":
             window show
-            "good"
+            g "Good. Keep walking"
+            jump forest_ending
+
+label forest_ending:
+    show bg forest at fp_step_zoom(1.0, 1.25, 2.1), fp_step_bob
+    play sound "audio/footsteps_in_forest.wav"
+    h "I can finally see the end of this forest now"
+    jump loopingpoint
+
 
 
 

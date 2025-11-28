@@ -1,34 +1,34 @@
-2025-11-28 10:51:33 UTC
+2025-11-28 11:20:31 UTC
 Windows-11-10.0.26200-SP0
 Ren'Py 8.4.1.25072401
 
-Early init took 206 ms
-Loading error handling took 135 ms
-Loading script took 1259 ms
-Loading save slot metadata took 190 ms
+Early init took 177 ms
+Loading error handling took 100 ms
+Loading script took 1068 ms
+Loading save slot metadata took 210 ms
 Loading persistent took 0 ms
-Running init code took 285 ms
-Loading analysis data took 12 ms
-Analyze and compile ATL took 5 ms
-Reloading save slot metadata took 99 ms
+Running init code took 278 ms
+Loading analysis data took 24 ms
+Analyze and compile ATL took 11 ms
+Reloading save slot metadata took 104 ms
 Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
-Dump and make backups took 206 ms
+Dump and make backups took 226 ms
 Cleaning cache took 0 ms
 Making clean stores took 1 ms
-Initial gc took 119 ms
+Initial gc took 116 ms
 DPI scale factor: 1.250000
 nvdrs: Loaded, about to disable thread optimizations.
 nvdrs: b"Couldn't load nvlib." (can be ignored)
-Creating interface object took 40 ms
-Init translation took 1 ms
+Creating interface object took 37 ms
+Init translation took 0 ms
 Cleaning stores took 1 ms
-Load screen analysis took 4 ms
-Analyze screens took 43 ms
-Save screen analysis took 55 ms
-Save pyanalysis took 1 ms
-Save bytecode took 104 ms
-Running _start took 3 ms
-Interface start took 1993 ms
+Load screen analysis took 2 ms
+Analyze screens took 33 ms
+Save screen analysis took 40 ms
+Save pyanalysis took 0 ms
+Save bytecode took 86 ms
+Running _start took 4 ms
+Interface start took 1920 ms
 
 Initializing gl2 renderer:
 primary display bounds: (0, 0, 1920, 1080)
@@ -41,6 +41,10 @@ Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 25
 Screen sizes: virtual=(1920, 1080) physical=(1920, 1080) drawable=(1920, 1080)
 Maximum texture size: 4096x4096
 Cleaning stores took 0 ms
-Load screen analysis took 41 ms
-Analyze screens took 0 ms
+Load screen analysis took 75 ms
+Analyze screens took 2 ms
+Running _start took 5 ms
+Cleaning stores took 0 ms
+Load screen analysis took 36 ms
+Analyze screens took 1 ms
 Running _start took 3 ms
