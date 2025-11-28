@@ -1,28 +1,46 @@
-2025-11-22 01:27:02 UTC
+2025-11-28 10:51:33 UTC
 Windows-11-10.0.26200-SP0
 Ren'Py 8.4.1.25072401
 
-Early init took 155 ms
-Loading error handling took 141 ms
-Loading script took 954 ms
-Loading save slot metadata took 261 ms
+Early init took 206 ms
+Loading error handling took 135 ms
+Loading script took 1259 ms
+Loading save slot metadata took 190 ms
 Loading persistent took 0 ms
-
-File "game/script.rpy", line 45: Line is indented, but the preceding say statement statement does not expect a block. Please check this line's indentation. You may have forgotten a colon (:).
-    $ loop1_choices_1 = []
-    ^
+Running init code took 285 ms
+Loading analysis data took 12 ms
+Analyze and compile ATL took 5 ms
+Reloading save slot metadata took 99 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 206 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 119 ms
 DPI scale factor: 1.250000
 nvdrs: Loaded, about to disable thread optimizations.
 nvdrs: b"Couldn't load nvlib." (can be ignored)
-Interface start took 1510 ms
+Creating interface object took 40 ms
+Init translation took 1 ms
+Cleaning stores took 1 ms
+Load screen analysis took 4 ms
+Analyze screens took 43 ms
+Save screen analysis took 55 ms
+Save pyanalysis took 1 ms
+Save bytecode took 104 ms
+Running _start took 3 ms
+Interface start took 1993 ms
 
 Initializing gl2 renderer:
 primary display bounds: (0, 0, 1920, 1080)
 swap interval: 1 frames
-Windowed mode.
+Fullscreen mode.
 Vendor: 'Intel'
 Renderer: 'Intel(R) Iris(R) Xe Graphics'
 Version: '4.6.0 - Build 32.0.101.5542'
 Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
-Screen sizes: virtual=(1920, 1080) physical=(1720, 968) drawable=(1720, 968)
+Screen sizes: virtual=(1920, 1080) physical=(1920, 1080) drawable=(1920, 1080)
 Maximum texture size: 4096x4096
+Cleaning stores took 0 ms
+Load screen analysis took 41 ms
+Analyze screens took 0 ms
+Running _start took 3 ms
