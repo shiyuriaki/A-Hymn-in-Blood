@@ -100,6 +100,11 @@ screen say(who, what):
 
     window:
         id "window"
+        background Frame("gui/overlay/textbox.png")
+        xalign 0.5
+        yalign 0.9
+
+        has vbox
 
         if who is not None:
 
@@ -1654,3 +1659,59 @@ style slider_vbox:
 style slider_slider:
     variant "small"
     xsize 900
+
+screen overload_sequence():
+    zorder 200
+    modal False
+
+    # flags for each word instance (some repeat)
+    default w1 = False
+    default w2 = False
+    default w3 = False
+    default w4 = False
+    default w5 = False
+    default w6 = False
+    default w7 = False
+    default w8 = False
+    default w9 = False
+    default w10 = False
+    default w11 = False
+
+    # show each word when its flag turns True
+    if w1:
+        text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#ff5555}NO{/color}{/size}" at overload_word((0.20, 0.20))
+    if w2:
+        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ffffff}HELP ME{/color}{/size}" at overload_word((0.75, 0.20))
+    if w3:
+        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ff9999}I'M DYING{/color}{/size}" at overload_word((0.40, 0.15))
+    if w4:
+        text "{font=fonts/Splash-Regular.ttf}{size=65}{color=#ffdddd}PLEASE{/color}{/size}" at overload_word((0.15, 0.65))
+    if w5:
+        text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#ff4444}STOP{/color}{/size}" at overload_word((0.90, 0.90))
+    if w6:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}AHHHH{/color}{/size}" at overload_word((0.50, 0.60))
+    if w7:
+        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ffbbbb}CAN'T{/color}{/size}" at overload_word((0.40, 0.70))
+
+    # REPEATS (same words again in new spots)
+    if w8:
+        text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#ff5555}NO{/color}{/size}" at overload_word((0.05, 0.45))
+    if w9:
+        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ffffff}HELP ME{/color}{/size}" at overload_word((0.90, 0.50))
+    if w10:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff4444}STOP{/color}{/size}" at overload_word((0.20, 0.80))
+    if w11:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff4444}PLEASE{/color}{/size}" at overload_word((0.70, 0.80))
+
+    # turn flags on one by one (adjust timing as you like)
+    timer 0.1  action SetScreenVariable("w1", True)
+    timer 0.2  action SetScreenVariable("w2", True)
+    timer 0.3  action SetScreenVariable("w3", True)
+    timer 0.4  action SetScreenVariable("w4", True)
+    timer 0.5  action SetScreenVariable("w5", True)
+    timer 0.6  action SetScreenVariable("w6", True)
+    timer 0.7  action SetScreenVariable("w7", True)
+    timer 0.8  action SetScreenVariable("w8", True)
+    timer 0.9  action SetScreenVariable("w9", True)
+    timer 1.0  action SetScreenVariable("w10", True)
+    timer 1.1  action SetScreenVariable("w11", True)

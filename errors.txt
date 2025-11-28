@@ -2,11 +2,9 @@
 errors listed below, and try again.
 
 
-The label forest is defined twice, at File "game/forest.rpy", line 1:
-label forest:
-and File "game/script.rpy", line 66:
-    label forest:
-
+File "game/forest.rpy", line 30: expected end of line.
+    pause sound "audio/footsteps_in_forest.wav"
+                ^
 
 Ren'Py Version: Ren'Py 8.4.1.25072401
-Thu Nov 27 21:43:55 2025
+Fri Nov 28 02:27:31 2025
