@@ -2,9 +2,11 @@
 errors listed below, and try again.
 
 
-File "game/script.rpy", line 45: Line is indented, but the preceding say statement statement does not expect a block. Please check this line's indentation. You may have forgotten a colon (:).
-    $ loop1_choices_1 = []
-    ^
+The label forest is defined twice, at File "game/forest.rpy", line 1:
+label forest:
+and File "game/script.rpy", line 66:
+    label forest:
+
 
 Ren'Py Version: Ren'Py 8.4.1.25072401
-Fri Nov 21 17:27:04 2025
+Thu Nov 27 21:43:55 2025

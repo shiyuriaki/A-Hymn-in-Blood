@@ -103,6 +103,17 @@ define gui.textbox_height = 278
 ## center, and 1.0 is the bottom.
 define gui.textbox_yalign = 1.0
 
+## The height of the textbox containing dialogue.
+define gui.textbox_height = 278
+
+## The placement of the textbox vertically on the screen. 0.0 is the top, 0.5 is
+## center, and 1.0 is the bottom.
+define gui.textbox_yalign = 1.0
+
+## The background image used for the textbox.
+define gui.window_background = Frame("gui/overlay/textbox.png", 40, 40)
+
+
 
 ## The placement of the speaking character's name, relative to the textbox.
 ## These can be a whole number of pixels from the left or top, or 0.5 to center.
