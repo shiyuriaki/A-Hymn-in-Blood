@@ -96,24 +96,33 @@ style frame:
 ## https://www.renpy.org/doc/html/screen_special.html#say
 
 screen say(who, what):
-    style_prefix "say"
 
+    # NAMEBOX
+    if who is not None:
+        frame:
+            background Frame("gui/overlay/namebox.png", 30, 30)
+            xalign 0.2
+            ypos 0.6
+            xsize 500
+            padding (40, 20)
+
+            text who id "who":
+                size 35
+                color "#100101"
+                xalign 0.5
+
+    # TEXTBOX
     window:
         id "window"
-        background Frame("gui/overlay/textbox.png")
+        background Frame("gui/overlay/textbox.png", 40, 40)
         xalign 0.5
         yalign 0.9
-
-        has vbox
-
-        if who is not None:
-
-            window:
-                id "namebox"
-                style "namebox"
-                text who id "who"
+        padding (15, 25, 60, 35)   # ← LEFT, TOP, RIGHT, BOTTOM padding
 
         text what id "what"
+
+                
+               
 
 
     ## If there's a side image, display it above the text. Do not display on the
@@ -1676,42 +1685,118 @@ screen overload_sequence():
     default w9 = False
     default w10 = False
     default w11 = False
+    default w12 = False
+    default w13 = False
+    default w14 = False
+    default w15 = False
+    default w16 = False
+    default w17 = False
+    default w18 = False
+    default w19 = False
+    default w20 = False
+    default w21 = False
+    default w22 = False
+    default w23 = False
+    default w24 = False
+    default w25 = False
+    default w26 = False
+    default w27 = False
+    default w28 = False
+    default w29 = False
+    default w30 = False
 
     # show each word when its flag turns True
     if w1:
-        text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#ff5555}NO{/color}{/size}" at overload_word((0.20, 0.20))
+        text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#ff0000}NO{/color}{/size}" at overload_word((0.20, 0.20))
     if w2:
-        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ffffff}HELP ME{/color}{/size}" at overload_word((0.75, 0.20))
+        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ff0000}HELP ME{/color}{/size}" at overload_word((0.75, 0.20))
     if w3:
-        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ff9999}I'M DYING{/color}{/size}" at overload_word((0.40, 0.15))
+        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ff0000}I'M DYING{/color}{/size}" at overload_word((0.40, 0.15))
     if w4:
-        text "{font=fonts/Splash-Regular.ttf}{size=65}{color=#ffdddd}PLEASE{/color}{/size}" at overload_word((0.15, 0.65))
+        text "{font=fonts/Splash-Regular.ttf}{size=65}{color=#ff0000}PLEASE{/color}{/size}" at overload_word((0.15, 0.35))
     if w5:
-        text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#ff4444}STOP{/color}{/size}" at overload_word((0.90, 0.90))
+        text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#ff0000}STOP{/color}{/size}" at overload_word((0.90, 0.60))
     if w6:
         text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}AHHHH{/color}{/size}" at overload_word((0.50, 0.60))
     if w7:
-        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ffbbbb}CAN'T{/color}{/size}" at overload_word((0.40, 0.70))
+        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ff0000}CAN'T{/color}{/size}" at overload_word((0.40, 0.60))
 
     # REPEATS (same words again in new spots)
     if w8:
-        text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#ff5555}NO{/color}{/size}" at overload_word((0.05, 0.45))
+        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ff0000}NO{/color}{/size}" at overload_word((0.05, 0.45))
     if w9:
-        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ffffff}HELP ME{/color}{/size}" at overload_word((0.90, 0.50))
+        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ff0000}HELP ME{/color}{/size}" at overload_word((0.40, 0.50))
     if w10:
-        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff4444}STOP{/color}{/size}" at overload_word((0.20, 0.80))
+        text "{font=fonts/Splash-Regular.ttf}{size=45}{color=#ff0000}STOP{/color}{/size}" at overload_word((0.20, 0.40))
     if w11:
-        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff4444}PLEASE{/color}{/size}" at overload_word((0.70, 0.80))
+        text "{font=fonts/Splash-Regular.ttf}{size=32}{color=#ff0000}PLEASE{/color}{/size}" at overload_word((0.27, 0.30))
+    if w12:
+        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ff0000}I'M DRYING{/color}{/size}" at overload_word((0.30, 0.20))
+    if w13:
+        text "{font=fonts/Splash-Regular.ttf}{size=73}{color=#ff0000}PLEASE HELP ME{/color}{/size}" at overload_word((0.50, 0.45))
+    if w14:
+        text "{font=fonts/Splash-Regular.ttf}{size=43}{color=#ff0000}AHHH{/color}{/size}" at overload_word((0.35, 0.10))
+    if w15:
+        text "{font=fonts/Splash-Regular.ttf}{size=57}{color=#ff0000}I'M BEGGING YOU{/color}{/size}" at overload_word((0.45, 0.35))
+    if w16:
+        text "{font=fonts/Splash-Regular.ttf}{size=34}{color=#ff0000}WAAAA{/color}{/size}" at overload_word((0.14, 0.28))
+    if w17:
+        text "{font=fonts/Splash-Regular.ttf}{size=58}{color=#ff0000}NOOOO{/color}{/size}" at overload_word((0.35, 0.39))
+    if w18:
+        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ff0000}PLEASE{/color}{/size}" at overload_word((0.45, 0.48))
+    if w19:
+        text "{font=fonts/Splash-Regular.ttf}{size=78}{color=#ff0000}STOP{/color}{/size}" at overload_word((0.13, 0.50))
+    if w20:
+        text "{font=fonts/Splash-Regular.ttf}{size=59}{color=#ff0000}HELP{/color}{/size}" at overload_word((0.55, 0.40))
+    if w21:
+        text "{font=fonts/Splash-Regular.ttf}{size=89}{color=#ff0000}IT HURTS{/color}{/size}" at overload_word((0.45, 0.20))
+    if w22:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}IT HURTS SO MUCH{/color}{/size}" at overload_word((0.34, 0.40))
+    if w23:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}HELP MEEEE{/color}{/size}" at overload_word((0.95, 0.20))
+    if w24:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}PLEASE{/color}{/size}" at overload_word((0.45, 0.48))
+    if w25:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}NOOO{/color}{/size}" at overload_word((0.90, 0.18))
+    if w26:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}AHHH{/color}{/size}" at overload_word((0.70, 0.20))
+    if w27:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}CAN'T{/color}{/size}" at overload_word((0.85, 0.10))
+    if w28:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}NO{/color}{/size}" at overload_word((0.60, 0.30))
+    if w29:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}NO{/color}{/size}" at overload_word((0.850, 0.40))
+    if w30:
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}NOOOO{/color}{/size}" at overload_word((0.70, 0.50))
 
     # turn flags on one by one (adjust timing as you like)
     timer 0.1  action SetScreenVariable("w1", True)
-    timer 0.2  action SetScreenVariable("w2", True)
-    timer 0.3  action SetScreenVariable("w3", True)
-    timer 0.4  action SetScreenVariable("w4", True)
-    timer 0.5  action SetScreenVariable("w5", True)
-    timer 0.6  action SetScreenVariable("w6", True)
-    timer 0.7  action SetScreenVariable("w7", True)
-    timer 0.8  action SetScreenVariable("w8", True)
-    timer 0.9  action SetScreenVariable("w9", True)
-    timer 1.0  action SetScreenVariable("w10", True)
-    timer 1.1  action SetScreenVariable("w11", True)
+    timer 0.3  action SetScreenVariable("w2", True)
+    timer 0.5  action SetScreenVariable("w3", True)
+    timer 0.7  action SetScreenVariable("w4", True)
+    timer 0.9  action SetScreenVariable("w5", True)
+    timer 1.0  action SetScreenVariable("w6", True)
+    timer 1.2  action SetScreenVariable("w7", True)
+    timer 1.3  action SetScreenVariable("w8", True)
+    timer 1.7  action SetScreenVariable("w9", True)
+    timer 1.9  action SetScreenVariable("w10", True)
+    timer 2.2  action SetScreenVariable("w11", True)
+    timer 2.5  action SetScreenVariable("w12", True)
+    timer 2.7  action SetScreenVariable("w13", True)
+    timer 2.9  action SetScreenVariable("w14", True)
+    timer 3.2  action SetScreenVariable("w15", True)
+    timer 3.5  action SetScreenVariable("w16", True)
+    timer 3.7  action SetScreenVariable("w17", True)
+    timer 4.0  action SetScreenVariable("w18", True)
+    timer 4.1  action SetScreenVariable("w19", True)
+    timer 4.3  action SetScreenVariable("w20", True)
+    timer 4.5  action SetScreenVariable("w21", True)
+    timer 4.8  action SetScreenVariable("w22", True)
+    timer 5.1  action SetScreenVariable("w23", True)
+    timer 5.3  action SetScreenVariable("w24", True)
+    timer 5.6  action SetScreenVariable("w25", True)
+    timer 5.8  action SetScreenVariable("w26", True)
+    timer 6.1  action SetScreenVariable("w27", True)
+    timer 6.3  action SetScreenVariable("w28", True)
+    timer 6.5  action SetScreenVariable("w29", True)
+    timer 6.6  action SetScreenVariable("w30", True)

@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/forest.rpy", line 30: expected end of line.
-    pause sound "audio/footsteps_in_forest.wav"
-                ^
+File "game/screens.rpy", line 130: keyword argument 'xalign' is incompatible with 'xpos'.
+    xalign 0.0
+          ^
 
 Ren'Py Version: Ren'Py 8.4.1.25072401
-Fri Nov 28 02:27:31 2025
+Fri Nov 28 16:05:39 2025

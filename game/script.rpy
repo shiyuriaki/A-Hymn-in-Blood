@@ -129,6 +129,11 @@ label start:
         stop sound
         hide screen overload_sequence
         scene bg door with fade
+        h "Finally, I'm at the castle"
+
+        h "This was lowkey a pretty long journey here"
+
+        g "Then, go in and quickly slay the beast. You will be free after that ^v^"
         $ loop1_choices_1 = []
         menu loop1_choice_1:
             set loop1_choices_1
