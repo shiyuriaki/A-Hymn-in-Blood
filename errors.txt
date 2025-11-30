@@ -2,9 +2,13 @@
 errors listed below, and try again.
 
 
-File "game/screens.rpy", line 130: keyword argument 'xalign' is incompatible with 'xpos'.
-    xalign 0.0
-          ^
+File "game/enterhallway.rpy", line 128: end of line expected.
+    jump draw sword
+              ^
+
+File "game/enterhallway.rpy", line 147: end of line expected.
+    jump draw sword
+              ^
 
 Ren'Py Version: Ren'Py 8.4.1.25072401
-Fri Nov 28 16:05:39 2025
+Sat Nov 29 23:09:15 2025

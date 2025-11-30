@@ -102,7 +102,7 @@ screen say(who, what):
         frame:
             background Frame("gui/overlay/namebox.png", 30, 30)
             xalign 0.2
-            ypos 0.6
+            ypos 0.64
             xsize 500
             padding (40, 20)
 
@@ -114,10 +114,10 @@ screen say(who, what):
     # TEXTBOX
     window:
         id "window"
-        background Frame("gui/overlay/textbox.png", 40, 40)
+        background Frame("gui/overlay/textbox.png", 20, 20)
         xalign 0.5
-        yalign 0.9
-        padding (15, 25, 60, 35)   # ← LEFT, TOP, RIGHT, BOTTOM padding
+        yalign 0.95
+        padding (15, 25, 60, 20)   # ← LEFT, TOP, RIGHT, BOTTOM padding
 
         text what id "what"
 
@@ -386,32 +386,14 @@ style navigation_button_text:
 ##
 ## https://www.renpy.org/doc/html/screen_special.html#main-menu
 image menu_bg:
-    "images/swing2.png"
-    pause 0.12
-    "images/swing3.png"
-    pause 0.12
-    "images/swing2.png"
-    pause 0.12
-    "images/swing1.png"
-    pause 4.0
-    "images/swing2.png"
-    pause 0.12
-    "images/swing3.png"
-    pause 0.12
-    "images/swing4.png"
-    pause 2.0
-    repeat
+    "images/title_screen.png"
 
 screen main_menu():
 
     ## This ensures that any other menu screen is replaced.
     tag menu
 
-    add "menu_bg":
-        xpos 0.6
-        ypos 0.5
-        xanchor 0.5
-        yanchor 0.5
+    add "menu_bg" xalign 0.6 yalign 0.5
 
     ## This empty frame darkens the main menu.
     frame:

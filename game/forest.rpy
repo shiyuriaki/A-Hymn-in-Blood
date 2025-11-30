@@ -1,17 +1,26 @@
 label forest_adv:
-    h "It's quite eerie here"
+    h "I understand, but it's quite eerie here"
+    window hide
     # Step 1
     show bg forest at fp_step_zoom(1.0, 1.05, 0.3), fp_step_bob
     play sound "audio/footsteps_in_forest.wav"
-    pause 0.3
+    #pause 0.3
 
     show bg forest at fp_step_zoom(1.0, 1.15, 1.1)
+
+    show bg forest at fp_step_zoom(1.0, 1.25, 2.1), fp_step_bob 
+
+    show bg forest at fp_step_zoom(1.0, 1.35, 2.5), fp_step_bob 
     #play sound "sfx/footstep.ogg"
     pause 1.5
 
+    window show
+
     h "The trees feel closer now."
 
-    show text "HELP ME!" at word_hit((0.5, 0.5)) as impact1 zorder 100
+    #show text "HELP ME!" at word_hit((0.5, 0.5)) as impact1 zorder 100
+    show text "{font=fonts/Splash-Regular.ttf}{size=100}{color=#ff0000}HELP ME!{/color}{/size}{/font}" at word_hit((0.5, 0.5)) as impact1 zorder 100
+
 
     window hide
   
