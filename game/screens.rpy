@@ -387,6 +387,15 @@ style navigation_button_text:
 ## https://www.renpy.org/doc/html/screen_special.html#main-menu
 image menu_bg:
     "images/title_screen.png"
+    pause 1.5
+    "images/title_screen1.png"
+    pause 1.5
+    "images/title_screen3.png"
+    pause 1.5
+    "images/title_screen2.png"
+    pause 1.5
+    repeat
+
 
 screen main_menu():
 
