@@ -50,7 +50,7 @@ label death_ending_1:
     call cutscene_girl_falls
     #call cutscene_girl_falls 
 
-    g "Don't hesitate now. Deal the final blow while she's unconscious!"
+    g "Don't hesitate now. Deal the final blow while she's incapacitated!"
 
     window hide
 
@@ -90,8 +90,8 @@ label death_ending_1:
             
             h "What's happening to me?"
 
-            scene bg blood with fade
-            "YOU DIED"
+            scene bg death_scene with fade
+    
             jump loopingpoint
 
         "Question the vampire's state":
@@ -108,73 +108,11 @@ label death_ending_1:
         scene black
         with hpunch
         "The hero sees the world as she knew it being crumpled up like a piece of paper until it completely shatters."
+        scene bg death_scene
 
-        "YOU DIED..."
         $ looping += 1
         jump loopingpoint
 
-
-label reveal_hanging_girl:
-
-    window hide      # hide textbox for full-screen impact
-
-    # Step 1: Fade to black for a breath of silence
-    scene black
-    with fade
-    pause 0.3
-
-    # Step 2: Optional jumpscare sound
-    # (replace with your own sting, screech, heartbeat, etc.)
-    play sound "audio/jumpscare.mp3"
-
-    # Step 3: Flash + screen shake
-    show red_flash:
-        alpha 0.0
-        linear 0.05 alpha 1.0
-        linear 0.15 alpha 0.0
-    with vpunch   # vertical shake
-
-    pause 0.1
-
-    scene bg room with fade
-
-    # Step 4: Hard cut to the hanging girl CG with shock zoom
-    #scene cg vamp_hung at shock_zoom
-    scene cg vamp_hung at girl_fall_in
-    with None      # no dissolve; just BAM
-
-    pause 2.0      # let the image sit in silence
-
-    show cg_vamp_hung at recoil_back
-
-    with vpunch
-
-    # Step 5: Bring UI back and continue
-    window show
-
-    h "W-what is that?"
-
-label cutscene_girl_fall:
-
-    window hide          # hide textbox for full visual impact
-
-    scene black
-
-    pause 0.5
-
-    # Optional: creepy sound as she starts falling
-
-    # She falls from above into the center
-    play sound "audio/body-drop.mp3"
-    show cg deadending1 at girl_fall_in
-    with None           # no dissolve, just immediate animation
-    pause 1.2
-
-    show cg deadending1 at recoil_back
-    with vpunch         # screen shake on "landing"
-
-    window show         # bring textbox back
-    h "W-what the hell?!"
 
 label cutscene_girl_falls:
 

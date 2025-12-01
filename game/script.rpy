@@ -23,12 +23,14 @@ image dialogue1 = "images/dialogue1.jpg"
 image cg deadending1 = im.Scale("images/hang1.png", config.screen_width, config.screen_height)
 image vamp_hung = im.Scale("images/hung.png", config.screen_width, config.screen_height)
 image bg room = im.Scale("images/bg/room.png", config.screen_width, config.screen_height)
+#image bg world map = im.Scale("images/bg/map.png", config.screen_width, config.screen_height)
 image bg world map = im.Scale("images/bg/map.png", config.screen_width, config.screen_height)
 image bg ceremony = "images/bg/hero_kneeling.jpg"
 image bg forest = im.Scale("images/bg/path.png", config.screen_width, config.screen_height)
 image bg vamp_killed = im.Scale("images/bg/killed.png", config.screen_width, config.screen_height)
 image bg door = "images/bg/door.png"
-image bg blood = im.Scale("images/bg/blood_splatter.webp", config.screen_width, config.screen_height)
+image bg failed_ending1 = im.Scale("images/bg/dead2", config.screen_width, config.screen_height)
+image bg failed_ending2 = im.Scale("images/bg/dead3", config.screen_width, config.screen_height)
 image cg blood_spill = im.Scale("images/blood-dripping.webp", config.screen_width, config.screen_height)
 image bg l_coughing = im.Scale("images/bg/coughing.png", config.screen_width, config.screen_height)
 image bg l_dying = im.Scale("images/bg/dying.png", config.screen_width, config.screen_height)
@@ -59,6 +61,8 @@ label start:
     # images directory to show it.
 
     scene bg world map with fade #this should be a map of the world #scene bg map
+
+    pause 1.0
 
     # These display lines of dialogue.
 

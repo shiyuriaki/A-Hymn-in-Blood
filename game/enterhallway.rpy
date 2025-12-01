@@ -92,6 +92,11 @@ image bg swing_blink:
     0.6
     "bg swing4"
     1.0
+
+image bg death_scene:
+    "failed_ending1"
+    0.35
+    "failed_ending2"
    
     
 label vamp_open:
@@ -258,7 +263,7 @@ label draw_sword:
 
     stop sound
 
-    scene bg blood with fade
+    scene bg death_scene with fade
     "YOU DIED"
     jump loopingpoint
 
