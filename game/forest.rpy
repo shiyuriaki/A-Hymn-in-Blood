@@ -57,11 +57,13 @@ label forest_adv:
 
             hide screen overload_sequence
 
-            scene bg blood
+            g "I told you to keep walking"
 
-            "YOU DIE..."
+            window hide
 
-            "GAME OVER"
+            scene bg death_scene
+
+            pause 2.0
 
             return
 

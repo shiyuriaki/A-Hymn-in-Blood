@@ -29,8 +29,8 @@ image bg ceremony = "images/bg/hero_kneeling.jpg"
 image bg forest = im.Scale("images/bg/path.png", config.screen_width, config.screen_height)
 image bg vamp_killed = im.Scale("images/bg/killed.png", config.screen_width, config.screen_height)
 image bg door = "images/bg/door.png"
-image bg failed_ending1 = im.Scale("images/bg/dead2", config.screen_width, config.screen_height)
-image bg failed_ending2 = im.Scale("images/bg/dead3", config.screen_width, config.screen_height)
+image bg failed_ending1 = im.Scale("images/bg/dead2.png", config.screen_width, config.screen_height)
+image bg failed_ending2 = im.Scale("images/bg/dead3.png", config.screen_width, config.screen_height)
 image cg blood_spill = im.Scale("images/blood-dripping.webp", config.screen_width, config.screen_height)
 image bg l_coughing = im.Scale("images/bg/coughing.png", config.screen_width, config.screen_height)
 image bg l_dying = im.Scale("images/bg/dying.png", config.screen_width, config.screen_height)
@@ -72,23 +72,67 @@ label start:
 
     window show
 
-    "Once upon a time, there existed a village found in utopia, living under the sun's warm embrace"
+    "In a far faraway world, there once existed a land blessed by the Sun Goddess Sunny"
+
+    "Her presence illuminated all of Eurasia and breathed life into the world"
+
+    "Under her reign, the people enjoyed endless harvest and long healthy lives"
+
+    "But then one day, the goddess vanished and with her departure, so did her her blessing disappear"
+
+    "In a matter of seconds, there was no food, water, nor shelter and the people started falling sick"
+
+    #"With one person came a hundred and the plague spread instantly like wildfire"
+    "One person became a hundred and the plague spread instantly like wildfire"
+
+    "The world fell into eternal darkness for a millenia to come"
+
+    #transition image
+
+    "In a small tucked away corner of the world was the Village of Solhaven"
+
+    "They were a group of devoutees worshipping the Goddess Sunny. Even in the time of darkness, they were still blessed with the sun's warm embrace"
+
+    "The villagers lived in absolute #utopia euphoria, knowing neither sickness nor misery"
+
+    "But Solhaven had a tradition"
+
+    "A hero had to be chosen every century to go slay a creature of evil"
+
+    "A dreadful lich residing at Lunaris Castle, rumored to be the root of this world's misery"
+
+    "It had existed since the beginning of the Goddess's disappearance"
+
+    "Continuing to resurrect every century"
+
+    #"Its presence threatened the safety of Solhaven"
+
+    #"Thus, it's fated to be slain"
+
+    #"Once upon a time, there existed a village found in utopia, living under the sun's warm embrace"
     
-    "Solhaven was its name, a land blessed by the sun where the people were happy and prosperous, knowing neither sickness nor death"
+    #"Solhaven was its name, a land blessed by the sun where the people were happy and prosperous, knowing neither sickness nor death"
 
-    "Yet the rest of the world unfortunately wasn't so lucky as it was often plagued by misfortune and hardship, residing in infinite darkness"
+    #"Yet the rest of the world unfortunately wasn't so lucky as it was often plagued by misfortune and hardship, residing in infinite darkness"
 
-    "Surrounded by the Forest of Ghosts, only the Village of Solhaven was spared due to the Sun Goddess's blessing"
+    #"Surrounded by the Forest of Ghosts, only the Village of Solhaven was spared due to the Sun Goddess's blessing"
 
-    "Hence, every century, a hero must be chosen at the goddess's behest to go conquer the beast of Lunaris Castle - the root of this world's misery - in order to protect their paradise"
+    #"Hence, every century, a hero must be chosen at the goddess's behest to go conquer the beast of Lunaris Castle - the root of this world's misery - in order to protect their paradise"
 
     scene bg ceremony with fade #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief  #scene bg kneeling
+    c "Leona Cutting, you have been chosen."
 
-    c "Leona, here's the holy sword that can purify even the most evil of beings"
+    c "Do you accept your duty as hero to take down the lych, even at the cost of your life?"
 
-    c "Do you swear on your life to accept this duty to eradicate the evil that threatens our village?"
+    h "Yes, chief."
 
-    h "Yes chief, I swear by my life that I won't let you down."
+    c "Its presence greatly threatens the safety of Solhaven."
+
+    c "Thus, it is destined to be slain as we are the children of the Goddess SUNNY."
+
+    c "Take this holy sword HOLY as it can purify even the wretched undead."
+
+    h "Yes chief, I swear by the knight's honor that I will kill the lych."
     
     c "Good. May the goddess be with you."
 
@@ -96,6 +140,22 @@ label start:
 
     label forest:
         scene bg forest with fade 
+
+        "With fire burning in her chest, Leona quickly packs up her bags, grabs her newly acquired sword and sets out, determined to save her village."
+
+        "But her steps slowly come to a halt as color starts to drain from her surroundings."
+
+        "In front of her is an endless expanse of forest, its boundaries stretching beyond the horizon #unable to be seen by the human eye"
+
+        "The sky is pitch black with no sun to be seen"
+
+        "It's a stark difference from the Village of Solhaven, where the sky is blue and the sun always shined."
+
+        "Worry quickly setis"
+
+
+
+        
 
         h "Damn, I actually have no clue how to reach the castle"
 
@@ -146,11 +206,11 @@ label start:
 
                         g "Oh really? Well this is goodbye then ^v^"
 
-                        scene bg blood
+                        window hide
 
-                        "YOU DIE..."
+                        scene bg death_scene
 
-                        "GAME OVER"
+                        pause 2.0
 
                         return
 

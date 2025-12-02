@@ -2,13 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/enterhallway.rpy", line 128: end of line expected.
-    jump draw sword
-              ^
-
-File "game/enterhallway.rpy", line 147: end of line expected.
-    jump draw sword
-              ^
+File "game/enterhallway.rpy", line 97: ATL statement contains two expressions in a row; is one of them a misspelled property? If not, separate them with pass.
+    bg "failed_ending1"
+                       ^
 
 Ren'Py Version: Ren'Py 8.4.1.25072401
-Sat Nov 29 23:09:15 2025
+Mon Dec  1 01:14:48 2025
