@@ -124,15 +124,17 @@ label start:
 
     c "The goddess has appointed you as our village's hero."
 
+    c "At the top of the mountain in Castle Lutheran, there lurks a lych."
+
+    c "Its presence greatly threatens the safety of Solhaven."
+
+    c "Thus, it is destined to be slain as we are the children of the Goddess SUNNY."
+
     c "You must march up to Castle Lutheran and take down the lych, even at the cost of your life!"
 
     c "Do you  accept this duty?"
 
     h "Yes, chief."
-
-    c "Its presence greatly threatens the safety of Solhaven."
-
-    c "Thus, it is destined to be slain as we are the children of the Goddess SUNNY."
 
     c "Take this holy sword HOLY as it can purify even the wretched undead."
 
@@ -160,9 +162,9 @@ label start:
         #h "This is quite different from what I expected."
         #h "Not good. This is unlike what I had planned"
 
-        h "I didn't expect the outside be this different... a colorless desolate jungle"
+        h "I didn't expect the outside world to be this different... a colorless desolate jungle"
 
-        h "Not good. I don't know how to navigate through this forest and I don't have the luxury of wastimg time exploring"
+        h "Not good. I don't know how to navigate through this forest and certainly don't have the luxury to waste time"
 
         h "Tsk. What do I do?"
 
@@ -170,7 +172,15 @@ label start:
 
         h "...Who are you?"
 
-        g "Relax~ I was sent by the Goddess to help you on your little quest"
+        g "Relax child~ I was sent by the Goddess to help you on your little quest"
+
+        "Leona heard a mature woman's voice laced with amusement in her head"
+
+        h_t "She claims the goddess sent her to me"
+
+        h_t "I would be honored to receive her favor"
+
+        h_t "But how can I know if she's telling the truth?"
 
         window hide
 
