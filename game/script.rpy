@@ -122,7 +122,11 @@ label start:
     scene bg ceremony with fade #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief  #scene bg kneeling
     c "Leona Cutting, you have been chosen."
 
-    c "Do you accept your duty as hero to take down the lych, even at the cost of your life?"
+    c "The goddess has appointed you as our village's hero."
+
+    c "You must march up to Castle Lutheran and take down the lych, even at the cost of your life!"
+
+    c "Do you  accept this duty?"
 
     h "Yes, chief."
 
@@ -132,7 +136,7 @@ label start:
 
     c "Take this holy sword HOLY as it can purify even the wretched undead."
 
-    h "Yes chief, I swear by the knight's honor that I will kill the lych."
+    h "Thank you, chief. I swear by the knight's honor that I will kill the lych."
     
     c "Good. May the goddess be with you."
 
@@ -145,22 +149,26 @@ label start:
 
         "But her steps slowly came to a halt as color started to drain from her surroundings."
 
-        "The sky was pitch black with no sun to be seen"
+        "The sky was pitch black with no sun to be seen and there was an endless expanse of forest, its boundaries stretching beyond the horizon"
 
         "It was a stark difference from the Village of Solhaven, where the sky was blue and the sun always shined."
 
-        "In front of her was an endless expanse of forest, its boundaries stretching beyond the horizon #unable to be seen by the human eye"
+        #"In front of her was an endless expanse of forest, its boundaries stretching beyond the horizon #unable to be seen by the human eye"
 
-        "Worry quickly set in"
+        "Worry quickly settled into Leona as this was unlike what she had expected"
 
+        #h "This is quite different from what I expected."
+        #h "Not good. This is unlike what I had planned"
 
+        h "I didn't expect the outside be this different... a colorless desolate jungle"
 
-    
-        h "Damn, I actually have no clue how to reach the castle"
+        h "Not good. I don't know how to navigate through this forest and I don't have the luxury of wastimg time exploring"
 
-        g "I can help with that ^ v ^"
+        h "Tsk. What do I do?"
 
-        h "...Who are you, talking in my head like that"
+        g "I can help you with that"
+
+        h "...Who are you?"
 
         g "Relax~ I was sent by the Goddess to help you on your little quest"
 
