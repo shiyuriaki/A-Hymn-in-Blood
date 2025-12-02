@@ -72,38 +72,38 @@ label start:
 
     window show
 
-    "In a far faraway world, there once existed a land blessed by the Sun Goddess Sunny"
+    "In a far faraway world, there once existed a land blessed by the Sun Goddess Sunny."
 
-    "Her presence illuminated all of Eurasia and breathed life into the world"
+    "Her presence illuminated all of Eurasia and breathed life into the world."
 
-    "Under her reign, the people enjoyed endless harvest and long healthy lives"
+    "Under her reign, the people enjoyed endless harvest and long healthy lives."
 
-    "But then one day, the goddess vanished and with her departure, so did her her blessing disappear"
+    "But then one day, the goddess vanished and with her departure, so did her her blessing disappear."
 
-    "In a matter of seconds, there was no food, water, nor shelter and the people started falling sick"
+    "In a matter of seconds, there was no food, water, nor shelter and the people started falling sick."
 
     #"With one person came a hundred and the plague spread instantly like wildfire"
-    "One person became a hundred and the plague spread instantly like wildfire"
+    "One person became a hundred and the plague spread instantly like wildfire."
 
-    "The world fell into eternal darkness for a millenia to come"
+    "The world fell into eternal darkness for a millenia to come."
 
     #transition image
 
-    "In a small tucked away corner of the world was the Village of Solhaven"
+    "In a small tucked away corner of the world was the Village of Solhaven."
 
-    "They were a group of devoutees worshipping the Goddess Sunny. Even in the time of darkness, they were still blessed with the sun's warm embrace"
+    "They were a group of devoutees worshipping the Goddess Sunny. Even in the time of darkness, they were still blessed with the sun's warm embrace."
 
-    "The villagers lived in absolute #utopia euphoria, knowing neither sickness nor misery"
+    "The villagers lived in absolute utopia, knowing neither sickness nor misery."
 
-    "But Solhaven had a tradition"
+    "But Solhaven had a tradition."
 
-    "A hero had to be chosen every century to go slay a creature of evil"
+    "A hero had to be chosen every century to go slay a creature of evil."
 
-    "A dreadful lich residing at Lunaris Castle, rumored to be the root of this world's misery"
+    "A dreadful lich residing at Lunaris Castle, rumored to be the root of this world's misery."
 
-    "It had existed since the beginning of the Goddess's disappearance"
+    "It had existed since the beginning of the Goddess's disappearance."
 
-    "Continuing to resurrect every century"
+    "Continuing to resurrect every century."
 
     #"Its presence threatened the safety of Solhaven"
 
@@ -136,27 +136,26 @@ label start:
     
     c "Good. May the goddess be with you."
 
-    h "Thank you"
+    h "Thank you."
 
     label forest:
         scene bg forest with fade 
 
-        "With fire burning in her chest, Leona quickly packs up her bags, grabs her newly acquired sword and sets out, determined to save her village."
+        "With fire burning in her chest, Leona quickly packed her bags, grabbed her newly acquired sword and set out, determined to save her village."
 
-        "But her steps slowly come to a halt as color starts to drain from her surroundings."
+        "But her steps slowly came to a halt as color started to drain from her surroundings."
 
-        "In front of her is an endless expanse of forest, its boundaries stretching beyond the horizon #unable to be seen by the human eye"
+        "The sky was pitch black with no sun to be seen"
 
-        "The sky is pitch black with no sun to be seen"
+        "It was a stark difference from the Village of Solhaven, where the sky was blue and the sun always shined."
 
-        "It's a stark difference from the Village of Solhaven, where the sky is blue and the sun always shined."
+        "In front of her was an endless expanse of forest, its boundaries stretching beyond the horizon #unable to be seen by the human eye"
 
-        "Worry quickly setis"
+        "Worry quickly set in"
 
 
 
-        
-
+    
         h "Damn, I actually have no clue how to reach the castle"
 
         g "I can help with that ^ v ^"
