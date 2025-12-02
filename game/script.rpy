@@ -39,6 +39,10 @@ image bg swing1 = im.Scale("images/swing1.png", config.screen_width, config.scre
 image bg swing2 = im.Scale("images/swing2.png", config.screen_width, config.screen_height)
 image bg swing3 = im.Scale("images/swing3.png", config.screen_width, config.screen_height)
 image bg swing4 = im.Scale("images/swing4.png", config.screen_width, config.screen_height)
+
+# CUTSCENES
+image swing = im.Scale("images/CGs/swing", config.screen_width, config.screen_height)
+
 #image bg frame = "gui/overlay/textbox.png"
 
 # Flash overlays
@@ -61,109 +65,74 @@ label start:
     # images directory to show it.
 
     scene bg world map with fade #this should be a map of the world #scene bg map
-
     pause 1.0
 
     # These display lines of dialogue.
 
     window hide
-
     $ narrator = narrator_3rd
-
     window show
 
-    "In a far faraway world, there once existed a land blessed by the Sun Goddess Sunny"
-
-    "Her presence illuminated all of Eurasia and breathed life into the world"
-
-    "Under her reign, the people enjoyed endless harvest and long healthy lives"
-
-    "But then one day, the goddess vanished and with her departure, so did her her blessing disappear"
-
-    "In a matter of seconds, there was no food, water, nor shelter and the people started falling sick"
+    "In a far faraway world, there once existed a land blessed by the Sun Goddess Sunny."
+    "Her presence illuminated all of Eurasia and breathed life into the world."
+    "Under her reign, the people enjoyed endless harvest and long healthy lives."
+    "But then one day, the goddess vanished and with her departure, so did her her blessing disappear."
+    "In a matter of seconds, there was no food, water, nor shelter and the people started falling sick."
 
     #"With one person came a hundred and the plague spread instantly like wildfire"
-    "One person became a hundred and the plague spread instantly like wildfire"
-
-    "The world fell into eternal darkness for a millenia to come"
-
+    "One person became a hundred and the plague spread instantly like wildfire."
+    "The world fell into eternal darkness for a millenia to come."
     #transition image
 
-    "In a small tucked away corner of the world was the Village of Solhaven"
-
-    "They were a group of devoutees worshipping the Goddess Sunny. Even in the time of darkness, they were still blessed with the sun's warm embrace"
-
-    "The villagers lived in absolute #utopia euphoria, knowing neither sickness nor misery"
-
-    "But Solhaven had a tradition"
-
-    "A hero had to be chosen every century to go slay a creature of evil"
-
-    "A dreadful lich residing at Lunaris Castle, rumored to be the root of this world's misery"
-
-    "It had existed since the beginning of the Goddess's disappearance"
-
-    "Continuing to resurrect every century"
+    "In a small tucked away corner of the world was the Village of Solhaven."
+    "They were a group of devoutees worshipping the Goddess Sunny. Even in the time of darkness, they were still blessed with the sun's warm embrace."
+    "The villagers lived in absolute #utopia euphoria, knowing neither sickness nor misery."
+    "But Solhaven had a tradition."
+    "A hero had to be chosen every century to go slay a creature of evil."
+    "A dreadful lich residing at Lunaris Castle, rumored to be the root of this world's misery."
+    "It had existed since the beginning of the Goddess's disappearance."
+    "Continuing to resurrect every century."
 
     #"Its presence threatened the safety of Solhaven"
-
     #"Thus, it's fated to be slain"
-
     #"Once upon a time, there existed a village found in utopia, living under the sun's warm embrace"
-    
     #"Solhaven was its name, a land blessed by the sun where the people were happy and prosperous, knowing neither sickness nor death"
-
     #"Yet the rest of the world unfortunately wasn't so lucky as it was often plagued by misfortune and hardship, residing in infinite darkness"
-
     #"Surrounded by the Forest of Ghosts, only the Village of Solhaven was spared due to the Sun Goddess's blessing"
-
     #"Hence, every century, a hero must be chosen at the goddess's behest to go conquer the beast of Lunaris Castle - the root of this world's misery - in order to protect their paradise"
 
     scene bg ceremony with fade #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief  #scene bg kneeling
     c "Leona Cutting, you have been chosen."
-
     c "Do you accept your duty as hero to take down the lych, even at the cost of your life?"
-
     h "Yes, chief."
-
     c "Its presence greatly threatens the safety of Solhaven."
-
     c "Thus, it is destined to be slain as we are the children of the Goddess SUNNY."
-
     c "Take this holy sword HOLY as it can purify even the wretched undead."
-
     h "Yes chief, I swear by the knight's honor that I will kill the lych."
-    
     c "Good. May the goddess be with you."
-
-    h "Thank you"
+    h "Thank you."
 
     label forest:
         scene bg forest with fade 
 
         "With fire burning in her chest, Leona quickly packs up her bags, grabs her newly acquired sword and sets out, determined to save her village."
-
         "But her steps slowly come to a halt as color starts to drain from her surroundings."
-
-        "In front of her is an endless expanse of forest, its boundaries stretching beyond the horizon #unable to be seen by the human eye"
-
-        "The sky is pitch black with no sun to be seen"
-
+        "In front of her is an endless expanse of forest, its boundaries stretching beyond the horizon #unable to be seen by the human eye."
+        "The sky is pitch black with no sun to be seen."
         "It's a stark difference from the Village of Solhaven, where the sky is blue and the sun always shined."
-
         "Worry quickly setis"
 
 
 
         
 
-        h "Damn, I actually have no clue how to reach the castle"
+        h "Damn, I actually have no clue how to reach the castle."
 
         g "I can help with that ^ v ^"
 
-        h "...Who are you, talking in my head like that"
+        h "...Who are you, talking in my head like that."
 
-        g "Relax~ I was sent by the Goddess to help you on your little quest"
+        g "Relax~ I was sent by the Goddess to help you on your little quest."
 
         window hide
 
@@ -185,43 +154,32 @@ label start:
                 window show
 
                 h "Huh? How can I know that you're not lying?"
-
-                g "I'm an all knowing being" 
-                
-                g "I know about your past, your fears and your shameful little secrets"
-                
-                g "You don't have the qualifications to question me"
+                g "I'm an all knowing being." 
+                g "I know about your past, your fears and your shameful little secrets."
+                g "You don't have the qualifications to question me."
 
                 menu voice_choices:
                     "Believe the voice":
-                        h "Fine... I will choose to believe in you and in the goddess's blessing"
-
-                        g "Good choice ^v^. Now just keep going forward and remember, don't stop"
+                        h "Fine... I will choose to believe in you and in the goddess's blessing."
+                        g "Good choice ^v^. Now just keep going forward and remember, don't stop."
                         jump forest_adv
 
                     "Distrust the the voice":
-                        h "What the fuck? Not only did you randomly appear in my without permission, you start questioning ME, the hero chosen by the goddess"
-                        
-                        h "Whatever fuck this, I'm going my way"
-
+                        h "What the fuck? Not only did you randomly appear in my without permission, you start questioning ME, the hero chosen by the goddess."
+                        h "Whatever fuck this, I'm going my way."
                         g "Oh really? Well this is goodbye then ^v^"
 
                         window hide
-
                         scene bg death_scene
-
                         pause 2.0
-
                         return
 
     label loopingpoint:
         stop sound
         hide screen overload_sequence
         scene bg door with fade
-        h "Finally, I'm at the castle"
-
-        h "This journey certainly was not a short one"
-
+        h "Finally, I'm at the castle."
+        h "This journey certainly was not a short one."
         g "Then, go in and quickly slay the beast. You will be free after that ^v^"
         
         window hide
@@ -237,33 +195,23 @@ label start:
                 #"By recklessly rushing ahead in compelete darkness, she stumbles and crashes, causing a lot of damage"
 
                 play sound "audio/running.mp3"
-
                 pause 3.0
-
                 play sound "audio/glass_breaking.wav"
-
                 pause 2.0
-
                 window show
 
-                h "Ouch, what did I bump into? That stings"
+                h "Ouch, what did I bump into? That stings."
 
                 #"Leona gets up and rubs her head, mumbling"
 
-                h "Whatever"
-
-                g "Quick, we don't have time to waste. The beast is very close"
-
+                h "Whatever."
+                g "Quick, we don't have time to waste. The beast is very close."
                 h "I know, I know"
 
                 window hide
-
                 play sound "audio/footsteps_in_forest.wav"
-
                 pause 3.0
-
                 stop sound
-
                 jump death_ending_1 # deathendings.rpy
 
             "Solemnly gazes ahead and steadily opens the entrance":
@@ -275,9 +223,9 @@ label start:
 
                 h "I feel guilty, even if it belongs to a wretched vampire."
 
-                g "Nuh-uh. Stop right there. Remember, that vampire is the source of this world's calamity"
+                g "Nuh-uh. Stop right there. Remember, that vampire is the source of this world's calamity."
 
-                g "If you don't slay it now, your family and loved ones will all die soon"
+                g "If you don't slay it now, your family and loved ones will all die soon."
 
                 g "So stop hesitating and GO IN!"
                 window hide

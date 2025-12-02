@@ -27,7 +27,10 @@ label loop1_enterhallway:
 
     pause 4.0
 
-    scene bg swing2
+    scene swing closed neutral:
+        zoom 1.0
+        xalign 0.5
+        yalign 0.35
 
     pause 2.0
 
@@ -81,16 +84,16 @@ label loop1_enterhallway:
 
             jump vamp_open
 
-image bg swing_blink:
-    "bg swing2"
+image swing blink:
+    "swing closed_more neutral"
     0.35
-    "bg swing3"
+    "swing closed neutral"
     0.35
-    "bg swing4"
+    "swing norm neutral"
     0.35
-    "bg swing1"
+    "swing norm_eyemove neutral"
     0.6
-    "bg swing4"
+    "swing norm neutral"
     1.0
 
 image bg death_scene:
@@ -100,15 +103,16 @@ image bg death_scene:
    
     
 label vamp_open:
-    scene bg swing_blink
+    show swing blink
     pause 1.5
 
     v "Oh who do we have here?"
 
     v "Golden hair, green eyes and knight attire"
 
+    show swing disappointed
     v "Let me guess. Are you that brute's new guinnea pig?"
-
+    show swing norm neutral
     window hide
 
     menu:
@@ -116,7 +120,9 @@ label vamp_open:
             window show
             h_t "Guinnea pig? Is she talking about ME??"
 
+            show swing disappointed
             v "Well it's obvious why she chose you. You're the spitting image of her"
+            show swing closed neutral
 
             v "That narcissist of course wont' let go of any opportunity to flaunt herself"
 
@@ -164,16 +170,22 @@ label vamp_open:
 
             h "I see. I will let you know out of a knight's honor that I am here to slay you, the harbinger of doom"
 
+            show swing disappointed
             v "Slay me?"
             
             v "Harbinger of doom?"
 
+            show swing hah
             v "Hah"
             
+            show swing hahah
+            with vpunch
             v "HAHAHAHAHAHAHAHA"
 
+            show swing hah
             v "You mortals have no clue, do you?"
 
+            show swing disappointed
             v "The amount of suffering, the pain-{w=0.2}{cps=20}—{/cps}"
 
             g "LEONA!. For every second you waste talking to her, the chances of your family dying increases!!!"
@@ -191,11 +203,14 @@ label vamp_open:
 label draw_sword:
     #picture of sword being drawn
     #picture of vampire being sad
+    show swing sad
     v "Are you going to kill me now?"
 
+    show swing hahah red
     #picture of vampire being cynical
     v "HAHAHA"
 
+    show swing smile red
     v "Oh how ironic that the golden sun hero can only prove their worth by killing another"
     
     v "Truly laughable"
@@ -221,8 +236,7 @@ label draw_sword:
             window hide
             #image of sword drawn
     
-    show bg swing4
-    show bg swing4 at fp_step_sequence
+    show swing smile red at fp_step_sequence
     pause 0.4
 
     scene black
