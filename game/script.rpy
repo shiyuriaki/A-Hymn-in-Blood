@@ -91,7 +91,9 @@ label start:
 
     "In a small tucked away corner of the world was the Village of Solhaven."
 
-    "They were a group of devoutees worshipping the Goddess Sunny. Even in the time of darkness, they were still blessed with the sun's warm embrace."
+    "They were a group of devoutees worshipping the Goddess Sunny."
+
+    "Even in the time of darkness, they were still blessed with the sun's warm embrace."
 
     "The villagers lived in absolute utopia, knowing neither sickness nor misery."
 
@@ -155,12 +157,7 @@ label start:
 
         "It was a stark difference from the Village of Solhaven, where the sky was blue and the sun always shined."
 
-        #"In front of her was an endless expanse of forest, its boundaries stretching beyond the horizon #unable to be seen by the human eye"
-
         "Worry quickly settled into Leona as this was unlike what she had expected"
-
-        #h "This is quite different from what I expected."
-        #h "Not good. This is unlike what I had planned"
 
         h "I didn't expect the outside world to be this different... a colorless desolate jungle"
 
@@ -174,7 +171,9 @@ label start:
 
         g "Relax child~ I was sent by the Goddess to help you on your little quest"
 
-        "Leona heard a mature woman's voice laced with amusement in her head"
+        "Leona heard a mature woman's voice in her head, laced with amusement."
+
+        "She could almost imagine her smiling down at her."
 
         h_t "She claims the goddess sent her to me"
 
@@ -189,13 +188,27 @@ label start:
             "Trust the voice":
                 window show
 
-                h "Really? Then I must thank you since I have actually never been outside the village before"
+                "Leona knelt down with her head bowing, greeting the mysterious voice"
 
-                g "No problem~ Just follow my lead and you will have no issues. I can't guarantee otherwise tho...^v^"
+                h "I am honored to be in your presence, your excellency."
 
-                h "Okay then what should I do?"
+                h "You help is greatly apprecieted as I have never explored outside the village before."
 
-                g "Just keep going forward and remember, don't stop"
+                g "Worry not child. As long as you follow my lead, I guarantee you will meet no accidents."
+
+                h "Thank you, your excellency."
+
+                h "I need your guidance on crossing this forest"
+
+                g "That is simple."
+
+                g "All you have to do is keep going forward."
+
+                g "But remember, don't stop walking once you have entered the forest"
+
+                h "I understand."
+
+           
                 jump forest_adv
             
             "Question the voice":
