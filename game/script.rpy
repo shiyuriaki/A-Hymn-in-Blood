@@ -277,7 +277,19 @@ label start:
 
                         "Leona could feel the woman chuckling and was about to retort back when suddenly--"
 
+                        play sound "audio/jumpscare.mp3"
+
+                        show red_flash:
+                            alpha 0.0
+                            linear 0.05 alpha 1.0
+                            linear 0.15 alpha 0.0
+                        with vpunch   # vertical shake
+
+                        pause 0.1
+
                         h "Kheh arghhh"
+
+                        show cg 1dead1
 
                         "Leona suddenly felt a sharp burst of pain, spreading from her head all throughout her body."
 
@@ -287,11 +299,19 @@ label start:
 
                         pause 1.5
 
+                        show cg 1dead2
+
+                        pause 0.5
+
                         "Unable to hold on, Leona collapsed to the ground, her own heartbeat roaring in her ears."
 
                         play sound "audio/heart_beat.mp3"
 
                         pause 3.0
+
+                        show cg 1dead3
+                        show cg 1dead4
+                        show cg 1dead5
 
                         "As she laid in her own growing pool of blood surrounded by nothing but the barren land, Leona could feel death's icy grip on her coming closer and closer until she finally closed her eyes."
 
