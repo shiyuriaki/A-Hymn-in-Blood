@@ -39,6 +39,11 @@ image bg swing1 = im.Scale("images/swing1.png", config.screen_width, config.scre
 image bg swing2 = im.Scale("images/swing2.png", config.screen_width, config.screen_height)
 image bg swing3 = im.Scale("images/swing3.png", config.screen_width, config.screen_height)
 image bg swing4 = im.Scale("images/swing4.png", config.screen_width, config.screen_height)
+image cg 1deadend1 = im.Scale("images/1death1.png", config.screen_width, config.screen_height)
+image cg 1deadend2 = im.Scale("images/1death2.png", config.screen_width, config.screen_height)
+image cg 1deadend3 = im.Scale("images/1death3.png", config.screen_width, config.screen_height)
+image cg 1deadend4 = im.Scale("images/1death4.png", config.screen_width, config.screen_height)
+image cg 1deadend5 = im.Scale("images/1death5.png", config.screen_width, config.screen_height)
 #image bg frame = "gui/overlay/textbox.png"
 
 # Flash overlays
@@ -245,17 +250,52 @@ label start:
 
                         h "I simply adore the Goddess so much."
 
-                        h "But I believe you and I hope for your guidance in crossing this forest."
+                        h "But I believe you and in the goddess' grace."
+                        
+                        h "I hope you accept my dearest apologies and please lend me your wisdom on this journey."
 
-                        g "Good choice ^v^. Now just keep going forward and remember, don't stop."
+                        g "Apologies accepted. But next time, your insolence won't be forgiven."
+
+                        g "Now, go forward and don't stop once you start walking."
+
                         jump forest_adv
 
                     "Distrust the the voice":
-                        h "What the fuck? Not only did you randomly appear in my without permission, you start questioning ME, the hero chosen by the goddess"
-                        
-                        h "Whatever fuck this, I'm going my way"
+                        h "..."
 
-                        g "Oh really? Well this is goodbye then ^v^"
+                        h "Forgive me for my insolence."
+
+                        h "But do you suggest that I have so little ability that I require your assistance?"
+
+                        h "That the goddess has made a mistake in choosing ME, to be the hero?"
+
+                        h "I'm afraid I can't accept a voice that appeared out of nowhere as the Goddess' messenger."
+
+                        h "In fact, how can I know you aren't the lych's servant?"
+
+                        g "You are quite the rude child, aren't you?"
+
+                        "Leona could feel the woman chuckling and was about to retort back when suddenly--"
+
+                        h "Kheh arghhh"
+
+                        "Leona suddenly felt a sharp burst of pain, spreading from her head all throughout her body."
+
+                        "White hot blazing pain seared through her nervous system, clouding her vision with blood."
+
+                        play sound "audio/falling.mp3"
+
+                        pause 1.5
+
+                        "Unable to hold on, Leona collapsed to the ground, her own heartbeat roaring in her ears."
+
+                        play sound "audio/heart_beat.mp3"
+
+                        pause 3.0
+
+                        "As she laid in her own growing pool of blood surrounded by nothing but the barren land, Leona could feel death's icy grip on her coming closer and closer until she finally closed her eyes."
+
+                        stop sound
 
                         window hide
 
