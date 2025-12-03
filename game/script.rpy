@@ -214,19 +214,40 @@ label start:
             "Question the voice":
                 window show
 
-                h "Huh? How can I know that you're not lying?"
+                h "Please excuse my rudeness, you excellency but may I ask for proof that you are the goddess' messenger?"
 
-                g "I'm an all knowing being" 
-                
-                g "I know about your past, your fears and your shameful little secrets"
-                
-                g "You don't have the qualifications to question me"
+                h "The goddess SUNNY is a sacred being in my heart, thus I need to be sure I'm not being deceived."
+
+                g "Hmmm. Provide proof?"
+
+                "Leona could feel her raising a questioning eyebrow."
+
+                g "A mere human dares question me?"
+
+                g "I'm afraid you don't have the qualifications yet."
+
+                h "..."
+
+                g "You see, I'm an omniscient entity."
+
+                g "I know all about your past, your fears and your shameful little secrets."
+
+                g "Accept the grace the goddess has offered or you're free to eternally wander around by yourself in the forest, unable to save your village."
 
                 menu voice_choices:
                     "Believe the voice":
-                        h "Fine... I will choose to believe in you and in the goddess's blessing"
 
-                        g "Good choice ^v^. Now just keep going forward and remember, don't stop"
+                        "Leona quickly knelt down with her head bowed."
+
+                        h "Forgive me for my impudence, your excellency."
+
+                        h "I didn't mean to offend you."
+
+                        h "I simply adore the Goddess so much."
+
+                        h "But I believe you and I hope for your guidance in crossing this forest."
+
+                        g "Good choice ^v^. Now just keep going forward and remember, don't stop."
                         jump forest_adv
 
                     "Distrust the the voice":
