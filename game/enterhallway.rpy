@@ -244,7 +244,10 @@ label draw_sword:
     with vpunch
     pause 2.0
 
-    scene bg vamp_killed
+    scene vampdeath neutral:
+        zoom 0.7
+        xalign 0.3
+        yalign 0.45
     with Dissolve(2.0)
             #"The vampire's body is now bloody and gory."
     pause 2.0
@@ -254,8 +257,7 @@ label draw_sword:
     v "You will regret this"
 
             #blood would fill the screen
-    scene bg l_coughing with fade
-
+    show 1death 2
     with vpunch
 
     play sound "audio/heart_beat.mp3"
@@ -268,7 +270,7 @@ label draw_sword:
 
     h "My head's getting dizzy"
 
-    scene bg l_dying at stumble_cam
+    show 1death 3 at stumble_cam
     with None
 
     pause 0.7

@@ -19,10 +19,13 @@ define g = Character("Mysterious Voice")
 
 # IMAGES ################################################################
 
+## TEMPORARY
 image dialogue1 = "images/dialogue1.jpg"
 image cg deadending1 = im.Scale("images/hang1.png", config.screen_width, config.screen_height)
 image vamp_hung = im.Scale("images/hung.png", config.screen_width, config.screen_height)
 image bg room = im.Scale("images/bg/room.png", config.screen_width, config.screen_height)
+
+## BACKGROUNDS
 #image bg world map = im.Scale("images/bg/map.png", config.screen_width, config.screen_height)
 image bg world map = im.Scale("images/bg/map.png", config.screen_width, config.screen_height)
 image bg ceremony = "images/bg/hero_kneeling.jpg"
@@ -31,18 +34,23 @@ image bg vamp_killed = im.Scale("images/bg/killed.png", config.screen_width, con
 image bg door = "images/bg/door.png"
 image bg failed_ending1 = im.Scale("images/bg/dead2.png", config.screen_width, config.screen_height)
 image bg failed_ending2 = im.Scale("images/bg/dead3.png", config.screen_width, config.screen_height)
+
 image cg blood_spill = im.Scale("images/blood-dripping.webp", config.screen_width, config.screen_height)
 image bg l_coughing = im.Scale("images/bg/coughing.png", config.screen_width, config.screen_height)
 image bg l_dying = im.Scale("images/bg/dying.png", config.screen_width, config.screen_height)
 image bg hallway = im.Scale("images/bg/hallway.png", config.screen_width, config.screen_height)
-image bg swing1 = im.Scale("images/swing1.png", config.screen_width, config.screen_height)
-image bg swing2 = im.Scale("images/swing2.png", config.screen_width, config.screen_height)
-image bg swing3 = im.Scale("images/swing3.png", config.screen_width, config.screen_height)
-image bg swing4 = im.Scale("images/swing4.png", config.screen_width, config.screen_height)
 
-# CUTSCENES
+# CUTSCENES ################################################################
+# VAMPIRE SWING
 image swing = im.Scale("images/CGs/swing", config.screen_width, config.screen_height)
 
+# VAMPIRE HUNG
+# image hung = im.Scale("images/CGs/hung", config.screen_width, config.screen_height)
+
+# VAMPIRE KILLED SCENE
+image vampdeath = im.Scale("images/CGs/death", config.screen_width, config.screen_height)
+
+################################################################
 #image bg frame = "gui/overlay/textbox.png"
 
 # Flash overlays
@@ -104,12 +112,17 @@ label start:
     scene bg ceremony with fade #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief  #scene bg kneeling
     c "Leona Cutting, you have been chosen."
     c "Do you accept your duty as hero to take down the lych, even at the cost of your life?"
+
     h "Yes, chief."
+
     c "Its presence greatly threatens the safety of Solhaven."
     c "Thus, it is destined to be slain as we are the children of the Goddess SUNNY."
     c "Take this holy sword HOLY as it can purify even the wretched undead."
+
     h "Yes chief, I swear by the knight's honor that I will kill the lych."
+
     c "Good. May the goddess be with you."
+    
     h "Thank you."
 
     label forest:
