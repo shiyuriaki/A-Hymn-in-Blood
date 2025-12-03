@@ -18,33 +18,23 @@ image bg bloody hallway = "images/bg/bloody_hallway.png"
 ## DEATH ENDING 1
 label death_ending_1:
     window hide
-
     scene bg bloody hallway at elongated_bg
-
     with fade
-
     pause 2.5 
 
     h "This hallway is marked with blood"
 
     play sound "audio/footsteps_in_forest.wav"
-
     #pause 4.0
-
     show bg bloody hallway at fp_step_zoom(1.0, 1.05, 0.3), fp_step_bob
-
     #pause 0.5
-
     show bg bloody hallway at fp_step_zoom(1.0, 1.15, 1.1)
-
     show bg bloody hallway at fp_step_zoom(1.0, 1.25, 2.1), fp_step_bob 
     #play sound "sfx/footstep.ogg"
     pause 2.5
 
     play sound "audio/death_door.mp3"
-
     pause 4.0
-
     play music "audio/reitougohan_organ.mp3" fadein 1.0
 
     call cutscene_girl_falls
@@ -53,7 +43,7 @@ label death_ending_1:
     g "Don't hesitate now. Deal the final blow while she's incapacitated!"
 
     window hide
-
+    
     menu(time=3.0, timeout="too_slow"):
         "Take out your sword and kill the princess":
             scene black

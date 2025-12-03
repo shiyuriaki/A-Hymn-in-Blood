@@ -4,7 +4,7 @@
 
 define v = Character("Vampire")
 define s = Character("Seraphine")
-define h = Character("Leona")
+define h = Character("Leona", who_color="#ffffff", who_outlines=[(3, "#29201F", 0, 0)])
 define h_t = Character(
     "Leona",
     what_italic = True,
@@ -154,13 +154,13 @@ label start:
             "Trust the voice":
                 window show
 
-                h "Really? Then I must thank you since I have actually never been outside the village before"
+                h "Really? Then I must thank you since I have actually never been outside the village before."
 
                 g "No problem~ Just follow my lead and you will have no issues. I can't guarantee otherwise tho...^v^"
 
                 h "Okay then what should I do?"
 
-                g "Just keep going forward and remember, don't stop"
+                g "Just keep going forward and remember, don't stop."
                 jump forest_adv
             
             "Question the voice":

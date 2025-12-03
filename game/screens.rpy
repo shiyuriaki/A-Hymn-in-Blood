@@ -96,35 +96,30 @@ style frame:
 ## https://www.renpy.org/doc/html/screen_special.html#say
 
 screen say(who, what):
-
-    # NAMEBOX
-    if who is not None:
-        frame:
-            background Frame("gui/overlay/namebox.png", 30, 30)
-            xalign 0.2
-            ypos 0.64
-            xsize 500
-            padding (40, 20)
-
-            text who id "who":
-                size 35
-                color "#100101"
-                xalign 0.5
-
+    
     # TEXTBOX
     window:
         id "window"
         background Frame("gui/overlay/textbox.png", 20, 20)
         xalign 0.5
-        yalign 0.95
+        yalign 0.97
         padding (15, 25, 60, 20)   # ← LEFT, TOP, RIGHT, BOTTOM padding
 
-        text what id "what"
+        text what id "what"  
 
-                
+    # NAMEBOX
+    if who is not None:
+        frame:
+            background Frame("gui/overlay/namebox.png", 30, 30)
+            xalign 0.18
+            ypos 0.67
+            xsize 500
+            padding (20, 15)
+
+            text who id "who":
+                color "#100101"
+                xalign 0.5          
                
-
-
     ## If there's a side image, display it above the text. Do not display on the
     ## phone variant - there's no room.
     if not renpy.variant("small"):
@@ -175,6 +170,9 @@ style say_dialogue:
     ypos gui.dialogue_ypos
 
     adjust_spacing False
+
+style say_two_window_vbox:
+    order_reverse True
 
 ## Input screen ################################################################
 ##
@@ -292,9 +290,9 @@ screen quick_menu():
             textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
             textbutton _("Auto") action Preference("auto-forward", "toggle")
             textbutton _("Save") action ShowMenu('save')
-            textbutton _("Q.Save") action QuickSave()
-            textbutton _("Q.Load") action QuickLoad()
-            textbutton _("Prefs") action ShowMenu('preferences')
+            #textbutton _("Q.Save") action QuickSave()
+            #textbutton _("Q.Load") action QuickLoad()
+            textbutton _("Settings") action ShowMenu('preferences')
 
 
 ## This code ensures that the quick_menu screen is displayed in-game, whenever
@@ -327,8 +325,9 @@ screen navigation():
 
     vbox:
         style_prefix "navigation"
-
+    
         xpos gui.navigation_xpos
+    
         yalign 0.5
 
         spacing gui.navigation_spacing
@@ -345,7 +344,7 @@ screen navigation():
 
         textbutton _("Load") action ShowMenu("load")
 
-        textbutton _("Preferences") action ShowMenu("preferences")
+        textbutton _("Settings") action ShowMenu("preferences")
 
         if _in_replay:
 
@@ -355,12 +354,13 @@ screen navigation():
 
             textbutton _("Main Menu") action MainMenu()
 
-        textbutton _("About") action ShowMenu("about")
+        if main_menu:
+            textbutton _("About") action ShowMenu("about")
 
-        if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
+        #if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
 
             ## Help isn't necessary or relevant to mobile devices.
-            textbutton _("Help") action ShowMenu("help")
+            #textbutton _("Help") action ShowMenu("help")
 
         if renpy.variant("pc"):
 
@@ -405,8 +405,8 @@ screen main_menu():
     add "menu_bg" xalign 0.6 yalign 0.5
 
     ## This empty frame darkens the main menu.
-    frame:
-        style "main_menu_frame"
+    #frame:
+    #    style "main_menu_frame"
 
     ## The use statement includes another screen inside this one. The actual
     ## contents of the main menu are in the navigation screen.
@@ -780,7 +780,7 @@ screen preferences():
 
     tag menu
 
-    use game_menu(_("Preferences"), scroll="viewport"):
+    use game_menu(_("Settings"), scroll="viewport"):
 
         vbox:
 
