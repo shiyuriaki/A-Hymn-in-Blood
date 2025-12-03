@@ -2,11 +2,11 @@
 
 # CHARACTERS ############################################################
 
-define v = Character("Vampire")
+define v = Character("Lych")
 define s = Character("Seraphine")
-define h = Character("Leona")
+define h = Character("Lysette")
 define h_t = Character(
-    "Leona",
+    "Lysette",
     what_italic = True,
     what_color = "#b9dbed",
     what_prefix = "(",
@@ -79,7 +79,7 @@ label start:
 
     "In a far faraway world, there once existed a land blessed by the Sun Goddess Sunny."
 
-    "Her presence illuminated all of Eurasia and breathed life into the world."
+    "Her presence illuminated all of Yunara and breathed life into the world."
 
     "Under her reign, the people enjoyed endless harvest and long healthy lives."
 
@@ -127,23 +127,23 @@ label start:
     #"Hence, every century, a hero must be chosen at the goddess's behest to go conquer the beast of Lunaris Castle - the root of this world's misery - in order to protect their paradise"
 
     scene bg ceremony with fade #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief  #scene bg kneeling
-    c "Leona Cutting, you have been chosen."
+    c "Lysette Aurindel, you have been chosen."
 
     c "The goddess has appointed you as our village's hero."
 
-    c "At the top of the mountain in Castle Lutheran, there lurks a lych."
+    c "At the top of the mountain in Castle Lunaris, there lurks a lych."
 
     c "Its presence greatly threatens the safety of Solhaven."
 
     c "Thus, it is destined to be slain as we are the children of the Goddess SUNNY."
 
-    c "You must march up to Castle Lutheran and take down the lych, even at the cost of your life!"
+    c "You must march up to Castle Lunaris and take down the lych, even at the cost of your life!"
 
     c "Do you  accept this duty?"
 
     h "Yes, chief."
 
-    c "Take this holy sword HOLY as it can purify even the wretched undead."
+    c "Take this holy sword Claidheamh Solius as it can purify even the wretched undead."
 
     h "Thank you, chief. I swear by the knight's honor that I will kill the lych."
     
@@ -158,11 +158,11 @@ label start:
 
         "But her steps slowly came to a halt as color started to drain from her surroundings."
 
-        "The sky was pitch black with no sun to be seen and there was an endless expanse of forest, its boundaries stretching beyond the horizon"
+        "The sky was pitch black with no sun to be seen and there was an endless expanse of forest, its boundaries stretching beyond the horizon."
 
         "It was a stark difference from the Village of Solhaven, where the sky was blue and the sun always shined."
 
-        "Worry quickly settled into Leona as this was unlike what she had expected"
+        "Worry quickly settled into Leona as this was unlike what she had anticipated."
 
         h "I didn't expect the outside world to be this different... a colorless desolate jungle"
 
@@ -172,13 +172,13 @@ label start:
 
         g "I can help you with that"
 
+        "A mature woman's voice rang in Lysette's head, her tone laced with amusement."
+
         h "...Who are you?"
 
-        g "Relax child~ I was sent by the Goddess to help you on your little quest"
+        g "Relax child. I was sent by the Goddess to help you on your little quest."
 
-        "Leona heard a mature woman's voice in her head, laced with amusement."
-
-        "She could almost imagine her smiling down at her."
+        "Lysette could almost imagine her smiling down at her."
 
         h_t "She claims the goddess sent her to me"
 
