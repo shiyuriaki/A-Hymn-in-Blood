@@ -220,9 +220,14 @@ style input:
 ## https://www.renpy.org/doc/html/screen_special.html#choice
 
 screen choice(items):
+    #zorder 100
     style_prefix "choice"
 
     vbox:
+        xalign 0.5
+        ypos 405
+        yanchor 0.5
+        spacing gui.choice_spacing
         for i in items:
             textbutton i.caption action i.action
 
@@ -1661,7 +1666,7 @@ style slider_slider:
     xsize 900
 
 screen overload_sequence():
-    zorder 200
+    #zorder 200
     modal False
 
     # flags for each word instance (some repeat)
@@ -1698,67 +1703,67 @@ screen overload_sequence():
 
     # show each word when its flag turns True
     if w1:
-        text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#ff0000}NO{/color}{/size}" at overload_word((0.20, 0.20))
+        text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#711212}NO{/color}{/size}" at overload_word((0.20, 0.20))
     if w2:
-        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ff0000}HELP ME{/color}{/size}" at overload_word((0.75, 0.20))
+        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#630C00}HELP ME{/color}{/size}" at overload_word((0.75, 0.20))
     if w3:
         text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ff0000}I'M DYING{/color}{/size}" at overload_word((0.40, 0.15))
     if w4:
-        text "{font=fonts/Splash-Regular.ttf}{size=65}{color=#ff0000}PLEASE{/color}{/size}" at overload_word((0.15, 0.35))
+        text "{font=fonts/Splash-Regular.ttf}{size=65}{color=#A30101}PLEASE{/color}{/size}" at overload_word((0.15, 0.35))
     if w5:
         text "{font=fonts/Splash-Regular.ttf}{size=80}{color=#ff0000}STOP{/color}{/size}" at overload_word((0.90, 0.60))
     if w6:
         text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}AHHHH{/color}{/size}" at overload_word((0.50, 0.60))
     if w7:
-        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ff0000}CAN'T{/color}{/size}" at overload_word((0.40, 0.60))
+        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#A30101}CAN'T{/color}{/size}" at overload_word((0.40, 0.60))
 
     # REPEATS (same words again in new spots)
     if w8:
         text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ff0000}NO{/color}{/size}" at overload_word((0.05, 0.45))
     if w9:
-        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ff0000}HELP ME{/color}{/size}" at overload_word((0.40, 0.50))
+        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ff0000}HELP ME{/color}{/size}" at overload_word((0.15, 0.20))
     if w10:
-        text "{font=fonts/Splash-Regular.ttf}{size=45}{color=#ff0000}STOP{/color}{/size}" at overload_word((0.20, 0.40))
+        text "{font=fonts/Splash-Regular.ttf}{size=45}{color=#A30101}STOP{/color}{/size}" at overload_word((0.70, 0.70))
     if w11:
-        text "{font=fonts/Splash-Regular.ttf}{size=32}{color=#ff0000}PLEASE{/color}{/size}" at overload_word((0.27, 0.30))
+        text "{font=fonts/Splash-Regular.ttf}{size=32}{color=#ff0000}PLEASE{/color}{/size}" at overload_word((0.57, 0.30))
     if w12:
-        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#ff0000}I'M DRYING{/color}{/size}" at overload_word((0.30, 0.20))
+        text "{font=fonts/Splash-Regular.ttf}{size=60}{color=#92010F}I'M DRYING{/color}{/size}" at overload_word((0.20, 0.10))
     if w13:
-        text "{font=fonts/Splash-Regular.ttf}{size=73}{color=#ff0000}PLEASE HELP ME{/color}{/size}" at overload_word((0.50, 0.45))
+        text "{font=fonts/Splash-Regular.ttf}{size=73}{color=#ff0000}PLEASE HELP ME{/color}{/size}" at overload_word((0.50, 0.85))
     if w14:
         text "{font=fonts/Splash-Regular.ttf}{size=43}{color=#ff0000}AHHH{/color}{/size}" at overload_word((0.35, 0.10))
     if w15:
-        text "{font=fonts/Splash-Regular.ttf}{size=57}{color=#ff0000}I'M BEGGING YOU{/color}{/size}" at overload_word((0.45, 0.35))
+        text "{font=fonts/Splash-Regular.ttf}{size=57}{color=#711212}I'M BEGGING YOU{/color}{/size}" at overload_word((0.45, 0.65))
     if w16:
-        text "{font=fonts/Splash-Regular.ttf}{size=34}{color=#ff0000}WAAAA{/color}{/size}" at overload_word((0.14, 0.28))
+        text "{font=fonts/Splash-Regular.ttf}{size=34}{color=#ff0000}WAAAA{/color}{/size}" at overload_word((0.05, 0.13))
     if w17:
-        text "{font=fonts/Splash-Regular.ttf}{size=58}{color=#ff0000}NOOOO{/color}{/size}" at overload_word((0.35, 0.39))
+        text "{font=fonts/Splash-Regular.ttf}{size=58}{color=#ff0000}NOOOO{/color}{/size}" at overload_word((0.85, 0.39))
     if w18:
-        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#ff0000}PLEASE{/color}{/size}" at overload_word((0.45, 0.48))
+        text "{font=fonts/Splash-Regular.ttf}{size=55}{color=#A30101}PLEASE{/color}{/size}" at overload_word((0.45, 0.48))
     if w19:
-        text "{font=fonts/Splash-Regular.ttf}{size=78}{color=#ff0000}STOP{/color}{/size}" at overload_word((0.13, 0.50))
+        text "{font=fonts/Splash-Regular.ttf}{size=78}{color=#ff0000}STOP{/color}{/size}" at overload_word((0.13, 0.70))
     if w20:
         text "{font=fonts/Splash-Regular.ttf}{size=59}{color=#ff0000}HELP{/color}{/size}" at overload_word((0.55, 0.40))
     if w21:
-        text "{font=fonts/Splash-Regular.ttf}{size=89}{color=#ff0000}IT HURTS{/color}{/size}" at overload_word((0.45, 0.20))
+        text "{font=fonts/Splash-Regular.ttf}{size=89}{color=#ff0000}IT HURTS{/color}{/size}" at overload_word((0.35, 0.20))
     if w22:
-        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}IT HURTS SO MUCH{/color}{/size}" at overload_word((0.34, 0.40))
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}IT HURTS SO MUCH{/color}{/size}" at overload_word((0.84, 0.40))
     if w23:
-        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}HELP MEEEE{/color}{/size}" at overload_word((0.95, 0.20))
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#A30101}HELP MEEEE{/color}{/size}" at overload_word((0.95, 0.20))
     if w24:
         text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}PLEASE{/color}{/size}" at overload_word((0.45, 0.48))
     if w25:
-        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}NOOO{/color}{/size}" at overload_word((0.90, 0.18))
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#A30101}NOOO{/color}{/size}" at overload_word((0.90, 0.18))
     if w26:
-        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}AHHH{/color}{/size}" at overload_word((0.70, 0.20))
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}AHHH{/color}{/size}" at overload_word((0.70, 0.05))
     if w27:
-        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}CAN'T{/color}{/size}" at overload_word((0.85, 0.10))
+        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#711212}CAN'T{/color}{/size}" at overload_word((0.85, 0.10))
     if w28:
-        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}NO{/color}{/size}" at overload_word((0.60, 0.30))
+        text "{font=fonts/Splash-Regular.ttf}{size=100}{color=#ff0000}NO{/color}{/size}" at overload_word((0.60, 0.30))
     if w29:
-        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}NO{/color}{/size}" at overload_word((0.850, 0.40))
+        text "{font=fonts/Splash-Regular.ttf}{size=100}{color=#A30101}NOOOO{/color}{/size}" at overload_word((0.850, 0.40))
     if w30:
-        text "{font=fonts/Splash-Regular.ttf}{size=90}{color=#ff0000}NOOOO{/color}{/size}" at overload_word((0.70, 0.50))
+        text "{font=fonts/Splash-Regular.ttf}{size=100}{color=#ff0000}HELP ME PLEASE{/color}{/size}" at overload_word((0.70, 0.50))
 
     # turn flags on one by one (adjust timing as you like)
     timer 0.1  action SetScreenVariable("w1", True)

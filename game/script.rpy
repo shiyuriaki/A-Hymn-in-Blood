@@ -39,11 +39,11 @@ image bg swing1 = im.Scale("images/swing1.png", config.screen_width, config.scre
 image bg swing2 = im.Scale("images/swing2.png", config.screen_width, config.screen_height)
 image bg swing3 = im.Scale("images/swing3.png", config.screen_width, config.screen_height)
 image bg swing4 = im.Scale("images/swing4.png", config.screen_width, config.screen_height)
-image cg 1deadend1 = im.Scale("images/1death1.png", config.screen_width, config.screen_height)
-image cg 1deadend2 = im.Scale("images/1death2.png", config.screen_width, config.screen_height)
-image cg 1deadend3 = im.Scale("images/1death3.png", config.screen_width, config.screen_height)
-image cg 1deadend4 = im.Scale("images/1death4.png", config.screen_width, config.screen_height)
-image cg 1deadend5 = im.Scale("images/1death5.png", config.screen_width, config.screen_height)
+image 1dead1 = im.Scale("images/1death1.png", config.screen_width, config.screen_height)
+image 1dead2 = im.Scale("images/1death2.png", config.screen_width, config.screen_height)
+image 1dead3 = im.Scale("images/1death3.png", config.screen_width, config.screen_height)
+image 1dead4 = im.Scale("images/1death4.png", config.screen_width, config.screen_height)
+image 1dead5 = im.Scale("images/1death5.png", config.screen_width, config.screen_height)
 #image bg frame = "gui/overlay/textbox.png"
 
 # Flash overlays
@@ -277,6 +277,12 @@ label start:
 
                         "Leona could feel the woman chuckling and was about to retort back when suddenly--"
 
+                        window hide
+
+                        #scene black with fade
+
+                        pause 0.6
+
                         play sound "audio/jumpscare.mp3"
 
                         show red_flash:
@@ -287,9 +293,12 @@ label start:
 
                         pause 0.1
 
-                        h "Kheh arghhh"
+                        window show
 
-                        show cg 1dead1
+                        h "Kheh arghhh"
+                        
+
+                        show 1dead1 zorder 10
 
                         "Leona suddenly felt a sharp burst of pain, spreading from her head all throughout her body."
 
@@ -297,9 +306,7 @@ label start:
 
                         play sound "audio/falling.mp3"
 
-                        pause 1.5
-
-                        show cg 1dead2
+                        show 1dead2 zorder 11
 
                         pause 0.5
 
@@ -307,11 +314,12 @@ label start:
 
                         play sound "audio/heart_beat.mp3"
 
-                        pause 3.0
-
-                        show cg 1dead3
-                        show cg 1dead4
-                        show cg 1dead5
+                        show 1dead3 zorder 12
+                        pause 0.5
+                        show 1dead4 zorder 13
+                        pause 0.5
+                        show 1dead5 zorder 14
+                        pause 0.5
 
                         "As she laid in her own growing pool of blood surrounded by nothing but the barren land, Leona could feel death's icy grip on her coming closer and closer until she finally closed her eyes."
 

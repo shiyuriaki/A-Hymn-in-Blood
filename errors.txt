@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/enterhallway.rpy", line 97: ATL statement contains two expressions in a row; is one of them a misspelled property? If not, separate them with pass.
-    bg "failed_ending1"
-                       ^
+File "game/screens.rpy", line 224: 'model' is not a keyword argument or valid child of the screen statement.
+    model True
+         ^
 
 Ren'Py Version: Ren'Py 8.4.1.25072401
-Mon Dec  1 01:14:48 2025
+Tue Dec  2 23:20:29 2025

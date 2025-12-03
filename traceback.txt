@@ -1,51 +1,46 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "game/forest.rpy", line 19, in script
-    show text "{font=fonts/Splash-Regular.ttf}{size=100}{color=#ff0000}HELP ME!{/color}{/size}{/font}" \
-  File "<none>", line 1
-    "{font=fonts/Splash-Regular.ttf}{size=100}{color=#ff0000}HELP ME!{/color}{/size}{/font}" \
-                                                                                             ^
-SyntaxError: unexpected character after line continuation character
+NameError: name 'f_t' is not defined. Did you mean: 'h_t'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "game/forest.rpy", line 21, in script
+    f_t "It's eeriely silent here"
+Exception: Sayer 'f_t' is not defined.
 
 -- Full Traceback ------------------------------------------------------------
 
 Traceback (most recent call last):
-  File "game/forest.rpy", line 19, in script
-    show text "{font=fonts/Splash-Regular.ttf}{size=100}{color=#ff0000}HELP ME!{/color}{/size}{/font}" \
-  File "renpy/ast.py", line 1357, in execute
-    show_imspec(self.imspec, atl=getattr(self, "atl", None))
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/ast.py", line 730, in show_imspec
-    renpy.config.show(
-    ~~~~~~~~~~~~~~~~~^
-        name, at_list=at_list, layer=layer, what=expression, zorder=zorder, tag=tag, behind=behind, atl=atl
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "renpy/exports/displayexports.py", line 486, in show
-    if not base.find_target() and renpy.config.missing_show:
-           ~~~~~~~~~~~~~~~~^^                               
-  File "renpy/display/image.py", line 444, in find_target
-    self.target = target._duplicate(a)
-                  ~~~~~~~~~~~~~~~~~^^^
-  File "renpy/text/extras.py", line 267, in _duplicate
-    string = renpy.python.py_eval(param)
-             ~~~~~~~~~~~~~~~~~~~~^^^^^^^
-  File "renpy/python.py", line 1290, in py_eval
-    code = py_compile(code, "eval")
-           ~~~~~~~~~~^^^^^^^^^^^^^^
-  File "renpy/python.py", line 1247, in py_compile
-    raise e
-  File "renpy/python.py", line 1177, in py_compile
-    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, True)
-           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "<none>", line 1
-    "{font=fonts/Splash-Regular.ttf}{size=100}{color=#ff0000}HELP ME!{/color}{/size}{/font}" \
-                                                                                             ^
-SyntaxError: unexpected character after line continuation character
+  File "renpy/ast.py", line 625, in eval_who
+    return renpy.python.py_eval(who)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "renpy/python.py", line 1292, in py_eval
+    return py_eval_bytecode(code, globals, locals)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/python.py", line 1285, in py_eval_bytecode
+    return eval(bytecode, globals, locals)
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<none>", line 1, in <module>
+NameError: name 'f_t' is not defined. Did you mean: 'h_t'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "game/forest.rpy", line 21, in script
+    f_t "It's eeriely silent here"
+  File "renpy/ast.py", line 2915, in execute
+    Say.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "renpy/ast.py", line 956, in execute
+    who = eval_who(self.who, self.who_fast)
+          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/ast.py", line 627, in eval_who
+    raise Exception("Sayer '%s' is not defined." % who)
+Exception: Sayer 'f_t' is not defined.
 
 Windows-11-10.0.26200-SP0 AMD64
 Ren'Py 8.4.1.25072401
 AHymninBlood 1.0
-Sat Nov 29 18:30:02 2025
+Tue Dec  2 23:21:26 2025
