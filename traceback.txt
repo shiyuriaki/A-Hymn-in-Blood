@@ -1,46 +1,57 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
-While running game code:
-NameError: name 'f_t' is not defined. Did you mean: 'h_t'?
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "game/forest.rpy", line 21, in script
-    f_t "It's eeriely silent here"
-Exception: Sayer 'f_t' is not defined.
+Compiling ATL code at game/deathendings.rpy:33
+  File "game/deathendings.rpy", line 32, in script
+    show bg bloody hallway at fp_step_zoom(1.0, 1.25, 2.1):
+Exception: Expression '0.2' is not an ATL transform, and so cannot be included in an ATL interpolation.
 
 -- Full Traceback ------------------------------------------------------------
 
 Traceback (most recent call last):
-  File "renpy/ast.py", line 625, in eval_who
-    return renpy.python.py_eval(who)
-           ~~~~~~~~~~~~~~~~~~~~^^^^^
-  File "renpy/python.py", line 1292, in py_eval
-    return py_eval_bytecode(code, globals, locals)
-           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/python.py", line 1285, in py_eval_bytecode
-    return eval(bytecode, globals, locals)
-           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "<none>", line 1, in <module>
-NameError: name 'f_t' is not defined. Did you mean: 'h_t'?
+  File "game/deathendings.rpy", line 32, in script
+    show bg bloody hallway at fp_step_zoom(1.0, 1.25, 2.1):
+  File "renpy/ast.py", line 1357, in execute
+    show_imspec(self.imspec, atl=getattr(self, "atl", None))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/ast.py", line 730, in show_imspec
+    renpy.config.show(
+    ~~~~~~~~~~~~~~~~~^
+        name, at_list=at_list, layer=layer, what=expression, zorder=zorder, tag=tag, behind=behind, atl=atl
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "renpy/exports/displayexports.py", line 513, in show
+    sls.add(
+    ~~~~~~~^
+        layer,
+        ^^^^^^
+    ...<8 lines>...
+        transient=transient,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "renpy/display/scenelists.py", line 464, in add
+    thing.visit_all(lambda d: None)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "renpy/display/displayable.py", line 423, in visit_all
+    for d in self.visit():
+             ~~~~~~~~~~^^ 
+  File "renpy/atl.py", line 821, in visit
+    block = self.compile()
+            ~~~~~~~~~~~~^^
+  File "renpy/atl.py", line 732, in compile
+    block = self.atl.compile(self.context)
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "renpy/atl.py", line 926, in compile
+    statements = [i.compile(ctx) for i in self.statements]
+                  ~~~~~~~~~^^^^^                          
+  File "renpy/atl.py", line 1288, in compile
+    raise Exception(
+        "Expression %r is not an ATL transform, and so cannot be included in an ATL interpolation." % expr
+    )
+Exception: Expression '0.2' is not an ATL transform, and so cannot be included in an ATL interpolation.
 
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "game/forest.rpy", line 21, in script
-    f_t "It's eeriely silent here"
-  File "renpy/ast.py", line 2915, in execute
-    Say.execute(self)
-    ~~~~~~~~~~~^^^^^^
-  File "renpy/ast.py", line 956, in execute
-    who = eval_who(self.who, self.who_fast)
-          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/ast.py", line 627, in eval_who
-    raise Exception("Sayer '%s' is not defined." % who)
-Exception: Sayer 'f_t' is not defined.
-
-Windows-11-10.0.26200-SP0 AMD64
+Windows-11-10.0.26100-SP0 AMD64
 Ren'Py 8.4.1.25072401
 AHymninBlood 1.0
-Tue Dec  2 23:21:26 2025
+Wed Dec  3 19:14:01 2025

@@ -10,22 +10,30 @@ label loop1_enterhallway:
     show bg hallway at fp_step_zoom(1.0, 1.05, 0.3), fp_step_bob
     #pause 0.5
     show bg hallway at fp_step_zoom(1.0, 1.15, 1.1)
-    show bg hallway at fp_step_zoom(1.0, 1.25, 2.1), fp_step_bob 
-    show bg hallway at fp_step_zoom(1.0, 1.35, 2.5), fp_step_bob 
+    show bg hallway at fp_step_zoom(1.0, 1.35, 3.1):
+        linear 3.1 yalign 0.6
+        fp_step_bob 
+    show bg hallway at fp_step_zoom(1.0, 1.55, 3.5):
+        linear 3.1 yalign 0.7
+        fp_step_bob 
+    
     pause 2.5
     play sound "audio/death_door.mp3"
     pause 4.0
 
-    scene swing closed neutral:
-        zoom 1.0
-        xalign 0.5
-        yalign 0.35
+    play music "audio/monokuronohibi.mp3" fadein 1.0
 
-    pause 2.0
+    scene swing closed neutral:
+        xalign 0.5
+        yalign 0.9
+        zoom 0.7
+        linear 12.0 xalign 0.5 yalign 0.35
+    with Fade(2.0, 0.0, 5.0)
+    pause 7.0
 
     menu:
-        "Question if she's the vampire":
-            h "...Is she the vampire?"
+        "Question if she's the lich":
+            h "...Is she the lich?"
 
             g "Yes, she is."
             g "Who else besides her would look that wretched."
@@ -34,7 +42,7 @@ label loop1_enterhallway:
             menu:
                 "Question the voice internally":
                     h_t "What is she talking about?"
-                    h_t "The vampire is the definition of a beauty."
+                    h_t "The lich is the definition of a beauty."
 
                 "Question the voice externally":
                     h "What are you talking about?"
@@ -94,36 +102,36 @@ label vamp_open:
     show swing norm neutral
 
     menu:
-        "Question the vampire internally":
+        "Question the lich internally":
             h_t "Guinea pig? Is she talking about ME??"
 
             show swing disappointed
             v "Well it's obvious why she chose you. You're the spitting image of her."
             show swing closed neutral
 
-            v "That narcissist of course wont' let go of any opportunity to flaunt herself."
+            v "That narcissist of course won't let go of any opportunity to flaunt herself."
 
             h_t "...I don't appreciete how she's comparing me to a narcissist."
 
             g "Hah. Look who's talking."
-            g "Hey Leona. Are you truly going to stand there looking stupid, listening to the words of a monster?"
+            g "Hey Lysette. Are you truly going to stand there looking stupid, listening to the words of a monster?"
             g "Kill her now before she continues to pollute this world any longer with her presence."
 
             h_t "Right. For the sake of my family."
 
             jump draw_sword
 
-        "Question the vampire externally":
-            h "Who are you calling brute, vampire?"
+        "Question the lich externally":
+            h "Who are you calling brute, lich?"
 
             v "You, of course."
             v "Intruding into my castle, just like a snake I once knew."
 
             v "Slithering and sliding about, unable to keep her slimy hands to herself."
-            #put an image of vampire tilting her head, maybe to give a menacing vibe
+            #put an image of lich tilting her head, maybe to give a menacing vibe
             v "Do you know what happens to unwelcome guests, stranger?"
 
-            g "Careful Leona. She's preparing to attack."
+            g "Careful Lysette. She's preparing to attack."
             g "Strike first to gain the upper hand."
 
             jump draw_sword
@@ -131,7 +139,7 @@ label vamp_open:
 
         "Introduce yourself cautiously":
             h "My apologies. I have no clue of the guinnea pig you mentioned."
-            h "My name is Leona, may I know your name?"
+            h "My name is Lysette, may I know your name?"
 
             v "Hmm. You don't deserve to know it yet."
 
@@ -155,26 +163,26 @@ label vamp_open:
             show swing disappointed
             v "The amount of suffering, the pain-{w=0.2}{cps=20}—{/cps}"
 
-            g "LEONA!. For every second you waste talking to her, the chances of your family dying increases!!!"
+            g "Lysette!. For every second you waste talking to her, the chances of your family dying increases!!!"
             g "Are you going to risk your family's safety just to hear this filthy being talk?"
 
             h "...No, you're right. I have to protect my family."
 
             jump draw_sword
 
-        "Draw your sword to kill the vampire":
+        "Draw your sword to kill the lich":
             #picture of sword pointing
             jump draw_sword
 
 label draw_sword:
     #picture of sword being drawn
-    #picture of vampire being sad
+    #picture of lich being sad
     show swing sad
     v "Are you going to kill me now?"
 
     show swing hahah red
-    #picture of vampire being cynical
-    v "{size=+20}HAHAHA."
+    #picture of lich being cynical
+    v "{sc}{size=+20}HAHAHA."
 
     show swing smile red
     v "Oh how ironic that the golden sun hero can only prove their worth by killing another."
@@ -185,13 +193,13 @@ label draw_sword:
             h_t "She's right."
             h_t "What kind of hero am I to reap another's soul for the benefit of mine?"
 
-            g "Oh Leona, don't listen to a madman's rambling."
+            g "Oh Lysette, don't listen to a mad thing's rambling."
             g "You are the savior of this whole whilst she is the villain."
             g "SO STOP WASTING TIME AND KILL HER!!!"
             window hide
             #image of sword drawn
 
-        "Ignore the vampire's rambling":
+        "Ignore the lich's rambling":
             h_t "I get it now."
             h_t "She's gone mad. It's useless to continue listening to her."
             window hide
@@ -200,6 +208,7 @@ label draw_sword:
     show swing smile red at fp_step_sequence
     pause 0.4
     scene black
+    stop music
     play sound "audio/stabbing.mp3"
     with vpunch
     pause 2.0
@@ -209,14 +218,14 @@ label draw_sword:
         xalign 0.3
         yalign 0.45
     with Dissolve(2.0)
-            #"The vampire's body is now bloody and gory."
+            #"The lich's body is now bloody and gory."
     pause 2.0
     window show
 
     v "You will regret this."
 
             #blood would fill the screen
-    show 1death 1
+    #show 1death 1
     play sound "audio/heart_beat.mp3"
             #show effect of falling
     with vpunch
@@ -225,13 +234,13 @@ label draw_sword:
     h "Kehhh...huh..."
     h "My head's getting dizzy."
 
-    show 1death 2
+    # show 1death 2
     camera at stumble_cam
     pause 0.7
     show vampdeath neutral:
         rotate 75
-        zoom 0.8
-        xalign 0.35
+        zoom 0.95
+        xalign 0.4
         yalign 0.3
     with vpunch
     pause 0.7

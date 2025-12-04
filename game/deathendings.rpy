@@ -28,8 +28,11 @@ label death_ending_1:
     #pause 4.0
     show bg bloody hallway at fp_step_zoom(1.0, 1.05, 0.3), fp_step_bob
     #pause 0.5
-    show bg bloody hallway at fp_step_zoom(1.0, 1.15, 1.1)
-    show bg bloody hallway at fp_step_zoom(1.0, 1.25, 2.1), fp_step_bob 
+    show bg bloody hallway at fp_step_zoom(1.0, 1.15, 3.1):
+        linear 3.1 yalign 0.6
+    show bg bloody hallway at fp_step_zoom(1.0, 1.55, 3.1):
+        linear 3.1 yalign 0.7
+        fp_step_bob 
     #play sound "sfx/footstep.ogg"
     pause 2.5
 
@@ -41,18 +44,17 @@ label death_ending_1:
     #call cutscene_girl_falls 
 
     g "Don't hesitate now. Deal the final blow while she's incapacitated!"
-
-    window hide
     
     menu(time=3.0, timeout="too_slow"):
-        "Take out your sword and kill the princess":
+        "Take out your sword and kill the lich":
+            stop music
             scene black
             play sound "audio/stabbing.mp3"
             with vpunch
             pause 2.0
             scene bg vamp_killed
             with Dissolve(2.0)
-            #"The vampire's body is now bloody and gory."
+            #"The lich's body is now bloody and gory."
 
             window show
 
@@ -84,13 +86,13 @@ label death_ending_1:
     
             jump loopingpoint
 
-        "Question the vampire's state":
-            "Wait, why's the vampire in this state?"
+        "Question the lich's state":
+            "Wait, why's the lich in this state?"
             jump too_slow
 
     label too_slow:
         stop music
-        "Vampire's eyes suddenly open, crying bloody tears."
+        "lich's eyes suddenly open, crying bloody tears."
         with vpunch
         "She appears soulless and lunges at the hero and devours her"
         scene deadending1:
@@ -107,7 +109,6 @@ label death_ending_1:
 label cutscene_girl_falls:
 
     window hide
-
     # 1) Show hallway first
 
     scene black
@@ -142,7 +143,6 @@ label cutscene_girl_falls:
     with vpunch         # screen shake on recoil
     pause 0.5
 
-    window show
     h "W-what the hell?!"
 
     return

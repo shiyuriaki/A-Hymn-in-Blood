@@ -337,9 +337,8 @@ screen navigation():
     vbox:
         style_prefix "navigation"
     
-        xpos gui.navigation_xpos
-    
-        yalign 0.5
+        xpos 100
+        ypos 300
 
         spacing gui.navigation_spacing
 
@@ -421,7 +420,25 @@ screen main_menu():
 
     ## The use statement includes another screen inside this one. The actual
     ## contents of the main menu are in the navigation screen.
-    use navigation
+
+    vbox:
+        xpos 350
+        ypos 300
+        style_prefix "main_menu_nav"
+        
+        textbutton _("Start") action Start()
+
+        textbutton _("Load") action ShowMenu("load")
+
+        textbutton _("Settings") action ShowMenu("preferences")
+
+        textbutton _("About") action ShowMenu("about")
+
+        if renpy.variant("pc"):
+
+            ## The quit button is banned on iOS and unnecessary on Android and
+            ## Web.
+            textbutton _("Quit") action Quit(confirm=not main_menu)
 
     if gui.show_name:
 
@@ -462,6 +479,12 @@ style main_menu_title:
 
 style main_menu_version:
     properties gui.text_properties("version")
+
+style main_menu_nav_button is button
+style main_menu_nav_button_text is button_text:
+    properties gui.text_properties("main_menu")
+    size 60
+    outlines [(5, "#000000", 0, 0)]
 
 
 ## Game Menu screen ############################################################
