@@ -104,7 +104,7 @@ label splashscreen:
 #########################################################################
 # GAME STATES HERE ######################################################
 label start:
-    default looping = 0
+    #default looping = 0
     stop music fadeout 1.0
     scene black with fade
 
@@ -194,7 +194,6 @@ label start:
         h_t "But how can I know if she's telling the truth?"
 
         menu:
-            #set loop_choice
             "Trust the voice":
                 "Lysette knelt down with her head bowing, greeting the mysterious voice."
 
@@ -325,7 +324,9 @@ label start:
         h "Finally, I'm at the castle."
         h "This journey certainly was not a short one."
         
-        g "Then, go in and quickly slay the beast. You will be free after that ^v^"
+        g "Then, go in and quickly slay the beast."
+
+        g "Remember, don't be swayed by its words."
         
         window hide
 
@@ -333,25 +334,38 @@ label start:
         menu loop1_choice_1:
             set loop1_choices_1
             "Excitedly nods and barges in":
-                #"Lysette impatiently pushes open the castle door and barges in"
 
                 scene black
-
-                #"By recklessly rushing ahead in compelete darkness, she stumbles and crashes, causing a lot of damage"
-
-                play sound "audio/running.mp3"
-                pause 3.0
-                play sound "audio/glass_breaking.wav"
-                pause 2.0
                 window show
 
-                h "Ouch, what did I bump into? That stings."
 
-                #"Lysette gets up and rubs her head, mumbling"
+                "Lysette impatiently pushed open the castle door and barged in, only to be be greeted with pitch darkness."
 
-                h "Whatever."
-                g "Quick, we don't have time to waste. The beast is very close."
-                h "I know, I know"
+                "It didn't have much detterent on Lysette, who had been through the nightmare forest and had become accustomed to the dark."
+
+                #"Unfortunately, it didn't have much of an effect on Lysette, who had been through the nightmare forest and had become accustomed to the dark."
+
+                "Unable to contain her excitement, she recklessly rushed ahead, leaving dust in her trails."
+                play sound "audio/running.mp3"
+                pause 3.0
+
+                "Only to stumble into a vase and trip over, crashing into it."
+
+                #"By recklessly rushing ahead in compelete darkness, she stumbles and crashes, causing a lot of damage"
+                play sound "audio/glass_breaking.wav"
+                pause 2.0
+
+                "Lysette quickly gathered herself and got up rubbing her head."
+
+                h "Ouch, what did I bump into? Ohh, that stings."
+
+                h "I think I'm bleeding."
+
+                g "Hurry, the lich is right beyond this wall."
+
+                g "You must quickly reach her before she flees after the noise you made."
+
+                h "Right. I don't have time to waste on this."
 
                 window hide
                 play sound "audio/footsteps_in_forest.wav"
@@ -399,9 +413,5 @@ label start:
                 window hide
                 
                 jump loop1_enterhallway
-
-            "Wait.. this happened before" if looping > 0:
-                "Voice questions. No, you just got appointed as the Hero."
-                jump loop1_choice_1
 
     return
