@@ -170,6 +170,8 @@ label start:
 
         h "Tsk. What do I do?"
 
+        play sound "audio/goddess_entrance.mp3"
+
         g "I can help you with that"
 
         "A mature woman's voice rang in Lysette's head, her tone laced with amusement."

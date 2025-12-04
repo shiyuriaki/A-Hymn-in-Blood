@@ -13,7 +13,7 @@ label forest_adv:
     show bg forest at fp_step_zoom(1.0, 1.25, 2.1), fp_step_bob 
 
     show bg forest at fp_step_zoom(1.0, 1.35, 2.5), fp_step_bob 
-    #play sound "sfx/footstep.ogg"
+
     pause 1.5
 
     window show
@@ -45,36 +45,103 @@ label forest_adv:
         "Stop walking and grab your head":
             stop sound
             window show
-            h "Ugh what is this noise"
+            h "Ugh what is this cacophony of agony?"
 
-            g "Remember, don't stop walking ^v^"
+            h "I hear their pain and suffering."
 
-            h "Right, I have to focus on my mission."
+            menu:
+                "Turn around to help":
+                    "Lysette turned around, concerned."
 
-            h "Sorry, I don't have time to help you guys"
-            jump forest_ending
+                    scene black
 
-        "Stop walking and turn around":
-            stop sound
-            window show
-            h "What is going on?"
+                    "But what greeted her was just an endless expanse of darkness."
 
-            hide screen overload_sequence
+                    "Gone was the forest and its quiteness."
 
-            g "I told you to keep walking"
+                    "All she could hear was the screeching of pain and suffering."
 
-            window hide
+                    "Circling around her, threatening to overtake her mind."
 
-            scene bg death_scene
+                    "The noise grinded her nerves, and Lyzette could feel her mind splitting under the deafening pressure."
 
-            pause 2.0
+                    play sound "audio/falling.mp3"
 
-            return
+                    "Clutching her head, she stumbled to a nearby tree, smashing her head in the process" 
+
+                    play sound "audio/falling.mp3"
+
+                    "Wishing for just a second's reprieve, Lyzette continued banging her until her her vision clouded with blood and she could no longer see clearly."
+
+                    play sound "audio/falling.mp3"
+                    pause 0.2
+
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+
+                    "But the noises never stopped."
+
+                    "Rather they intensified and continued haunting Lyzette's mind until she could no longer endure it."
+
+                    "With shaky but determined hands, Lyzette pulled out her sword."
+
+                    h "I'm so sorry chief, I have failed you."
+
+                    h "But my mind has been driven mad by their voices."
+
+                    h "They have infected every inch of my brain and have eroded my will power and pride."
+
+                    h "I can tolerate this torture no more."
+
+                    "Gripping the sword tightly, she brought it to her neck and slashed."
+
+                    "Blood gushed out like a waterfall and Lyzette fell to the ground, taking her last few breaths."
+
+                    window hide
+
+                    hide screen overload_sequence
+
+                    scene bg death_scene
+
+                    pause 2.0
+
+                    return
+
+                  
+                "Keep walking":
+                    h "Unfortunately, I don't have time to help them."
+                    jump forest_ending
+
+
+        #"Stop walking and turn around":
+         #   stop sound
+          #  window show
+           # h "What is going on?"
+
+           # hide screen overload_sequence
+
+          #  g "I told you to keep walking"
+
+           # window hide
+
+            #scene bg death_scene
+
+            #pause 2.0
+
+            #return
 
         "Keep walking":
             window show
-            g "Good. Keep walking"
+            h "Unfortunately, I don't have time to help them."
             jump forest_ending
+           
 
 label forest_ending:
     show bg forest at fp_step_zoom(1.0, 1.25, 2.1), fp_step_bob
