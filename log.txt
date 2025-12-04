@@ -1,28 +1,28 @@
-2025-12-04 00:25:18 UTC
+2025-12-04 00:27:05 UTC
 Windows-11-10.0.26100-SP0
 Ren'Py 8.4.1.25072401
 
-Early init took 68 ms
-Loading error handling took 35 ms
-Loading script took 153 ms
-Loading save slot metadata took 36 ms
+Early init took 58 ms
+Loading error handling took 49 ms
+Loading script took 918 ms
+Loading save slot metadata took 35 ms
 Loading persistent took 0 ms
-Running init code took 64 ms
-Loading analysis data took 9 ms
+Running init code took 120 ms
+Loading analysis data took 6 ms
 Analyze and compile ATL took 3 ms
 Reloading save slot metadata took 17 ms
-Dump and make backups took 54 ms
+Dump and make backups took 59 ms
 Cleaning cache took 0 ms
-Making clean stores took 0 ms
-Initial gc took 58 ms
+Making clean stores took 1 ms
+Initial gc took 50 ms
 DPI scale factor: 1.250000
 nvdrs: Loaded, about to disable thread optimizations.
 nvdrs: b"Couldn't load nvlib." (can be ignored)
-Creating interface object took 6 ms
-Init translation took 0 ms
-Cleaning stores took 1 ms
-Load screen analysis took 31 ms
-Analyze screens took 1 ms
+Creating interface object took 5 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 25 ms
+Analyze screens took 6 ms
 Save screen analysis took 0 ms
 Save pyanalysis took 0 ms
-Save bytecode took 0 ms
+Save bytecode took 37 ms
