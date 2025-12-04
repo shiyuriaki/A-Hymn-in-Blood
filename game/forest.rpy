@@ -68,8 +68,11 @@ label forest_adv:
                     play sound "audio/falling.mp3"
 
                     "Clutching her head, she stumbled to a nearby tree, smashing her head in the process" 
+                    with vpunch
 
                     play sound "audio/falling.mp3"
+
+                    #show bloody overlay
 
                     "Wishing for just a second's reprieve, Lyzette continued banging her until her her vision clouded with blood and she could no longer see clearly."
 
@@ -102,6 +105,12 @@ label forest_adv:
 
                     "Gripping the sword tightly, she brought it to her neck and slashed."
 
+                    play sound "audio/slashing.mp3"
+
+                    pause 0.1
+
+                    play sound "stabbing.mp3"
+
                     "Blood gushed out like a waterfall and Lyzette fell to the ground, taking her last few breaths."
 
                     window hide
@@ -118,24 +127,6 @@ label forest_adv:
                 "Keep walking":
                     h "Unfortunately, I don't have time to help them."
                     jump forest_ending
-
-
-        #"Stop walking and turn around":
-         #   stop sound
-          #  window show
-           # h "What is going on?"
-
-           # hide screen overload_sequence
-
-          #  g "I told you to keep walking"
-
-           # window hide
-
-            #scene bg death_scene
-
-            #pause 2.0
-
-            #return
 
         "Keep walking":
             window show
