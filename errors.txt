@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/screens.rpy", line 274: expected ':' not found.
-    transform quick
-                   ^
+File "game/screens.rpy", line 224: 'model' is not a keyword argument or valid child of the screen statement.
+    model True
+         ^
 
 Ren'Py Version: Ren'Py 8.4.1.25072401
-Wed Dec  3 16:07:08 2025
+Tue Dec  2 23:20:29 2025

@@ -1,113 +1,46 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "game/script.rpy", line 157, in script
-    "It's a stark difference from the Village of Solhaven, where the sky is blue and the sun always shined."
-  File "game/screens.rpy", line 274, in execute
-    screen quick_menu():
-  File "game/screens.rpy", line 274, in execute
-    screen quick_menu():
-  File "game/screens.rpy", line 279, in execute
-    if quick_menu:
-  File "game/screens.rpy", line 281, in execute
-    hbox:
-  File "game/screens.rpy", line 295, in execute
-    for name, act in quick_items:
-  File "game/screens.rpy", line 296, in execute
-    imagebutton auto "gui/quick_menu/%s_%%s.png" % name:
-  File "game/screens.rpy", line 296, in keywords
-    imagebutton auto "gui/quick_menu/%s_%%s.png" % name:
-  File "game/screens.rpy", line 298, in <module>
-    at quick_icon
-       ^^^^^^^^^^
-NameError: name 'quick_icon' is not defined. Did you mean: 'quick_items'?
+NameError: name 'f_t' is not defined. Did you mean: 'h_t'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "game/forest.rpy", line 21, in script
+    f_t "It's eeriely silent here"
+Exception: Sayer 'f_t' is not defined.
 
 -- Full Traceback ------------------------------------------------------------
 
 Traceback (most recent call last):
-  File "game/script.rpy", line 157, in script
-    "It's a stark difference from the Village of Solhaven, where the sky is blue and the sun always shined."
-  File "renpy/ast.py", line 2915, in execute
-    Say.execute(self)
-    ~~~~~~~~~~~^^^^^^
-  File "renpy/ast.py", line 991, in execute
-    renpy.exports.say(who, what, *args, **kwargs)
-    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/exports/sayexports.py", line 129, in say
-    who(what, *args, **kwargs)
-    ~~~^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/character.py", line 1543, in __call__
-    self.do_display(who, what, cb_args=self.cb_args, dtt=dtt, **display_args)
-    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/character.py", line 1198, in do_display
-    display_say(who, what, self.do_show, **display_args)
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/character.py", line 888, in display_say
-    rv = renpy.ui.interact(mouse="say", type=type, roll_forward=roll_forward)
-         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/ui.py", line 304, in interact
-    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
-         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/display/core.py", line 2219, in interact
-    repeat, rv = self.interact_core(
-                 ~~~~~~~~~~~~~~~~~~^
-        preloads=preloads,
-        ^^^^^^^^^^^^^^^^^^
-    ...<4 lines>...
-        **kwargs,
-        ^^^^^^^^^
-    )  # type: ignore
-    ^                
-  File "renpy/display/core.py", line 2757, in interact_core
-    root_widget.visit_all(lambda d: d.per_interact())
-    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/display/displayable.py", line 432, in visit_all
-    d.visit_all(callback, seen)
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
-  File "renpy/display/displayable.py", line 432, in visit_all
-    d.visit_all(callback, seen)
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
-  File "renpy/display/displayable.py", line 432, in visit_all
-    d.visit_all(callback, seen)
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
-  File "renpy/display/screen.py", line 503, in visit_all
-    callback(self)
-    ~~~~~~~~^^^^^^
-  File "renpy/display/core.py", line 2757, in <lambda>
-    root_widget.visit_all(lambda d: d.per_interact())
-                                    ~~~~~~~~~~~~~~^^ 
-  File "renpy/display/screen.py", line 514, in per_interact
-    self.update()
-    ~~~~~~~~~~~^^
-  File "renpy/display/screen.py", line 715, in update
-    self.screen.function(**self.scope)
-    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
-  File "game/screens.rpy", line 274, in execute
-    screen quick_menu():
-  File "game/screens.rpy", line 274, in execute
-    screen quick_menu():
-  File "game/screens.rpy", line 279, in execute
-    if quick_menu:
-  File "game/screens.rpy", line 281, in execute
-    hbox:
-  File "game/screens.rpy", line 295, in execute
-    for name, act in quick_items:
-  File "game/screens.rpy", line 296, in execute
-    imagebutton auto "gui/quick_menu/%s_%%s.png" % name:
-  File "game/screens.rpy", line 296, in keywords
-    imagebutton auto "gui/quick_menu/%s_%%s.png" % name:
+  File "renpy/ast.py", line 625, in eval_who
+    return renpy.python.py_eval(who)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^
   File "renpy/python.py", line 1292, in py_eval
     return py_eval_bytecode(code, globals, locals)
            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
   File "renpy/python.py", line 1285, in py_eval_bytecode
     return eval(bytecode, globals, locals)
            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "game/screens.rpy", line 298, in <module>
-    at quick_icon
-       ^^^^^^^^^^
-NameError: name 'quick_icon' is not defined. Did you mean: 'quick_items'?
+  File "<none>", line 1, in <module>
+NameError: name 'f_t' is not defined. Did you mean: 'h_t'?
 
-Windows-11-10.0.26100-SP0 AMD64
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "game/forest.rpy", line 21, in script
+    f_t "It's eeriely silent here"
+  File "renpy/ast.py", line 2915, in execute
+    Say.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "renpy/ast.py", line 956, in execute
+    who = eval_who(self.who, self.who_fast)
+          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/ast.py", line 627, in eval_who
+    raise Exception("Sayer '%s' is not defined." % who)
+Exception: Sayer 'f_t' is not defined.
+
+Windows-11-10.0.26200-SP0 AMD64
 Ren'Py 8.4.1.25072401
 AHymninBlood 1.0
-Wed Dec  3 16:07:04 2025
+Tue Dec  2 23:21:26 2025
