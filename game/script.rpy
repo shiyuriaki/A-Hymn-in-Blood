@@ -1,20 +1,45 @@
 ﻿# SCRIPT OF THE GAME GOES IN THIS FILE ##################################
 
+image ctc_blink:
+    "gui/ui_ctc.png"
+    zoom 0.05 yalign 0.95 xalign 0.86 #Adjust these numbers to fit your own textbox
+    linear 0.75 alpha 1.0
+    linear 0.75 alpha 0.5
+    repeat
+
 # CHARACTERS ############################################################
 
 define v = Character("Vampire")
 define s = Character("Seraphine")
-define h = Character("Leona", who_color="#ffffff", who_outlines=[(3, "#29201F", 0, 0)])
+define h = Character(
+    "Leona",
+    who_color="#ffffff",
+    who_outlines=[(3, "#29201F", 0, 0)],
+    ctc="ctc_blink",
+    ctc_position="fixed",
+)
+
 define h_t = Character(
     "Leona",
+    who_color="#ffffff",
+    who_outlines= [(3, "#29201F", 0, 0)],
     what_italic = True,
     what_color = "#b9dbed",
     what_prefix = "(",
     what_suffix = ")",
+    ctc="ctc_blink",
+    ctc_position="fixed",
 )
 
 define c = Character("Chief")
-define g = Character("Mysterious Voice")
+
+define g = Character(
+    "Mysterious Voice",
+    who_color="#ffffff",
+    who_outlines=[(3, "#29201F", 0, 0)],
+    ctc="ctc_blink",
+    ctc_position="fixed",
+)
 
 
 # IMAGES ################################################################
@@ -76,10 +101,7 @@ label start:
     pause 1.0
 
     # These display lines of dialogue.
-
-    window hide
     $ narrator = narrator_3rd
-    window show
 
     "In a far faraway world, there once existed a land blessed by the Sun Goddess Sunny."
     "Her presence illuminated all of Eurasia and breathed life into the world."

@@ -1,41 +1,50 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "game/screens.rpy", line 402, in execute
-  File "game/screens.rpy", line 402, in execute
-  File "game/screens.rpy", line 415, in execute
-    ## contents of the main menu are in the navigation screen.
-  File "game/screens.rpy", line 324, in execute
-    screen navigation():
-  File "game/screens.rpy", line 324, in execute
-    screen navigation():
-  File "game/screens.rpy", line 326, in execute
-    vbox:
-  File "game/screens.rpy", line 326, in keywords
-    vbox:
-  File "game/screens.rpy", line 329, in keywords
-    if game_menu:
-  File "game/screens.rpy", line 329, in <module>
-    if game_menu:
-       ^^^^^^^^^ 
-NameError: name 'game_menu' is not defined. Did you mean: 'main_menu'?
+  File "game/script.rpy", line 157, in script
+    "It's a stark difference from the Village of Solhaven, where the sky is blue and the sun always shined."
+  File "game/screens.rpy", line 274, in execute
+    screen quick_menu():
+  File "game/screens.rpy", line 274, in execute
+    screen quick_menu():
+  File "game/screens.rpy", line 279, in execute
+    if quick_menu:
+  File "game/screens.rpy", line 281, in execute
+    hbox:
+  File "game/screens.rpy", line 295, in execute
+    for name, act in quick_items:
+  File "game/screens.rpy", line 296, in execute
+    imagebutton auto "gui/quick_menu/%s_%%s.png" % name:
+  File "game/screens.rpy", line 296, in keywords
+    imagebutton auto "gui/quick_menu/%s_%%s.png" % name:
+  File "game/screens.rpy", line 298, in <module>
+    at quick_icon
+       ^^^^^^^^^^
+NameError: name 'quick_icon' is not defined. Did you mean: 'quick_items'?
 
 -- Full Traceback ------------------------------------------------------------
 
 Traceback (most recent call last):
-  File "renpy/common/_layout/screen_main_menu.rpym", line 28, in script
-    python hide:
-  File "renpy/ast.py", line 1187, in execute
-    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/python.py", line 1260, in py_exec_bytecode
-    exec(bytecode, globals, locals)
-    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/common/_layout/screen_main_menu.rpym", line 28, in <module>
-    python hide:
-  File "renpy/common/_layout/screen_main_menu.rpym", line 35, in _execute_python_hide
-    ui.interact()
-    ~~~~~~~~~~~^^
+  File "game/script.rpy", line 157, in script
+    "It's a stark difference from the Village of Solhaven, where the sky is blue and the sun always shined."
+  File "renpy/ast.py", line 2915, in execute
+    Say.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "renpy/ast.py", line 991, in execute
+    renpy.exports.say(who, what, *args, **kwargs)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/exports/sayexports.py", line 129, in say
+    who(what, *args, **kwargs)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1543, in __call__
+    self.do_display(who, what, cb_args=self.cb_args, dtt=dtt, **display_args)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1198, in do_display
+    display_say(who, what, self.do_show, **display_args)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 888, in display_say
+    rv = renpy.ui.interact(mouse="say", type=type, roll_forward=roll_forward)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "renpy/ui.py", line 304, in interact
     rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -73,32 +82,32 @@ Traceback (most recent call last):
   File "renpy/display/screen.py", line 715, in update
     self.screen.function(**self.scope)
     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
-  File "game/screens.rpy", line 402, in execute
-  File "game/screens.rpy", line 402, in execute
-  File "game/screens.rpy", line 415, in execute
-    ## contents of the main menu are in the navigation screen.
-  File "game/screens.rpy", line 324, in execute
-    screen navigation():
-  File "game/screens.rpy", line 324, in execute
-    screen navigation():
-  File "game/screens.rpy", line 326, in execute
-    vbox:
-  File "game/screens.rpy", line 326, in keywords
-    vbox:
-  File "game/screens.rpy", line 329, in keywords
-    if game_menu:
+  File "game/screens.rpy", line 274, in execute
+    screen quick_menu():
+  File "game/screens.rpy", line 274, in execute
+    screen quick_menu():
+  File "game/screens.rpy", line 279, in execute
+    if quick_menu:
+  File "game/screens.rpy", line 281, in execute
+    hbox:
+  File "game/screens.rpy", line 295, in execute
+    for name, act in quick_items:
+  File "game/screens.rpy", line 296, in execute
+    imagebutton auto "gui/quick_menu/%s_%%s.png" % name:
+  File "game/screens.rpy", line 296, in keywords
+    imagebutton auto "gui/quick_menu/%s_%%s.png" % name:
   File "renpy/python.py", line 1292, in py_eval
     return py_eval_bytecode(code, globals, locals)
            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
   File "renpy/python.py", line 1285, in py_eval_bytecode
     return eval(bytecode, globals, locals)
            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "game/screens.rpy", line 329, in <module>
-    if game_menu:
-       ^^^^^^^^^ 
-NameError: name 'game_menu' is not defined. Did you mean: 'main_menu'?
+  File "game/screens.rpy", line 298, in <module>
+    at quick_icon
+       ^^^^^^^^^^
+NameError: name 'quick_icon' is not defined. Did you mean: 'quick_items'?
 
 Windows-11-10.0.26100-SP0 AMD64
 Ren'Py 8.4.1.25072401
 AHymninBlood 1.0
-Wed Dec  3 12:45:18 2025
+Wed Dec  3 16:07:04 2025

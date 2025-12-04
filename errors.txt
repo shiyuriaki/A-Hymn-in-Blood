@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/screens.rpy", line 329: vbox expects a non-empty block.
-    if main_menu:
-                 ^
+File "game/screens.rpy", line 274: expected ':' not found.
+    transform quick
+                   ^
 
 Ren'Py Version: Ren'Py 8.4.1.25072401
-Wed Dec  3 13:24:08 2025
+Wed Dec  3 16:07:08 2025

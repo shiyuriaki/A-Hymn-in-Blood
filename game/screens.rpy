@@ -208,7 +208,6 @@ style input:
     xalign gui.dialogue_text_xalign
     xmaximum gui.dialogue_width
 
-
 ## Choice screen ###############################################################
 ##
 ## This screen is used to display the in-game choices presented by the menu
@@ -231,7 +230,7 @@ style choice_button_text is button_text
 
 style choice_vbox:
     xalign 0.5
-    ypos 405
+    ypos 800
     yanchor 0.5
 
     spacing gui.choice_spacing
@@ -272,6 +271,9 @@ screen timed_menu(items, timeout=5.0, default=None):
 ## The quick menu is displayed in-game to provide easy access to the out-of-game
 ## menus.
 
+transform quickmenu_icon:
+    zoom 0.03
+
 screen quick_menu():
 
     ## Ensure this appears on top of other screens.
@@ -285,15 +287,19 @@ screen quick_menu():
             xalign 0.5
             yalign 1.0
 
-            textbutton _("Back") action Rollback()
-            textbutton _("History") action ShowMenu('history')
-            textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
-            textbutton _("Auto") action Preference("auto-forward", "toggle")
-            textbutton _("Save") action ShowMenu('save')
-            #textbutton _("Q.Save") action QuickSave()
-            #textbutton _("Q.Load") action QuickLoad()
-            textbutton _("Settings") action ShowMenu('preferences')
-
+            $ quick_items = [
+            ("back", Rollback()),
+            ("history", ShowMenu("history")),
+            ("skip", Skip() ),
+            ("auto", Preference("auto-forward", "toggle")),
+            ("saveload", ShowMenu("save")),
+            ("settings", ShowMenu("preferences")),
+            ]
+            for name, act in quick_items:
+                imagebutton auto "gui/quick_menu/%s_%%s.png" % name:
+                    focus_mask True
+                    at quickmenu_icon
+                    action act
 
 ## This code ensures that the quick_menu screen is displayed in-game, whenever
 ## the player has not explicitly hidden the interface.

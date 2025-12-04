@@ -92,11 +92,9 @@ label vamp_open:
     v "Let me guess. Are you that brute's new guinea pig?"
 
     show swing norm neutral
-    window hide
 
     menu:
         "Question the vampire internally":
-            window show
             h_t "Guinea pig? Is she talking about ME??"
 
             show swing disappointed
@@ -116,7 +114,6 @@ label vamp_open:
             jump draw_sword
 
         "Question the vampire externally":
-            window show
             h "Who are you calling brute, vampire?"
 
             v "You, of course."
@@ -133,7 +130,6 @@ label vamp_open:
 
 
         "Introduce yourself cautiously":
-            window show
             h "My apologies. I have no clue of the guinnea pig you mentioned."
             h "My name is Leona, may I know your name?"
 
@@ -220,22 +216,24 @@ label draw_sword:
     v "You will regret this."
 
             #blood would fill the screen
-    show 1death 2
-    with vpunch
+    show 1death 1
     play sound "audio/heart_beat.mp3"
-    camera:
-        rotate 15
-        xalign 0.5
-        yalign 0.5
             #show effect of falling
-
+    with vpunch
     window show
 
     h "Kehhh...huh..."
     h "My head's getting dizzy."
 
-    show 1death 3 at stumble_cam
-    with None
+    show 1death 2
+    camera at stumble_cam
+    pause 0.7
+    show vampdeath neutral:
+        rotate 75
+        zoom 0.8
+        xalign 0.35
+        yalign 0.3
+    with vpunch
     pause 0.7
             
     h "What's happening to me?"
