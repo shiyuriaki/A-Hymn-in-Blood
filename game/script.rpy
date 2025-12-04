@@ -1,28 +1,55 @@
 ﻿# SCRIPT OF THE GAME GOES IN THIS FILE ##################################
 
+image ctc_blink:
+    "gui/ui_ctc.png"
+    zoom 0.05 yalign 0.95 xalign 0.86 #Adjust these numbers to fit your own textbox
+    linear 0.75 alpha 1.0
+    linear 0.75 alpha 0.5
+    repeat
+
 # CHARACTERS ############################################################
 
 define v = Character("Lych")
 define s = Character("Seraphine")
-define h = Character("Lysette")
+define h = Character(
+    "Lysette",
+    who_color="#ffffff",
+    who_outlines=[(3, "#29201F", 0, 0)],
+    ctc="ctc_blink",
+    ctc_position="fixed",
+)
+
 define h_t = Character(
     "Lysette",
+    who_color="#ffffff",
+    who_outlines= [(3, "#29201F", 0, 0)],
     what_italic = True,
     what_color = "#b9dbed",
     what_prefix = "(",
     what_suffix = ")",
+    ctc="ctc_blink",
+    ctc_position="fixed",
 )
 
 define c = Character("Chief")
-define g = Character("Mysterious Voice")
 
+define g = Character(
+    "Mysterious Voice",
+    who_color="#ffffff",
+    who_outlines=[(3, "#29201F", 0, 0)],
+    ctc="ctc_blink",
+    ctc_position="fixed",
+)
 
 # IMAGES ################################################################
 
+## TEMPORARY
 image dialogue1 = "images/dialogue1.jpg"
 image cg deadending1 = im.Scale("images/hang1.png", config.screen_width, config.screen_height)
 image vamp_hung = im.Scale("images/hung.png", config.screen_width, config.screen_height)
 image bg room = im.Scale("images/bg/room.png", config.screen_width, config.screen_height)
+
+## BACKGROUNDS
 #image bg world map = im.Scale("images/bg/map.png", config.screen_width, config.screen_height)
 image bg world map = im.Scale("images/bg/map.png", config.screen_width, config.screen_height)
 image bg ceremony = "images/bg/hero_kneeling.jpg"
@@ -31,20 +58,27 @@ image bg vamp_killed = im.Scale("images/bg/killed.png", config.screen_width, con
 image bg door = "images/bg/door.png"
 image bg failed_ending1 = im.Scale("images/bg/dead2.png", config.screen_width, config.screen_height)
 image bg failed_ending2 = im.Scale("images/bg/dead3.png", config.screen_width, config.screen_height)
+
 image cg blood_spill = im.Scale("images/blood-dripping.webp", config.screen_width, config.screen_height)
 image bg l_coughing = im.Scale("images/bg/coughing.png", config.screen_width, config.screen_height)
 image bg l_dying = im.Scale("images/bg/dying.png", config.screen_width, config.screen_height)
 image bg hallway = im.Scale("images/bg/hallway.png", config.screen_width, config.screen_height)
-image bg swing1 = im.Scale("images/swing1.png", config.screen_width, config.screen_height)
-image bg swing2 = im.Scale("images/swing2.png", config.screen_width, config.screen_height)
-image bg swing3 = im.Scale("images/swing3.png", config.screen_width, config.screen_height)
-image bg swing4 = im.Scale("images/swing4.png", config.screen_width, config.screen_height)
-image 1dead1 = im.Scale("images/1death1.png", config.screen_width, config.screen_height)
-image 1dead2 = im.Scale("images/1death2.png", config.screen_width, config.screen_height)
-image 1dead3 = im.Scale("images/1death3.png", config.screen_width, config.screen_height)
-image 1dead4 = im.Scale("images/1death4.png", config.screen_width, config.screen_height)
-image 1dead5 = im.Scale("images/1death5.png", config.screen_width, config.screen_height)
+
+# CUTSCENES ################################################################
+# VAMPIRE SWING
+image swing = im.Scale("images/CGs/swing", config.screen_width, config.screen_height)
+
+# VAMPIRE HUNG
+# image hung = im.Scale("images/CGs/hung", config.screen_width, config.screen_height)
+
+# VAMPIRE KILLED SCENE
+image vampdeath = im.Scale("images/CGs/death", config.screen_width, config.screen_height)
+
+# OVERLAYS ###############################################################
 #image bg frame = "gui/overlay/textbox.png"
+
+# Blood overlays
+image 1death = im.Scale("images/1death", config.screen_width, config.screen_height)   
 
 # Flash overlays
 image white_flash = Solid("#ffffff")
@@ -66,79 +100,45 @@ label start:
     # images directory to show it.
 
     scene bg world map with fade #this should be a map of the world #scene bg map
-
     pause 1.0
 
     # These display lines of dialogue.
-
-    window hide
-
     $ narrator = narrator_3rd
 
-    window show
-
     "In a far faraway world, there once existed a land blessed by the Sun Goddess Sunny."
-
     "Her presence illuminated all of Yunara and breathed life into the world."
-
     "Under her reign, the people enjoyed endless harvest and long healthy lives."
-
     "But then one day, the goddess vanished and with her departure, so did her her blessing disappear."
-
     "In a matter of seconds, there was no food, water, nor shelter and the people started falling sick."
-
     #"With one person came a hundred and the plague spread instantly like wildfire"
     "One person became a hundred and the plague spread instantly like wildfire."
-
     "The world fell into eternal darkness for a millenia to come."
-
     #transition image
-
     "In a small tucked away corner of the world was the Village of Solhaven."
-
     "They were a group of devoutees worshipping the Goddess Sunny."
-
     "Even in the time of darkness, they were still blessed with the sun's warm embrace."
-
     "The villagers lived in absolute utopia, knowing neither sickness nor misery."
-
     "But Solhaven had a tradition."
-
     "A hero had to be chosen every century to go slay a creature of evil."
-
     "A dreadful lich residing at Lunaris Castle, rumored to be the root of this world's misery."
-
     "It had existed since the beginning of the Goddess's disappearance."
-
     "Continuing to resurrect every century."
 
     #"Its presence threatened the safety of Solhaven"
-
     #"Thus, it's fated to be slain"
-
     #"Once upon a time, there existed a village found in utopia, living under the sun's warm embrace"
-    
     #"Solhaven was its name, a land blessed by the sun where the people were happy and prosperous, knowing neither sickness nor death"
-
     #"Yet the rest of the world unfortunately wasn't so lucky as it was often plagued by misfortune and hardship, residing in infinite darkness"
-
     #"Surrounded by the Forest of Ghosts, only the Village of Solhaven was spared due to the Sun Goddess's blessing"
-
     #"Hence, every century, a hero must be chosen at the goddess's behest to go conquer the beast of Lunaris Castle - the root of this world's misery - in order to protect their paradise"
 
     scene bg ceremony with fade #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief  #scene bg kneeling
     c "Lysette Aurindel, you have been chosen."
-
     c "The goddess has appointed you as our village's hero."
-
     c "At the top of the mountain in Castle Lunaris, there lurks a lych."
-
     c "Its presence greatly threatens the safety of Solhaven."
-
     c "Thus, it is destined to be slain as we are the children of the Goddess SUNNY."
-
     c "You must march up to Castle Lunaris and take down the lych, even at the cost of your life!"
-
     c "Do you  accept this duty?"
 
     h "Yes, chief."
@@ -146,7 +146,7 @@ label start:
     c "Take this holy sword Claidheamh Solius as it can purify even the wretched undead."
 
     h "Thank you, chief. I swear by the knight's honor that I will kill the lych."
-    
+
     c "Good. May the goddess be with you."
 
     h "Thank you."
@@ -155,19 +155,13 @@ label start:
         scene bg forest with fade 
 
         "With fire burning in her chest, Leona quickly packed her bags, grabbed her newly acquired sword and set out, determined to save her village."
-
         "But her steps slowly came to a halt as color started to drain from her surroundings."
-
         "The sky was pitch black with no sun to be seen and there was an endless expanse of forest, its boundaries stretching beyond the horizon."
-
         "It was a stark difference from the Village of Solhaven, where the sky was blue and the sun always shined."
-
         "Worry quickly settled into Leona as this was unlike what she had anticipated."
 
         h "I didn't expect the outside world to be this different... a colorless desolate jungle"
-
         h "Not good. I don't know how to navigate through this forest and certainly don't have the luxury to waste time"
-
         h "Tsk. What do I do?"
 
         play sound "audio/goddess_entrance.mp3"
@@ -183,46 +177,33 @@ label start:
         "Lysette could almost imagine her smiling down at her."
 
         h_t "She claims the goddess sent her to me"
-
         h_t "I would be honored to receive her favor"
-
         h_t "But how can I know if she's telling the truth?"
-
-        window hide
 
         menu:
             #set loop_choice
             "Trust the voice":
-                window show
-
                 "Leona knelt down with her head bowing, greeting the mysterious voice"
 
                 h "I am honored to be in your presence, your excellency."
-
                 h "You help is greatly apprecieted as I have never explored outside the village before."
 
                 g "Worry not child. As long as you follow my lead, I guarantee you will meet no accidents."
 
                 h "Thank you, your excellency."
-
                 h "I need your guidance on crossing this forest"
 
                 g "That is simple."
-
                 g "All you have to do is keep going forward."
-
                 g "But remember, don't stop walking once you have entered the forest"
 
                 h "I understand."
 
-           
                 jump forest_adv
             
             "Question the voice":
-                window show
 
                 h "Please excuse my rudeness, you excellency but may I ask for proof that you are the goddess' messenger?"
-
                 h "The goddess SUNNY is a sacred being in my heart, thus I need to be sure I'm not being deceived."
 
                 g "Hmmm. Provide proof?"
@@ -230,15 +211,12 @@ label start:
                 "Leona could feel her raising a questioning eyebrow."
 
                 g "A mere human dares question me?"
-
                 g "I'm afraid you don't have the qualifications yet."
 
                 h "..."
 
                 g "You see, I'm an omniscient entity."
-
                 g "I know all about your past, your fears and your shameful little secrets."
-
                 g "Accept the grace the goddess has offered or you're free to eternally wander around by yourself in the forest, unable to save your village."
 
                 menu voice_choices:
@@ -247,39 +225,27 @@ label start:
                         "Leona quickly knelt down with her head bowed."
 
                         h "Forgive me for my impudence, your excellency."
-
                         h "I didn't mean to offend you."
-
                         h "I simply adore the Goddess so much."
-
                         h "But I believe you and in the goddess' grace."
-                        
                         h "I hope you accept my dearest apologies and please lend me your wisdom on this journey."
 
                         g "Apologies accepted. But next time, your insolence won't be forgiven."
-
                         g "Now, go forward and don't stop once you start walking."
 
                         jump forest_adv
 
                     "Distrust the the voice":
                         h "..."
-
                         h "Forgive me for my insolence."
-
                         h "But do you suggest that I have so little ability that I require your assistance?"
-
                         h "That the goddess has made a mistake in choosing ME, to be the hero?"
-
                         h "I'm afraid I can't accept a voice that appeared out of nowhere as the Goddess' messenger."
-
                         h "In fact, how can I know you aren't the lych's servant?"
 
                         g "You are quite the rude child, aren't you?"
 
                         "Leona could feel the woman chuckling and was about to retort back when suddenly--"
-
-                        window hide
 
                         #scene black with fade
 
@@ -295,15 +261,12 @@ label start:
 
                         pause 0.1
 
-                        window show
-
                         h "Kheh arghhh"
                         
 
                         show 1dead1 zorder 10
 
                         "Leona suddenly felt a sharp burst of pain, spreading from her head all throughout her body."
-
                         "White hot blazing pain seared through her nervous system, clouding her vision with blood."
 
                         play sound "audio/falling.mp3"
@@ -328,21 +291,17 @@ label start:
                         stop sound
 
                         window hide
-
                         scene bg death_scene
-
                         pause 2.0
-
                         return
 
     label loopingpoint:
         stop sound
         hide screen overload_sequence
         scene bg door with fade
-        h "Finally, I'm at the castle"
-
-        h "This journey certainly was not a short one"
-
+        h "Finally, I'm at the castle."
+        h "This journey certainly was not a short one."
+        
         g "Then, go in and quickly slay the beast. You will be free after that ^v^"
         
         window hide
@@ -358,33 +317,23 @@ label start:
                 #"By recklessly rushing ahead in compelete darkness, she stumbles and crashes, causing a lot of damage"
 
                 play sound "audio/running.mp3"
-
                 pause 3.0
-
                 play sound "audio/glass_breaking.wav"
-
                 pause 2.0
-
                 window show
 
-                h "Ouch, what did I bump into? That stings"
+                h "Ouch, what did I bump into? That stings."
 
                 #"Leona gets up and rubs her head, mumbling"
 
-                h "Whatever"
-
-                g "Quick, we don't have time to waste. The beast is very close"
-
+                h "Whatever."
+                g "Quick, we don't have time to waste. The beast is very close."
                 h "I know, I know"
 
                 window hide
-
                 play sound "audio/footsteps_in_forest.wav"
-
                 pause 3.0
-
                 stop sound
-
                 jump death_ending_1 # deathendings.rpy
 
             "Solemnly gazes ahead and steadily opens the entrance":
@@ -396,9 +345,9 @@ label start:
 
                 h "I feel guilty, even if it belongs to a wretched vampire."
 
-                g "Nuh-uh. Stop right there. Remember, that vampire is the source of this world's calamity"
+                g "Nuh-uh. Stop right there. Remember, that vampire is the source of this world's calamity."
 
-                g "If you don't slay it now, your family and loved ones will all die soon"
+                g "If you don't slay it now, your family and loved ones will all die soon."
 
                 g "So stop hesitating and GO IN!"
                 window hide
