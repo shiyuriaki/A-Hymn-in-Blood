@@ -65,16 +65,16 @@ label forest_adv:
 
                     "The noise grinded her nerves, and Lyzette could feel her mind splitting under the deafening pressure."
 
-                    play sound "audio/falling.mp3"
-
                     "Clutching her head, she stumbled to a nearby tree, smashing her head in the process" 
-                    with vpunch
-
                     play sound "audio/falling.mp3"
+                    with vpunch
 
                     #show bloody overlay
 
                     "Wishing for just a second's reprieve, Lyzette continued banging her until her her vision clouded with blood and she could no longer see clearly."
+                    window hide
+                    play sound "audio/falling.mp3"
+                    pause 0.2
 
                     play sound "audio/falling.mp3"
                     pause 0.2
@@ -88,6 +88,29 @@ label forest_adv:
                     play sound "audio/falling.mp3"
 
                     pause 0.2
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+
+                    window show
 
                     "But the noises never stopped."
 
