@@ -273,11 +273,14 @@ label start:
                         show 1death 2 zorder 11
 
                         #pause 0.5
-
-                        "Unable to hold on, Leona collapsed to the ground, her own heartbeat roaring in her ears."
                         play sound "audio/falling.mp3"
 
-                        pause 1.0
+                        "Unable to hold on, Leona collapsed to the ground, her own heartbeat roaring in her ears."
+
+                        window hide
+                        #play sound "audio/falling.mp3"
+
+                        #pause 1.0
 
                         play sound "audio/heart_beat.mp3"
 
@@ -287,6 +290,8 @@ label start:
                         pause 0.5
                         show 1death 5 zorder 14
                         pause 0.5
+
+                        window show
 
                         "As she laid in her own growing pool of blood surrounded by nothing but the barren land, Leona could feel death's icy grip on her coming closer and closer until she finally closed her eyes."
 
