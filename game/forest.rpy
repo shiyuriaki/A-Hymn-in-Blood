@@ -44,7 +44,6 @@ label forest_adv:
         
         "Stop walking and grab your head":
             stop sound
-            window show
             h "Ugh what is this cacophony of agony?"
 
             h "I hear their pain and suffering."
@@ -57,26 +56,24 @@ label forest_adv:
 
                     "But what greeted her was just an endless expanse of darkness."
 
-                    "Gone was the forest and its quiteness."
+                    "Gone was the forest and its silence."
 
                     "All she could hear was the screeching of pain and suffering."
 
                     "Circling around her, threatening to overtake her mind."
 
-                    "The noise grinded her nerves, and Lyzette could feel her mind splitting under the deafening pressure."
+                    "The noise grinded her nerves, and Lysette could feel her mind splitting under the deafening pressure."
 
-                    "Clutching her head, she stumbled to a nearby tree, smashing her head in the process" 
                     play sound "audio/falling.mp3"
+
+                    "Clutching her head, she stumbled to a nearby tree, smashing her head in the process." 
                     with vpunch
 
                     show 1death 1
 
                     #show bloody overlay
 
-                    "Wishing for just a second's reprieve, Lyzette continued banging her until her her vision clouded with blood and she could no longer see clearly."
-                    window hide
-                    play sound "audio/falling.mp3"
-                    pause 0.2
+                    "Wishing for just a second's reprieve, Lysette continued banging her head until her vision clouded with blood and she could no longer see clearly."
 
                     play sound "audio/falling.mp3"
                     pause 0.2
@@ -140,9 +137,11 @@ label forest_adv:
 
                     "But the noises never stopped."
 
-                    "Rather they intensified and continued haunting Lyzette's mind until she could no longer endure it."
+                    "Rather they intensified and continued haunting Lysette's mind until she could no longer endure it."
 
-                    "With shaky but determined hands, Lyzette pulled out her sword."
+                    play sound "audio/sword_drawn.mp3" volume 0.5
+
+                    "With shaky but determined hands, Lysette pulled out her sword."
 
                     h "I'm so sorry chief, I have failed you."
 
@@ -160,7 +159,7 @@ label forest_adv:
 
                     play sound "stabbing.mp3"
 
-                    "Blood gushed out like a waterfall and Lyzette fell to the ground, taking her last few breaths."
+                    "Blood gushed out like a waterfall and Lysette fell to the ground, taking her last breath, free from the noises."
 
                     window hide
 
@@ -175,22 +174,24 @@ label forest_adv:
                     pause 2.0
 
                     return
-
                   
                 "Keep walking":
                     h "Unfortunately, I don't have time to help them."
                     jump forest_ending
+                    #hide screen overload_sequence
 
         "Keep walking":
             window show
             h "Unfortunately, I don't have time to help them."
             jump forest_ending
+            #hide screen overload_sequence
            
 
 label forest_ending:
+    hide screen overload_sequence
     show bg forest at fp_step_zoom(1.0, 1.25, 2.1), fp_step_bob
     play sound "audio/footsteps_in_forest.wav"
-    h "I can finally see the end of this forest now"
+    h "I can finally see the end of this forest now."
     jump loopingpoint
 
 

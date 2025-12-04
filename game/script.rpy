@@ -9,7 +9,7 @@ image ctc_blink:
 
 # CHARACTERS ############################################################
 
-define v = Character("Lych")
+define v = Character("Lich")
 define s = Character("Seraphine")
 define h = Character(
     "Lysette",
@@ -47,7 +47,7 @@ define g = Character(
 image dialogue1 = "images/dialogue1.jpg"
 image cg deadending1 = im.Scale("images/hang1.png", config.screen_width, config.screen_height)
 image vamp_hung = im.Scale("images/hung.png", config.screen_width, config.screen_height)
-image bg room = im.Scale("images/bg/room.png", config.screen_width, config.screen_height)
+image bg room = im.Scale("images/CGs/hung/hung_bg.png", config.screen_width, config.screen_height)
 
 ## BACKGROUNDS
 #image bg world map = im.Scale("images/bg/map.png", config.screen_width, config.screen_height)
@@ -65,13 +65,13 @@ image bg l_dying = im.Scale("images/bg/dying.png", config.screen_width, config.s
 image bg hallway = im.Scale("images/bg/hallway.png", config.screen_width, config.screen_height)
 
 # CUTSCENES ################################################################
-# VAMPIRE SWING
+# lich SWING
 image swing = im.Scale("images/CGs/swing", config.screen_width, config.screen_height)
 
-# VAMPIRE HUNG
+# lich HUNG
 # image hung = im.Scale("images/CGs/hung", config.screen_width, config.screen_height)
 
-# VAMPIRE KILLED SCENE
+# lich KILLED SCENE
 image vampdeath = im.Scale("images/CGs/death", config.screen_width, config.screen_height)
 
 # OVERLAYS ###############################################################
@@ -87,6 +87,19 @@ image red_flash = Solid("#a41a1a")   # optional, for a bloody flash
 init python:
     narrator_1st = Character(None, what_italic = True)   #first person POV
     narrator_3rd = Character(None)  #third person POV
+
+## SPLASH SCREEN IN BEGINNING
+image splash = "bubblesharks_studio.png"
+label splashscreen:
+    scene black
+    with Pause(1)
+    show splash at center
+    play sound "audio/bubble.mp3"
+    with dissolve
+    with Pause(2)
+    scene black with dissolve
+    with Pause(2)
+    return
 
 #########################################################################
 # GAME STATES HERE ######################################################
@@ -105,23 +118,23 @@ label start:
     # These display lines of dialogue.
     $ narrator = narrator_3rd
 
-    "In a far faraway world, there once existed a land blessed by the Sun Goddess Sunny."
+    "In a far faraway world, there once existed a land blessed by the Sun Goddess SUNNY."
     "Her presence illuminated all of Yunara and breathed life into the world."
     "Under her reign, the people enjoyed endless harvest and long healthy lives."
-    "But then one day, the goddess vanished and with her departure, so did her her blessing disappear."
+    "But then one day, the goddess vanished and with her departure, so did her blessing disappear."
     "In a matter of seconds, there was no food, water, nor shelter and the people started falling sick."
     #"With one person came a hundred and the plague spread instantly like wildfire"
     "One person became a hundred and the plague spread instantly like wildfire."
     "The world fell into eternal darkness for a millenia to come."
     #transition image
     "In a small tucked away corner of the world was the Village of Solhaven."
-    "They were a group of devoutees worshipping the Goddess Sunny."
+    "They were a group of devoutees worshipping the Goddess SUNNY."
     "Even in the time of darkness, they were still blessed with the sun's warm embrace."
     "The villagers lived in absolute utopia, knowing neither sickness nor misery."
     "But Solhaven had a tradition."
     "A hero had to be chosen every century to go slay a creature of evil."
     "A dreadful lich residing at Lunaris Castle, rumored to be the root of this world's misery."
-    "It had existed since the beginning of the Goddess's disappearance."
+    "It had existed since the beginning of the goddess's disappearance."
     "Continuing to resurrect every century."
 
     #"Its presence threatened the safety of Solhaven"
@@ -129,23 +142,23 @@ label start:
     #"Once upon a time, there existed a village found in utopia, living under the sun's warm embrace"
     #"Solhaven was its name, a land blessed by the sun where the people were happy and prosperous, knowing neither sickness nor death"
     #"Yet the rest of the world unfortunately wasn't so lucky as it was often plagued by misfortune and hardship, residing in infinite darkness"
-    #"Surrounded by the Forest of Ghosts, only the Village of Solhaven was spared due to the Sun Goddess's blessing"
+    #"Surrounded by the Forest of Ghosts, only the Village of Solhaven was spared due to the Sun goddess's blessing"
     #"Hence, every century, a hero must be chosen at the goddess's behest to go conquer the beast of Lunaris Castle - the root of this world's misery - in order to protect their paradise"
 
     scene bg ceremony with fade #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief  #scene bg kneeling
     c "Lysette Aurindel, you have been chosen."
     c "The goddess has appointed you as our village's hero."
-    c "At the top of the mountain in Castle Lunaris, there lurks a lych."
+    c "At the top of the mountain in Castle Lunaris, there lurks a lich."
     c "Its presence greatly threatens the safety of Solhaven."
     c "Thus, it is destined to be slain as we are the children of the Goddess SUNNY."
-    c "You must march up to Castle Lunaris and take down the lych, even at the cost of your life!"
+    c "You must march up to Castle Lunaris and take down the lich, even at the cost of your life!"
     c "Do you  accept this duty?"
 
     h "Yes, chief."
 
     c "Take this holy sword Claidheamh Solius as it can purify even the wretched undead."
 
-    h "Thank you, chief. I swear by the knight's honor that I will kill the lych."
+    h "Thank you, chief. I swear by the knight's honor that I will kill the lich."
 
     c "Good. May the goddess be with you."
 
@@ -154,48 +167,48 @@ label start:
     label forest:
         scene bg forest with fade 
 
-        "With fire burning in her chest, Leona quickly packed her bags, grabbed her newly acquired sword and set out, determined to save her village."
+        "With fire burning in her chest, Lysette quickly packed her bags, grabbed her newly acquired sword and set out, determined to save her village."
         "But her steps slowly came to a halt as color started to drain from her surroundings."
         "The sky was pitch black with no sun to be seen and there was an endless expanse of forest, its boundaries stretching beyond the horizon."
         "It was a stark difference from the Village of Solhaven, where the sky was blue and the sun always shined."
-        "Worry quickly settled into Leona as this was unlike what she had anticipated."
+        "Worry quickly settled into Lysette as this was unlike what she had anticipated."
 
-        h "I didn't expect the outside world to be this different... a colorless desolate jungle"
-        h "Not good. I don't know how to navigate through this forest and certainly don't have the luxury to waste time"
+        h "I didn't expect the outside world to be this different... a colorless desolate jungle."
+        h "Not good. I don't know how to navigate through this forest and certainly don't have the luxury to waste time."
         h "Tsk. What do I do?"
 
         play sound "audio/goddess_entrance.mp3"
 
-        g "I can help you with that"
+        g "I can help you with that."
 
         "A mature woman's voice rang in Lysette's head, her tone laced with amusement."
 
         h "...Who are you?"
 
-        g "Relax child. I was sent by the Goddess to help you on your little quest."
+        g "Relax child. I was sent by the goddess to help you on your little quest."
 
         "Lysette could almost imagine her smiling down at her."
 
-        h_t "She claims the goddess sent her to me"
-        h_t "I would be honored to receive her favor"
+        h_t "She claims the goddess sent her to me."
+        h_t "I would be honored to receive her favor."
         h_t "But how can I know if she's telling the truth?"
 
         menu:
             #set loop_choice
             "Trust the voice":
-                "Leona knelt down with her head bowing, greeting the mysterious voice"
+                "Lysette knelt down with her head bowing, greeting the mysterious voice."
 
-                h "I am honored to be in your presence, your excellency."
+                h "I am honored to be in your presence, Your Excellency."
                 h "You help is greatly apprecieted as I have never explored outside the village before."
 
                 g "Worry not child. As long as you follow my lead, I guarantee you will meet no accidents."
 
-                h "Thank you, your excellency."
-                h "I need your guidance on crossing this forest"
+                h "Thank you, Your Excellency."
+                h "I need your guidance on crossing this forest."
 
                 g "That is simple."
                 g "All you have to do is keep going forward."
-                g "But remember, don't stop walking once you have entered the forest"
+                g "But remember, don't stop walking once you have entered the forest."
 
                 h "I understand."
 
@@ -203,12 +216,12 @@ label start:
             
             "Question the voice":
 
-                h "Please excuse my rudeness, you excellency but may I ask for proof that you are the goddess' messenger?"
-                h "The goddess SUNNY is a sacred being in my heart, thus I need to be sure I'm not being deceived."
+                h "Please excuse my rudeness, Your Excellency but may I ask for proof that you are the goddess' messenger?"
+                h "The Goddess SUNNY is a sacred being in my heart, thus I need to be sure I'm not being deceived."
 
                 g "Hmmm. Provide proof?"
 
-                "Leona could feel her raising a questioning eyebrow."
+                "Lysette could feel her raising a questioning eyebrow."
 
                 g "A mere human dares question me?"
                 g "I'm afraid you don't have the qualifications yet."
@@ -222,11 +235,11 @@ label start:
                 menu voice_choices:
                     "Believe the voice":
 
-                        "Leona quickly knelt down with her head bowed."
+                        "Lysette quickly knelt down with her head bowed."
 
-                        h "Forgive me for my impudence, your excellency."
+                        h "Forgive me for my impudence, Your Excellency."
                         h "I didn't mean to offend you."
-                        h "I simply adore the Goddess so much."
+                        h "I simply adore the goddess so much."
                         h "But I believe you and in the goddess' grace."
                         h "I hope you accept my dearest apologies and please lend me your wisdom on this journey."
 
@@ -235,17 +248,17 @@ label start:
 
                         jump forest_adv
 
-                    "Distrust the the voice":
+                    "Distrust the voice":
                         h "..."
                         h "Forgive me for my insolence."
                         h "But do you suggest that I have so little ability that I require your assistance?"
                         h "That the goddess has made a mistake in choosing ME, to be the hero?"
-                        h "I'm afraid I can't accept a voice that appeared out of nowhere as the Goddess' messenger."
-                        h "In fact, how can I know you aren't the lych's servant?"
+                        h "I'm afraid I can't accept a voice that appeared out of nowhere as the goddess' messenger."
+                        h "In fact, how can I know you aren't the lich's servant?"
 
                         g "You are quite the rude child, aren't you?"
 
-                        "Leona could feel the woman chuckling and was about to retort back when suddenly--"
+                        "Lysette could feel the woman chuckling and was about to retort back when suddenly--"
 
                         #scene black with fade
 
@@ -261,11 +274,12 @@ label start:
 
                         pause 0.1
 
-                        h "Kheh arghhh"
+                        h "{sc}{size=+30}Kheh arghhh..."
                         
-                        #show 1death 1 zorder 10
 
-                        "Leona suddenly felt a sharp burst of pain, spreading from her head all throughout her body."
+                        show 1death 1 zorder 10
+
+                        "Lysette suddenly felt a sharp burst of pain, spreading from her head all throughout her body."
                         "White hot blazing pain seared through her nervous system, clouding her vision with blood."
 
                         #play sound "audio/falling.mp3"
@@ -275,7 +289,11 @@ label start:
                         #pause 0.5
                         play sound "audio/falling.mp3"
 
-                        "Unable to hold on, Leona collapsed to the ground, her own heartbeat roaring in her ears."
+                        show 1death 2 zorder 11
+
+                        pause 0.5
+
+                        "Unable to hold on, Lysette collapsed to the ground, her own heartbeat roaring in her ears."
 
                         window hide
                         #play sound "audio/falling.mp3"
@@ -291,9 +309,7 @@ label start:
                         show 1death 5 zorder 14
                         pause 0.5
 
-                        window show
-
-                        "As she laid in her own growing pool of blood surrounded by nothing but the barren land, Leona could feel death's icy grip on her coming closer and closer until she finally closed her eyes."
+                        "As she laid in her own growing pool of blood surrounded by nothing but the barren land, Lysette could feel death's icy grip on her coming closer and closer until she finally closed her eyes."
 
                         stop sound
 
@@ -317,7 +333,7 @@ label start:
         menu loop1_choice_1:
             set loop1_choices_1
             "Excitedly nods and barges in":
-                #"Leona impatiently pushes open the castle door and barges in"
+                #"Lysette impatiently pushes open the castle door and barges in"
 
                 scene black
 
@@ -331,7 +347,7 @@ label start:
 
                 h "Ouch, what did I bump into? That stings."
 
-                #"Leona gets up and rubs her head, mumbling"
+                #"Lysette gets up and rubs her head, mumbling"
 
                 h "Whatever."
                 g "Quick, we don't have time to waste. The beast is very close."
@@ -350,9 +366,9 @@ label start:
                 window show
                 h "It's rude to barge into someone's house."
 
-                h "I feel guilty, even if it belongs to a wretched vampire."
+                h "I feel guilty, even if it belongs to a wretched lich."
 
-                g "Nuh-uh. Stop right there. Remember, that vampire is the source of this world's calamity."
+                g "Nuh-uh. Stop right there. Remember, that lich is the source of this world's calamity."
 
                 g "If you don't slay it now, your family and loved ones will all die soon."
 
@@ -366,11 +382,11 @@ label start:
                 play sound "audio/deep_breathing.mp3"
                 pause 3.0
                 window show
-                h "I can't believe today's the day I slay a vampire"
+                h "I can't believe today's the day I slay a lich"
 
                 h "Ohh, I can feel my heart racing"
 
-                g "No need to worry Leona"
+                g "No need to worry Lysette"
 
                 g "You have been chosen by the goddess, meaning you're special"
 
