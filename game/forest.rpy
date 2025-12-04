@@ -128,13 +128,17 @@ label forest_adv:
 
                     "Gripping the sword tightly, she brought it to her neck and slashed."
 
-                    play sound "audio/slashing.mp3"
+                    #play sound "audio/slashing.mp3"
 
-                    pause 0.1
+                    #pause 1.0
 
                     play sound "stabbing.mp3"
 
                     "Blood gushed out like a waterfall and Lyzette fell to the ground, taking her last few breaths."
+
+                    window hide
+
+                    pause 1.0
 
                     window hide
 
