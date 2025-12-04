@@ -69,6 +69,8 @@ label forest_adv:
                     play sound "audio/falling.mp3"
                     with vpunch
 
+                    show 1death 1
+
                     #show bloody overlay
 
                     "Wishing for just a second's reprieve, Lyzette continued banging her until her her vision clouded with blood and she could no longer see clearly."
@@ -91,6 +93,8 @@ label forest_adv:
                     play sound "audio/falling.mp3"
 
                     pause 0.2
+
+                    show 1death 2
                     play sound "audio/falling.mp3"
 
                     pause 0.2
@@ -103,12 +107,34 @@ label forest_adv:
                     play sound "audio/falling.mp3"
 
                     pause 0.2
+
+                    show 1death 3
                     play sound "audio/falling.mp3"
 
                     pause 0.2
                     play sound "audio/falling.mp3"
 
                     pause 0.2
+
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+                    show 1death 4
+
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+
+                    play sound "audio/falling.mp3"
+
+                    pause 0.2
+                    show 1death 5
+
+                  
 
                     window show
 

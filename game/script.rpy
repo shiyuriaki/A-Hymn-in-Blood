@@ -100,7 +100,7 @@ label start:
     # images directory to show it.
 
     scene bg world map with fade #this should be a map of the world #scene bg map
-    pause 1.0
+    pause 1.5
 
     # These display lines of dialogue.
     $ narrator = narrator_3rd
@@ -249,7 +249,7 @@ label start:
 
                         #scene black with fade
 
-                        pause 0.6
+                        #pause 0.6
 
                         play sound "audio/jumpscare.mp3"
 
@@ -263,27 +263,29 @@ label start:
 
                         h "Kheh arghhh"
                         
-
-                        show 1dead1 zorder 10
+                        #show 1death 1 zorder 10
 
                         "Leona suddenly felt a sharp burst of pain, spreading from her head all throughout her body."
                         "White hot blazing pain seared through her nervous system, clouding her vision with blood."
 
-                        play sound "audio/falling.mp3"
+                        #play sound "audio/falling.mp3"
 
-                        show 1dead2 zorder 11
+                        show 1death 2 zorder 11
 
-                        pause 0.5
+                        #pause 0.5
 
                         "Unable to hold on, Leona collapsed to the ground, her own heartbeat roaring in her ears."
+                        play sound "audio/falling.mp3"
+
+                        pause 1.0
 
                         play sound "audio/heart_beat.mp3"
 
-                        show 1dead3 zorder 12
+                        show 1death 3 zorder 12
                         pause 0.5
-                        show 1dead4 zorder 13
+                        show 1death 4 zorder 13
                         pause 0.5
-                        show 1dead5 zorder 14
+                        show 1death 5 zorder 14
                         pause 0.5
 
                         "As she laid in her own growing pool of blood surrounded by nothing but the barren land, Leona could feel death's icy grip on her coming closer and closer until she finally closed her eyes."
