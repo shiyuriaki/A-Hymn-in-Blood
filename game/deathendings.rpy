@@ -48,8 +48,12 @@ label death_ending_1:
     menu(time=3.0, timeout="too_slow"):
         "Take out your sword and kill the lich":
             stop music
+
+            play sound "audio/sword_drawn.mp3"  # SWORD IS DRAWN 
+            show sword_drawn
+            
             scene black
-            play sound "audio/stabbing.mp3"
+            play sound "audio/stabbing.mp3"     # STABBING
             with vpunch
             pause 2.0
             scene bg vamp_killed

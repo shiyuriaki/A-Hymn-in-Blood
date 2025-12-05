@@ -175,7 +175,10 @@ label vamp_open:
             jump draw_sword
 
 label draw_sword:
-    #picture of sword being drawn
+    # picture of sword being drawn
+    show sword_drawn
+    play sound "audio/sword_drawn.mp3"
+
     #picture of lich being sad
     show swing sad
     v "Are you going to kill me now?"

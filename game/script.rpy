@@ -10,7 +10,7 @@ image ctc_blink:
 # CHARACTERS ############################################################
 
 define v = Character("Lich")
-define s = Character("Seraphine")
+define s = Character("Solaine")
 define h = Character(
     "Lysette",
     who_color="#ffffff",
@@ -65,6 +65,9 @@ image bg l_dying = im.Scale("images/bg/dying.png", config.screen_width, config.s
 image bg hallway = im.Scale("images/bg/hallway.png", config.screen_width, config.screen_height)
 
 # CUTSCENES ################################################################
+# Ceremony
+image ceremony = im.Scale("images/CGs/ceremony", config.screen_width, config.screen_height)
+
 # lich SWING
 image swing = im.Scale("images/CGs/swing", config.screen_width, config.screen_height)
 
@@ -84,11 +87,15 @@ image 1death = im.Scale("images/1death", config.screen_width, config.screen_heig
 image white_flash = Solid("#ffffff")
 image red_flash = Solid("#a41a1a")   # optional, for a bloody flash
 
+# Sword drawn overlays
+image sword_drawn = im.Scale("images/overlays/sword_drawn.png", config.screen_width, config.screen_height)
+
+# OTHER ###############################################################
 init python:
     narrator_1st = Character(None, what_italic = True)   #first person POV
     narrator_3rd = Character(None)  #third person POV
 
-## SPLASH SCREEN IN BEGINNING
+## SPLASH SCREEN IN BEGINNING ###############################################################
 image splash = "bubblesharks_studio.png"
 label splashscreen:
     scene black
@@ -117,8 +124,9 @@ label start:
 
     # These display lines of dialogue.
     $ narrator = narrator_3rd
+    play music "audio/unmeinowaltz.mp3" fadein 1.0
 
-    "In a far faraway world, there once existed a land blessed by the Sun Goddess SUNNY."
+    "In a far faraway world, there once existed a land blessed by the Sun Goddess Solaine."
     "Her presence illuminated all of Yunara and breathed life into the world."
     "Under her reign, the people enjoyed endless harvest and long healthy lives."
     "But then one day, the goddess vanished and with her departure, so did her blessing disappear."
@@ -127,15 +135,25 @@ label start:
     "One person became a hundred and the plague spread instantly like wildfire."
     "The world fell into eternal darkness for a millenia to come."
     #transition image
+    scene bg world map:
+        xalign 1.0
+        yalign 1.0
+        linear 4.0 xalign 0.95 yalign 0.95 zoom 2.0 
     "In a small tucked away corner of the world was the Village of Solhaven."
-    "They were a group of devoutees worshipping the Goddess SUNNY."
+    "They were a group of devoutees worshipping the Goddess Solaine."
     "Even in the time of darkness, they were still blessed with the sun's warm embrace."
     "The villagers lived in absolute utopia, knowing neither sickness nor misery."
     "But Solhaven had a tradition."
+    scene bg world map:
+        xalign 0.95
+        yalign 0.95
+        zoom 2.0
+        linear 5.0 xalign 0.05 yalign 0.05
     "A hero had to be chosen every century to go slay a creature of evil."
     "A dreadful lich residing at Lunaris Castle, rumored to be the root of this world's misery."
     "It had existed since the beginning of the goddess's disappearance."
     "Continuing to resurrect every century."
+    stop music fadeout 1.0
 
     #"Its presence threatened the safety of Solhaven"
     #"Thus, it's fated to be slain"
@@ -145,12 +163,14 @@ label start:
     #"Surrounded by the Forest of Ghosts, only the Village of Solhaven was spared due to the Sun goddess's blessing"
     #"Hence, every century, a hero must be chosen at the goddess's behest to go conquer the beast of Lunaris Castle - the root of this world's misery - in order to protect their paradise"
 
-    scene bg ceremony with fade #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief  #scene bg kneeling
+    scene ceremony 1:
+        zoom 0.5 
+    with Fade(0.5, 1.0, 2.0) #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief  #scene bg kneeling
     c "Lysette Aurindel, you have been chosen."
     c "The goddess has appointed you as our village's hero."
     c "At the top of the mountain in Castle Lunaris, there lurks a lich."
     c "Its presence greatly threatens the safety of Solhaven."
-    c "Thus, it is destined to be slain as we are the children of the Goddess SUNNY."
+    c "Thus, it is destined to be slain as we are the children of the Goddess Solaine."
     c "You must march up to Castle Lunaris and take down the lich, even at the cost of your life!"
     c "Do you  accept this duty?"
 
@@ -217,7 +237,7 @@ label start:
             "Question the voice":
 
                 h "Please excuse my rudeness, Your Excellency but may I ask for proof that you are the goddess' messenger?"
-                h "The Goddess SUNNY is a sacred being in my heart, thus I need to be sure I'm not being deceived."
+                h "The Goddess Solaine is a sacred being in my heart, thus I need to be sure I'm not being deceived."
 
                 g "Hmmm. Provide proof?"
 

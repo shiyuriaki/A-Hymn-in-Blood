@@ -97,6 +97,8 @@ style frame:
 
 screen say(who, what):
     
+    #key "mousedown_4" action ShowMenu("history")
+
     # TEXTBOX
     window:
         id "window"
@@ -293,7 +295,6 @@ screen quick_menu():
             yalign 1.0
 
             $ quick_items = [
-            ("back", Rollback()),
             ("history", ShowMenu("history")),
             ("skip", Skip() ),
             ("auto", Preference("auto-forward", "toggle")),

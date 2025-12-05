@@ -17,7 +17,7 @@ define config.screen_width = 1080
 init python:
     gui.init(1920, 1080)
 
-define config.name = _("AHymninBlood")
+define config.name = _("A Hymn in Blood")
 define gui.window_title = _("A Hymn In Blood")
 
 
@@ -136,6 +136,9 @@ default preferences.text_cps = 0
 
 default preferences.afm_time = 15
 
+## Toggles Rollback (If player is allowed to go back past dialogue)
+## Default: False
+define config.rollback_enabled = True
 
 ## Save directory ##############################################################
 ##

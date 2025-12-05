@@ -113,6 +113,36 @@
                 }
             },
             {
+                "scope": "renpy.meta.color.#ff0000",
+                "settings": {
+                    "foreground": "#ff0000"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#a30101",
+                "settings": {
+                    "foreground": "#a30101"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#711212",
+                "settings": {
+                    "foreground": "#711212"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#92010f",
+                "settings": {
+                    "foreground": "#92010f"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#630c00",
+                "settings": {
+                    "foreground": "#630c00"
+                }
+            },
+            {
                 "scope": "renpy.meta.color.#ffaaaa",
                 "settings": {
                     "foreground": "#ffaaaa"
@@ -155,12 +185,6 @@
                 }
             },
             {
-                "scope": "renpy.meta.color.#ff0000",
-                "settings": {
-                    "foreground": "#ff0000"
-                }
-            },
-            {
                 "scope": "renpy.meta.color.#ffbbbb",
                 "settings": {
                     "foreground": "#ffbbbb"
@@ -173,27 +197,21 @@
                 }
             },
             {
-                "scope": "renpy.meta.color.#711212",
+                "scope": "renpy.meta.color.#fff",
                 "settings": {
-                    "foreground": "#711212"
+                    "foreground": "#fff"
                 }
             },
             {
-                "scope": "renpy.meta.color.#630c00",
+                "scope": "renpy.meta.color.#fcc",
                 "settings": {
-                    "foreground": "#630c00"
+                    "foreground": "#fcc"
                 }
             },
             {
-                "scope": "renpy.meta.color.#92010f",
+                "scope": "renpy.meta.color.#cfc",
                 "settings": {
-                    "foreground": "#92010f"
-                }
-            },
-            {
-                "scope": "renpy.meta.color.#a30101",
-                "settings": {
-                    "foreground": "#a30101"
+                    "foreground": "#cfc"
                 }
             }
         ]
