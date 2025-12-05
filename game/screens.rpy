@@ -113,15 +113,16 @@ screen say(who, what):
     if who is not None:
         frame:
             background Frame("gui/overlay/namebox.png", 30, 30)
-            xalign 0.18
-            ypos 0.67
+            xalign 0.2
+            ypos 0.64
             xsize 500
-            padding (20, 15)
+            padding (40, 20)
 
             text who id "who":
+                size 35
                 color "#100101"
-                xalign 0.5          
-               
+                xalign 0.5
+
     ## If there's a side image, display it above the text. Do not display on the
     ## phone variant - there's no room.
     if not renpy.variant("small"):
@@ -173,9 +174,6 @@ style say_dialogue:
 
     adjust_spacing False
 
-style say_two_window_vbox:
-    order_reverse True
-
 ## Input screen ################################################################
 ##
 ## This screen is used to display renpy.input. The prompt parameter is used to
@@ -210,6 +208,7 @@ style input:
     xalign gui.dialogue_text_xalign
     xmaximum gui.dialogue_width
 
+
 ## Choice screen ###############################################################
 ##
 ## This screen is used to display the in-game choices presented by the menu
@@ -237,7 +236,7 @@ style choice_button_text is button_text
 
 style choice_vbox:
     xalign 0.5
-    ypos 800
+    ypos 405
     yanchor 0.5
 
     spacing gui.choice_spacing
@@ -277,9 +276,6 @@ screen timed_menu(items, timeout=5.0, default=None):
 ##
 ## The quick menu is displayed in-game to provide easy access to the out-of-game
 ## menus.
-
-transform quickmenu_icon:
-    zoom 0.03
 
 screen quick_menu():
 
@@ -355,7 +351,7 @@ screen navigation():
 
         textbutton _("Load") action ShowMenu("load")
 
-        textbutton _("Settings") action ShowMenu("preferences")
+        textbutton _("Preferences") action ShowMenu("preferences")
 
         if _in_replay:
 
@@ -365,13 +361,12 @@ screen navigation():
 
             textbutton _("Main Menu") action MainMenu()
 
-        if main_menu:
-            textbutton _("About") action ShowMenu("about")
+        textbutton _("About") action ShowMenu("about")
 
-        #if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
+        if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
 
             ## Help isn't necessary or relevant to mobile devices.
-            #textbutton _("Help") action ShowMenu("help")
+            textbutton _("Help") action ShowMenu("help")
 
         if renpy.variant("pc"):
 
@@ -416,8 +411,8 @@ screen main_menu():
     add "menu_bg" xalign 0.6 yalign 0.5
 
     ## This empty frame darkens the main menu.
-    #frame:
-    #    style "main_menu_frame"
+    frame:
+        style "main_menu_frame"
 
     ## The use statement includes another screen inside this one. The actual
     ## contents of the main menu are in the navigation screen.
@@ -815,7 +810,7 @@ screen preferences():
 
     tag menu
 
-    use game_menu(_("Settings"), scroll="viewport"):
+    use game_menu(_("Preferences"), scroll="viewport"):
 
         vbox:
 

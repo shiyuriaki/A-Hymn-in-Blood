@@ -254,7 +254,7 @@ label draw_sword:
     stop sound
     scene bg death_scene with fade
     pause 2.0
-    jump loopingpoint
+    jump daytwo
 
 
 
