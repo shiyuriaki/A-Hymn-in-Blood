@@ -31,7 +31,13 @@ define h_t = Character(
     ctc_position="fixed",
 )
 
-define c = Character("Chief")
+define c = Character(
+    "Chief",
+    who_color="#ffffff",
+    who_outlines=[(3, "#29201F", 0, 0)],
+    ctc="ctc_blink",
+    ctc_position="fixed",
+)
 
 define g = Character(
     "Mysterious Voice",

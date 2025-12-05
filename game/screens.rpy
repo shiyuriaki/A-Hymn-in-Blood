@@ -113,10 +113,10 @@ screen say(who, what):
     if who is not None:
         frame:
             background Frame("gui/overlay/namebox.png", 30, 30)
-            xalign 0.2
-            ypos 0.64
+            xalign 0.18
+            ypos 0.67
             xsize 500
-            padding (40, 20)
+            padding (20, 15)
 
             text who id "who":
                 size 35
@@ -276,12 +276,14 @@ screen timed_menu(items, timeout=5.0, default=None):
 ##
 ## The quick menu is displayed in-game to provide easy access to the out-of-game
 ## menus.
+transform quickmenu_icon:
+    zoom 0.03
 
 screen quick_menu():
 
     ## Ensure this appears on top of other screens.
     zorder 100
-
+    
     if quick_menu:
 
         hbox:
@@ -411,8 +413,8 @@ screen main_menu():
     add "menu_bg" xalign 0.6 yalign 0.5
 
     ## This empty frame darkens the main menu.
-    frame:
-        style "main_menu_frame"
+    #frame:
+    #    style "main_menu_frame"
 
     ## The use statement includes another screen inside this one. The actual
     ## contents of the main menu are in the navigation screen.
