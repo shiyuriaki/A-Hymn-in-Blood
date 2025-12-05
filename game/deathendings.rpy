@@ -28,7 +28,7 @@ label death_ending_1:
 
     #h_t "This hallway is marked with blood"
 
-    h_t "That lych must have committed a great massacre."
+    h_t "With this much blood spilled, that lych must have committed a terrible massacre."
 
     h_t "I must hurry before kills more innocents."
 
@@ -51,11 +51,25 @@ label death_ending_1:
     call cutscene_girl_falls
     #call cutscene_girl_falls 
 
-    "Lysette takes a step back, horrified by what had just witnessed."
+    #perhaps some mechanics to show taking a step back
+    "Lysette takes a step back, entranced despite what lay before her."
+    
+    #zoom onto the lych like in enterhallway in the first meeting.
 
-    "It was a young woman"
+    "It was a beautiful young woman with long ."
 
-    g "Don't hesitate now. Deal the final blow while she's incapacitated!"
+    "Lysette"
+
+    "Strangely enough, Lysette felt a weird pull towards the young woman, inching closer and closer until--"
+    #mechanic to show hero getting closer to lich
+
+    g "Don't hesitate now, child. Deal the final blow while she's incapacitated!"
+
+    h_t "Lych???"
+
+    "Cold sweat washed over Lysette as she had a blatant realization that she had been entranced by the lich's beauty."
+
+    "Lysette broke into cold sweat, just realizing that she had been entranced by the lich's beauty."
     
     menu(time=3.0, timeout="too_slow"):
         "Take out your sword and kill the lich":
