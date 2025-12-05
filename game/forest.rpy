@@ -204,8 +204,10 @@ label forest_adv:
 label forest_ending:
     hide screen overload_sequence
     #show bg forest at fp_step_zoom(1.0, 1.25, 2.1)
-    show bg forest at fp_step_zoom(1.65, 1.85, 3.4)
     play sound "audio/footsteps_in_forest.wav"
+    show bg forest at fp_step_zoom(1.65, 1.85, 3.4)
+    pause 2.5
+    
     #show bg forest at fp_step_zoom(1.4, 1.55, 3.4)
 
     #show bg forest at fp_step_zoom(1.6, 1.75, 2.7)
