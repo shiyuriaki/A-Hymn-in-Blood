@@ -55,21 +55,45 @@ label death_ending_1:
     "Lysette takes a step back, entranced despite what lay before her."
     
     #zoom onto the lych like in enterhallway in the first meeting.
+    "The young woman was like a porcelain doll with skin as white as paper and features so delicate they seemed handsculpted by the goddess herself."
 
-    "It was a beautiful young woman with long ."
+    #"The blood across her across reminded Lysette of a rose, "
 
-    "Lysette"
+    "The stillness in her silhuotte drew Lysette in, drawing her attention to the blood sprayed over her body."
 
-    "Strangely enough, Lysette felt a weird pull towards the young woman, inching closer and closer until--"
+    "It made reminded her of a rose, a piece of heaven."
+
+    "Its beauty so ethereal it made her heart ache."
+
+    "As even just a simple gaze seemed to sully her otherworldy essence."
+
+    "Unknowingly, Lysette has come dangerously close to the hung young woman's face, inching closer and closer until--"
+    
+
+    #"It was a beautiful young woman with long ."
+
+ 
+
+    #"Strangely enough, Lysette felt a weird pull towards the young woman, inching closer and closer until--"
     #mechanic to show hero getting closer to lich
 
-    g "Don't hesitate now, child. Deal the final blow while she's incapacitated!"
+    g "Don't hesitate now, child. Deal the final blow to the lich while she's incapacitated!"
 
-    h_t "Lych???"
+    "Her words struck like a bolt of thunder as it shook Lysette out of her reverie."
 
-    "Cold sweat washed over Lysette as she had a blatant realization that she had been entranced by the lich's beauty."
+    h_t "Lich???"
 
-    "Lysette broke into cold sweat, just realizing that she had been entranced by the lich's beauty."
+    #"Cold sweat dotted Lysette's as she had a blatant realization that she had been entranced by the lich's beauty."
+
+    "Lysette broke out into cold sweat, at the blatant realization that she had just been entranced by the lich's beauty."
+
+    h_t "What am I doing, being distracted by the enemy?"
+
+    h_t "No wonder, Her Excellency cautioned me of interracting with her."
+
+    h_t "I hadn't even spoked to her yet and I have already been ensnared by her trap."
+
+    "Suddenly, the lich showed signs of waking up, her eyelids twitching"
     
     menu(time=3.0, timeout="too_slow"):
         "Take out your sword and kill the lich":
