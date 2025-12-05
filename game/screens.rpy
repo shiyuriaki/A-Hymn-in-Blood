@@ -119,7 +119,6 @@ screen say(who, what):
             padding (20, 15)
 
             text who id "who":
-                size 35
                 color "#100101"
                 xalign 0.5
 
@@ -236,7 +235,7 @@ style choice_button_text is button_text
 
 style choice_vbox:
     xalign 0.5
-    ypos 405
+    ypos 800
     yanchor 0.5
 
     spacing gui.choice_spacing
@@ -393,14 +392,46 @@ style navigation_button_text:
 ## Used to display the main menu when Ren'Py starts.
 ##
 ## https://www.renpy.org/doc/html/screen_special.html#main-menu
+
+init python:
+    def parallax_bg_func(trans, st, at):
+        # Get mouse position and screen size
+        mx, my = renpy.get_mouse_pos()
+        w, h = renpy.get_physical_size()
+
+        if w == 0 or h == 0:
+            return 0.01
+
+        # Normalize mouse to -1 .. 1 around center
+        fx = (mx - w / 2.0) / (w / 2.0)
+        fy = (my - h / 2.0) / (h / 2.0)
+
+        # How much you want it to move (in pixels)
+        max_x = 40
+        max_y = 25
+
+        trans.xoffset = -fx * max_x
+        trans.yoffset = -fy * max_y
+
+        # Call again in 0.01 seconds (smooth update)
+        return 0.01
+
+transform menu_parallax:
+    zoom 1.1
+    xalign 0.5
+    yalign 0.5
+    function parallax_bg_func
+
+
+
 image menu_bg:
     "images/title_screen.png"
     pause 1.5
     "images/title_screen1.png"
     pause 1.5
-    "images/title_screen3.png"
-    pause 1.5
     "images/title_screen2.png"
+    pause 1.5
+    "images/title_screen3.png"
     pause 1.5
     repeat
 
@@ -410,7 +441,7 @@ screen main_menu():
     ## This ensures that any other menu screen is replaced.
     tag menu
 
-    add "menu_bg" xalign 0.6 yalign 0.5
+    add "menu_bg" xalign 0.6 yalign 0.5 #at menu_parallax
 
     ## This empty frame darkens the main menu.
     #frame:

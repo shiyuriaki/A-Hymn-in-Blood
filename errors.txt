@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/screens.rpy", line 285: 'quickmenu_icon' is not a keyword argument or valid child of the transform statement.
-    transform quickmenu_icon:
-                            ^
+File "game/script.rpy", line 17: '(' was never closed
+    define narrator = Character(name=None, ctc=ctc_blink
+                               ^
 
 Ren'Py Version: Ren'Py 8.4.1.25072401
-Fri Dec  5 00:12:07 2025
+Fri Dec  5 09:11:18 2025

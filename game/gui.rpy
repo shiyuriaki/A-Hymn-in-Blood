@@ -69,7 +69,7 @@ define gui.interface_text_font = "Macondo-Regular.ttf"
 define gui.text_size = 37
 
 ## The size of character names.
-define gui.name_text_size = 70
+define gui.name_text_size = 55
 
 ## The size of text in the game's user interface.
 define gui.interface_text_size = 36

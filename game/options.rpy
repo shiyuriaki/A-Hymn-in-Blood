@@ -36,6 +36,17 @@ define config.version = "1.0"
 ## triple-quotes, and leave a blank line between paragraphs.
 
 define gui.about = _p("""
+A visual novel created by BubbleSharks Studio
+
+\nCredits:
+\nWriter, Programming: [AMANDA]
+\nSwingset CG art: [AMANDA'S SIBLING]
+\nCG Art, Programming: [ANNA]
+\nUI, Art: [MOMETA]
+\nMusic: {a=https://ontama-m.com/ongaku_c_orgel.html}Ontama{/a}
+\nSFX: {a=https://pixabay.com/}Pixabay{/a}
+
+\nThank you for playing!
 """)
 
 

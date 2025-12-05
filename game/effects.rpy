@@ -58,8 +58,6 @@ transform girl_fall_in:
     linear 0.10 zoom 1.0               # settle to normal size
 
 transform stumble_cam:
-    xalign 0.5
-    yalign 0.5
     zoom 1.2
     xoffset 0
     yoffset 0
@@ -73,9 +71,7 @@ transform stumble_cam:
     # settle, but not perfectly stable
     linear 0.20 xoffset 10 yoffset 0
 
-transform fp_step_sequence:
-    xalign 0.5
-    yalign 0.5
+transform fp_step_sequence: 
     zoom 1.0
 
     # step forward 1
@@ -84,6 +80,27 @@ transform fp_step_sequence:
     linear 0.12 zoom 1.25
     # step forward 3
     linear 0.12 zoom 1.35
+
+transform fall_down:
+    anchor (0.5, 0.5)
+    pos (0.6, 0.7)        # roughly your xalign/yalign
+    zoom 1.2
+    rotate 0
+    xoffset 0
+    yoffset 0
+
+    # tiny anticipation – body starts to tip
+    easeout 0.10 rotate 10 yoffset -10
+
+    # main fall – rotate and drop down
+    parallel:
+        easeout 0.35 rotate 75
+    parallel:
+        easeout 0.35 yoffset 400
+    parallel:
+        easeout 0.35 xoffset 40
+        # small sideways drift as they fall
+
 
 
 

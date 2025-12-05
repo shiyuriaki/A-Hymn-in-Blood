@@ -3,13 +3,26 @@
 image ctc_blink:
     "gui/ui_ctc.png"
     zoom 0.05 yalign 0.95 xalign 0.86 #Adjust these numbers to fit your own textbox
-    linear 0.75 alpha 1.0
-    linear 0.75 alpha 0.5
+    linear 0.45 xalign 0.857
+    linear 0.35 xalign 0.86
+    repeat
+
+transform vpunch_loop:
+    yoffset 0
+    linear 0.03 yoffset -20
+    linear 0.03 yoffset 20
     repeat
 
 # CHARACTERS ############################################################
+define narrator = Character(name=None, ctc="ctc_blink", ctc_position="fixed",)
+define v = Character(
+    "Lich",
+    who_color="#ffffff",
+    who_outlines=[(3, "#29201F", 0, 0)],
+    ctc="ctc_blink",
+    ctc_position="fixed",
+    )
 
-define v = Character("Lich")
 define s = Character("Solaine")
 define h = Character(
     "Lysette",
@@ -45,12 +58,12 @@ define g = Character(
     who_outlines=[(3, "#29201F", 0, 0)],
     ctc="ctc_blink",
     ctc_position="fixed",
+    who_size = 45,
 )
 
 # IMAGES ################################################################
 
 ## TEMPORARY
-image dialogue1 = "images/dialogue1.jpg"
 image cg deadending1 = im.Scale("images/hang1.png", config.screen_width, config.screen_height)
 image vamp_hung = im.Scale("images/hung.png", config.screen_width, config.screen_height)
 image bg room = im.Scale("images/CGs/hung/hung_bg.png", config.screen_width, config.screen_height)
@@ -79,7 +92,7 @@ image ceremony = im.Scale("images/CGs/ceremony", config.screen_width, config.scr
 image swing = im.Scale("images/CGs/swing", config.screen_width, config.screen_height)
 
 # lich HUNG
-# image hung = im.Scale("images/CGs/hung", config.screen_width, config.screen_height)
+image hung = im.Scale("images/CGs/hung", config.screen_width, config.screen_height)
 
 # lich KILLED SCENE
 image vampdeath = im.Scale("images/CGs/death", config.screen_width, config.screen_height)
@@ -99,8 +112,8 @@ image sword_drawn = im.Scale("images/overlays/sword_drawn.png", config.screen_wi
 
 # OTHER ###############################################################
 init python:
-    narrator_1st = Character(None, what_italic = True)   #first person POV
-    narrator_3rd = Character(None)  #third person POV
+    narrator_1st = Character(None, what_italic = True, ctc="ctc_blink",ctc_position="fixed")   #first person POV
+    narrator_3rd = Character(None, ctc="ctc_blink",ctc_position="fixed")  #third person POV
 
 ## SPLASH SCREEN IN BEGINNING ###############################################################
 image splash = "bubblesharks_studio.png"
@@ -120,18 +133,15 @@ label splashscreen:
 label start:
     #default looping = 0
     stop music fadeout 1.0
-    scene black with fade
-
     # Show a background. This uses a placeholder by default, but you can
     # add a file (named either "bg room.png" or "bg room.jpg") to the
     # images directory to show it.
-
-    scene bg world map with fade #this should be a map of the world #scene bg map
+    play music "audio/unmeinowaltz.mp3" fadein 1.0
+    scene bg world map with Fade(0.5, 1.0, 2.0) #this should be a map of the world #scene bg map
     pause 1.5
 
     # These display lines of dialogue.
-    $ narrator = narrator_3rd
-    play music "audio/unmeinowaltz.mp3" fadein 1.0
+    #$ narrator = narrator_3rd
 
     "In a far faraway world, there once existed a land blessed by the Sun Goddess Solaine."
     "Her presence illuminated all of Yunara and breathed life into the world."
@@ -172,20 +182,22 @@ label start:
 
     scene ceremony 1:
         zoom 0.5 
+    play sound "ceremony_ritual.mp3"
     with Fade(0.5, 1.0, 2.0) #this should be replaced with the image of the hero kneeling down to receive the appointment of hero by the village chief  #scene bg kneeling
-    c "Lysette Aurindel, you have been chosen."
+
+    c "{i}Lysette Aurindel{/i}, you have been chosen."
     c "The goddess has appointed you as our village's hero."
-    c "At the top of the mountain in Castle Lunaris, there lurks a lich."
+    c "At the top of the mountain in {i}Castle Lunaris{/i}, there lurks a lich."
     c "Its presence greatly threatens the safety of Solhaven."
-    c "Thus, it is destined to be slain as we are the children of the Goddess Solaine."
+    c "Thus, it is destined to be slain as we are the children of the {i}Goddess Solaine{/i}."
     c "You must march up to Castle Lunaris and take down the lich, even at the cost of your life!"
     c "Do you  accept this duty?"
 
     h "Yes, chief."
 
-    c "Take this holy sword Claidheamh Solius as it can purify even the wretched undead."
+    c "Take this holy sword {i}Claidheamh Solius{/i} as it can purify even the wretched undead."
     c "Make sure to trust no one but yourself."
-    c "There is no guessing what exists beyond our vilage."
+    c "There is no guessing what exists beyond our village."
     h "Thank you, chief. I swear by the knight's honor that I will kill the lich."
 
     c "Good. May the goddess be with you."
@@ -193,9 +205,13 @@ label start:
     h "Thank you."
 
     label forest:
-        scene bg forest_entrance with fade 
+        scene black with fade 
 
+        play sound "audio/footsteps_in_forest.wav"
         "With fire burning in her chest, Lysette quickly packed her bags, grabbed her newly acquired sword and set out, determined to save her village."
+        scene bg forest_entrance with fade
+        stop sound fadeout 1.0
+
         "But the moment she stepped outside, her steps slowly came to a halt as color started to drain from her surroundings."
         "The temperature also drastically dropped and the chill was bone piercing."
         #"The temperature cooled and Lysette felt cold for the first time in her life."
@@ -213,7 +229,7 @@ label start:
 
         g "I can help you with that."
 
-        "A gentle mature woman's voice rang in Lysette's head, reminding her of own mother's voice."
+        "A gentle mature woman's voice rang in Lysette's head, reminding her of her own mother's voice."
 
         "It brought a warmth to her that instinctively made Lysette want to rely on her."
 
@@ -227,7 +243,7 @@ label start:
 
         "Lysette could almost imagine her smiling down at her."
 
-        h_t "The goddess has heard heard my plea?"
+        h_t "The goddess has heard my plea?"
 
         h_t "Oh I am honored but so ashamed that I have troubled her."
 
@@ -240,10 +256,10 @@ label start:
                 "Lysette knelt down with her head bowing, greeting the mysterious voice."
 
                 h "I am honored to be in your presence, Your Excellency."
-                h "My name is Lysette Aurindel, the hero chosen by the Village of Solhaven to slay the lych."
-                h "You help is greatly apprecieted as I have never explored outside the village before."
+                h "My name is Lysette Aurindel, the hero chosen by the Village of Solhaven to slay the lich."
+                h "Your help is greatly appreciated as I have never explored outside the village before."
 
-                g "Worry not child. As long as you follow my lead, I guarantee you will meet no accidents."
+                g "Worry not, child. As long as you follow my lead, I guarantee  meet no accidents."
 
                 h "Thank you, Your Excellency."
                 h "I need your guidance on crossing this forest."
@@ -259,29 +275,21 @@ label start:
             "Inquire about the voice":
                 h_t "But what if she's the lich's servant sent to fool me?"
 
-
                 h "Please excuse my rudeness, Your Excellency."
-
                 h "Even if you know it, allow me to introduce myself."
-
                 h "My name is Lysette Aurindel, the hero chosen by the Village of Solhaven."
-
                 h "May I ask for your name?"
 
                 g "Hmm, sorry about this child but you can only refer to me as Your Excellency for now."
-
                 g "As the Goddess' messenger, I'm afraid I can't disclose the divine name."
 
-                h "A great shame"
+                h "A great shame."
 
-                h_t "I already know of the goddess' name"
-
+                h_t "I already know of the goddess' name."
                 h_t "What is so special about a messenger's name that it can't be disclosed?"
 
                 h "I see, Your Excellency."
-
                 h "If it wouldn't be so rude, may I ask for proof that you are the goddess' messenger?"
-
                 h "The Goddess Solaine is a sacred being in my heart, thus I need to be sure I'm not being deceived."
 
                 g "Hmmm. Provide proof?"
@@ -289,18 +297,13 @@ label start:
                 "Lysette could feel her raising a questioning eyebrow."
 
                 g "The goddess is an omniscient being."
-
                 g "It was due to your plea for help that I have been sent here."
-
                 g "If you believe my presence here is unnecessary, then I shall take my leave."
 
                 #g "Very well. If you don't have faith in the goddess, you're welcome to explore by yourself."
-
                 #"""g "A mere human dares question me?"
                 #g "I'm afraid you don't have the qualifications yet."
-
                 #h "..."
-
                 #g "You see, I'm an omniscient entity."
                 #g "I know all about your past, your fears and your shameful little secrets."
                 #g "Accept the grace the goddess has offered or you're free to eternally wander around by yourself in the forest, unable to save your village."""
@@ -328,228 +331,189 @@ label start:
                         h "That the goddess has made a mistake in choosing ME, to be the hero?"
                         h "I'm afraid I can't accept a voice that appeared out of nowhere as the goddess' messenger."
                         #h "In fact, how can I know you aren't the lich's servant?"
-
                         #g "You are quite the rude child, aren't you?"
                         g "..."
                         g "Very well. If you don't have faith in the goddess' grace, then you are welcome to explore by yourself."
                         "The mysterious voice held a tone of disappointment but Lysette paid no heed."
-
                         "She was relieved to have removed an unknown source of tumor from her mind when suddenly--"
-
                         "Back was the bone chilling coldness she felt at the beginning."
                         "But stronger and more vengeful."
-
-                        "Lyzette tried to fight back against the cold by running forward desperately, hoping to fight off the cold."
+                        "Lysette tried to fight back against the cold by running forward desperately, hoping to fight off the cold."
                         window hide
 
-                        play sound "audio/running.mp3"
+                        play sound "audio/running test.mp3" loop
                         show bg forest_entrance at fp_step_zoom(1.0, 2.05, 3.3), fp_step_bob
                         pause 1.3
                         
-                        
-
                         #show bg forest_entrance at fp_step_zoom(1.1, 1.35, 1.1)
-
                         #show bg forest_entrance at fp_step_zoom(1.4, 1.65, 2.1), fp_step_bob 
-
                         #show bg forest_entrance at fp_step_zoom(1.0, 1.35, 2.5), fp_step_bob 
-
                         scene black
+                        play music "audio/ear_ringing.mp3"
                         pause 1.3
                         window show
                         "But what greeted her was just an endless expanse of darkness."
                         show screen overload_sequence
+                        jump madness_ending
 
-                        "Gone was the forest and its silence."
-                        
+    ### ENDING 1 : MADNESS ENDING
+    label madness_ending:
+        "Gone was the forest and its silence."
 
-                        #with vpunch
+        #with vpunch
 
-                        "All she could hear was the screeching of pain and suffering."
+        "All she could hear was the screeching of pain and suffering."
+        "Circling around her, threatening to overtake her mind."
+        "The noise grinded her nerves, and Lysette could feel her mind splitting under the deafening pressure."
 
-                        "Circling around her, threatening to overtake her mind."
+        stop sound
+        play sound "audio/falling.mp3"
+        with vpunch
+        play music "audio/ear_ringing.mp3" fadein 0.5
+        "Clutching her head, she stumbled to a nearby tree, smashing her head in the process." 
 
-                        "The noise grinded her nerves, and Lysette could feel her mind splitting under the deafening pressure."
+        show 1death 1
 
-                        play sound "audio/falling.mp3"
+        #show bloody overlay
 
-                        "Clutching her head, she stumbled to a nearby tree, smashing her head in the process." 
-                        with vpunch
+        "Wishing for just a second's reprieve, Lysette continued banging her head until her vision clouded with blood and she could no longer see clearly."
+        
+        window hide
+        play sound "audio/headbang.mp3" loop
+        with vpunch
+        with vpunch
+        with vpunch
+        with vpunch
+        with vpunch
+        with vpunch
 
-                        show 1death 1
+        show 1death 2
+        with vpunch
+        with vpunch
+        with vpunch
+        with vpunch
+        with vpunch
+        
+        show 1death 3
+        with vpunch
+        with vpunch
+        with vpunch
+        with vpunch
+        with vpunch
 
-                        #show bloody overlay
+        show 1death 4
+        with vpunch
+        with vpunch
+        with vpunch
+        with vpunch
+        with vpunch
+        stop sound
+        play sound "audio/headbang.mp3"
+        show 1death 5
+        
+        window show
 
-                        "Wishing for just a second's reprieve, Lysette continued banging her head until her vision clouded with blood and she could no longer see clearly."
+        "But the noises never stopped."
 
-                        play sound "audio/falling.mp3"
-                        pause 0.2
+        "Rather they intensified and continued haunting Lysette's mind until she could no longer endure it."
 
-                        play sound "audio/falling.mp3"
+        play sound "audio/sword_drawn.mp3" volume 0.5
 
-                        pause 0.2
-                        play sound "audio/falling.mp3"
+        "With {sc=2}shaky{/sc} but determined hands, Lysette pulled out her sword."
 
-                        pause 0.2
-                        play sound "audio/falling.mp3"
+        h "{sc=2}I'm so sorry chief, I have failed you."
 
-                        pause 0.2
-                        play sound "audio/falling.mp3"
+        h "But my mind has been driven mad by their voices."
 
-                        pause 0.2
+        h "They have infected every inch of my brain and have eroded my will power and pride."
 
-                        show 1death 2
-                        play sound "audio/falling.mp3"
+        h "{sc=3}I can tolerate this torture no more."
 
-                        pause 0.2
-                        play sound "audio/falling.mp3"
+        "Gripping the sword tightly, she brought it to her neck and slashed."
 
-                        pause 0.2
-                        play sound "audio/falling.mp3"
+        #play sound "audio/slashing.mp3"
 
-                        pause 0.2
-                        play sound "audio/falling.mp3"
-
-                        pause 0.2
-
-                        show 1death 3
-                        play sound "audio/falling.mp3"
-
-                        pause 0.2
-                        play sound "audio/falling.mp3"
-
-                        pause 0.2
-
-                        play sound "audio/falling.mp3"
-
-                        pause 0.2
-                        show 1death 4
-
-                        play sound "audio/falling.mp3"
-
-                        pause 0.2
-
-                        play sound "audio/falling.mp3"
-
-                        pause 0.2
-
-                        play sound "audio/falling.mp3"
-
-                        pause 0.2
-                        show 1death 5
-
-                    
-
-                        window show
-
-                        "But the noises never stopped."
-
-                        "Rather they intensified and continued haunting Lysette's mind until she could no longer endure it."
-
-                        play sound "audio/sword_drawn.mp3" volume 0.5
-
-                        "With shaky but determined hands, Lysette pulled out her sword."
-
-                        h "I'm so sorry chief, I have failed you."
-
-                        h "But my mind has been driven mad by their voices."
-
-                        h "They have infected every inch of my brain and have eroded my will power and pride."
-
-                        h "I can tolerate this torture no more."
-
-                        "Gripping the sword tightly, she brought it to her neck and slashed."
-
-                        #play sound "audio/slashing.mp3"
-
-                        #pause 1.0
-
-                        play sound "stabbing.mp3"
-
-                        "Blood gushed out like a waterfall and Lysette fell to the ground, taking her last breath, free from the noises."
-
-                        window hide
-
-                        pause 1.0
-
-                        window hide
-
-                        hide screen overload_sequence
-
-                        scene bg death_scene
-
-                        pause 2.0
-
-                        return
-
-                       
-
+        #pause 1.0
+        window hide
+        play sound "stabbing.mp3"
+        with vpunch
+        pause 2.5
+        play sound "falling.mp3"
+        with vpunch
+        stop music
+        "Blood gushed out like a waterfall and Lysette fell to the ground, taking her last breath, free from the noises."
+        window hide
+        pause 1.0
+        window hide
+        hide screen overload_sequence
+        scene bg death_scene
+        pause 2.0
+        return
 
                         
+    #"But this time, it came back stronger and more vengeful."
 
-                        #"But this time, it came back stronger and more vengeful."
+    ""
 
-                        ""
+    #"Lysette could feel the woman chuckling and was about to retort back when suddenly--"
 
-                        #"Lysette could feel the woman chuckling and was about to retort back when suddenly--"
+    #scene black with fade
 
-                        #scene black with fade
+    #pause 0.6
 
-                        #pause 0.6
+    #play sound "audio/jumpscare.mp3"
 
-                        #play sound "audio/jumpscare.mp3"
+    #show red_flash:
+    #   alpha 0.0
+    #  linear 0.05 alpha 1.0
+    # linear 0.15 alpha 0.0
+    #with vpunch   # vertical shake
 
-                        #show red_flash:
-                        #   alpha 0.0
-                        #  linear 0.05 alpha 1.0
-                        # linear 0.15 alpha 0.0
-                        #with vpunch   # vertical shake
+    #pause 0.1
 
-                        #pause 0.1
+    #h "{sc}{size=+30}Kheh arghhh..."
 
-                        #h "{sc}{size=+30}Kheh arghhh..."
-                        
 
-                        #show 1death 1 zorder 10
+    #show 1death 1 zorder 10
 
-                        #"Lysette suddenly felt a sharp burst of pain, spreading from her head all throughout her body."
-                        #"White hot blazing pain seared through her nervous system, clouding her vision with blood."
+    #"Lysette suddenly felt a sharp burst of pain, spreading from her head all throughout her body."
+    #"White hot blazing pain seared through her nervous system, clouding her vision with blood."
 
-                        #play sound "audio/falling.mp3"
+    #play sound "audio/falling.mp3"
 
-                        #show 1death 2 zorder 11
+    #show 1death 2 zorder 11
 
-                        #pause 0.5
-                        #play sound "audio/falling.mp3"
+    #pause 0.5
+    #play sound "audio/falling.mp3"
 
-                        #show 1death 2 zorder 11
+    #show 1death 2 zorder 11
 
-                        #pause 0.5
+    #pause 0.5
 
-                        #"Unable to hold on, Lysette collapsed to the ground, her own heartbeat roaring in her ears."
+    #"Unable to hold on, Lysette collapsed to the ground, her own heartbeat roaring in her ears."
 
-                        #window hide
-                        #play sound "audio/falling.mp3"
+    #window hide
+    #play sound "audio/falling.mp3"
 
-                        #pause 1.0
+    #pause 1.0
 
-                        #play sound "audio/heart_beat.mp3"
+    #play sound "audio/heart_beat.mp3"
 
-                        #show 1death 3 zorder 12
-                        #pause 0.5
-                        #show 1death 4 zorder 13
-                        #pause 0.5
-                        #show 1death 5 zorder 14
-                        #pause 0.5
+    #show 1death 3 zorder 12
+    #pause 0.5
+    #show 1death 4 zorder 13
+    #pause 0.5
+    #show 1death 5 zorder 14
+    #pause 0.5
 
-                        #"As she laid in her own growing pool of blood surrounded by nothing but the barren land, Lysette could feel death's icy grip on her coming closer and closer until she finally closed her eyes."
+    #"As she laid in her own growing pool of blood surrounded by nothing but the barren land, Lysette could feel death's icy grip on her coming closer and closer until she finally closed her eyes."
 
-                        #stop sound
+    #stop sound
 
-                        #window hide
-                        #scene bg death_scene
-                        #pause 2.0
-                        #return
+    #window hide
+    #scene bg death_scene
+    #pause 2.0
+    #return
 
     label loopingpoint:
         stop sound
@@ -580,8 +544,8 @@ label start:
                 scene black
                 window show
 
-
-                "Lysette impatiently pushed open the castle door and barged in, only to be be greeted with pitch darkness."
+                play sound "castle_door_barge.mp3"
+                "Lysette impatiently pushed open the castle door and barged in, only to be greeted with pitch darkness."
 
                 "It didn't have much detterent on Lysette, who had been through the nightmare forest and had become accustomed to the dark."
 
@@ -597,11 +561,11 @@ label start:
                 play sound "audio/glass_breaking.wav"
                 pause 2.0
 
-                "Lysette quickly gathered herself and got up rubbing her head."
+                "Lysette quickly gathered herself and got up, rubbing her head."
 
-                h "Ouch, what did I bump into? Oohh, that stings"
+                h "Ouch, what did I bump into? Oohh, that stings."
 
-                h "I think I'm bleeding."
+                h_t "I think I'm bleeding."
 
                 g "Hurry, the lich is right beyond this wall."
 
@@ -610,9 +574,11 @@ label start:
                 h "Right. I don't have the luxury to waste time on this."
 
                 window hide
-                play sound "audio/footsteps_in_forest.wav"
+                play sound "audio/walking_floor.mp3"  # CHANGE FOOTSTEPS SOUNDS TO FLOOR STEPS
                 pause 3.0
                 stop sound
+
+                # play sound "opening door again"
                 jump death_ending_1 # deathendings.rpy
 
             "Solemnly gazes ahead and steadily opens the entrance":
@@ -621,16 +587,14 @@ label start:
             "Hesitates because it's rude to barge in":
                 window show
                 h "It's rude to barge into someone's house."
-
                 h "I feel guilty, even if it belongs to a wretched lich."
-
-                g "Nuh-uh. Stop right there. Remember, that lich is the source of this world's calamity."
-
+                
+                #g "Nuh-uh. Stop right there. Remember, that lich is the source of this world's calamity."
+                g "Please don't think that way, child."
+                g "Remember, that lich is the source of this world's calamity."
                 g "If you don't slay it now, your family and loved ones will all die soon."
-
                 g "So stop hesitating and GO IN!"
                 window hide
-
                 jump loop1_enterhallway
 
             "Shivers and takes a deep breath":
@@ -638,22 +602,20 @@ label start:
                 play sound "audio/deep_breathing.mp3"
                 pause 3.0
                 window show
-                h "I can't believe today's the day I slay a lich"
+                #h "I can't believe today's the day I slay a lich"
+                #h "Ohh, I can feel my heart racing"
 
-                h "Ohh, I can feel my heart racing"
+                h "Today is the day I slay a lich."
+                h "I need to calm my heart down."
 
-                g "No need to worry Lysette"
+                g "No need to worry Lysette."
+                g "You have been chosen by the goddess, meaning you're special."
+                g "This trivial task should be nothing to you."
+                g "Although, if you do delay, who knows what will happen to your dearest family and friends."
 
-                g "You have been chosen by the goddess, meaning you're special"
-
-                g "This trivial task should be nothing to you"
-
-                g "Although, if you do delay, who knows what will happen to your dearest family and friends"
-
-                h "Right, I don't have time to waste"
-
+                h "Yes, Your Excellency."
+                h "I don't have time to waste."
                 window hide
-                
                 jump loop1_enterhallway
 
     return

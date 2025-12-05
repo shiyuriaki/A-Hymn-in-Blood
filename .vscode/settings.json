@@ -213,6 +213,12 @@
                 "settings": {
                     "foreground": "#cfc"
                 }
+            },
+            {
+                "scope": "renpy.meta.color.#8a0000",
+                "settings": {
+                    "foreground": "#8a0000"
+                }
             }
         ]
     }
