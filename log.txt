@@ -1,34 +1,139 @@
-2025-12-04 05:49:25 UTC
+2025-12-04 23:22:12 UTC
 Windows-11-10.0.26200-SP0
 Ren'Py 8.4.1.25072401
 
-Early init took 116 ms
-Loading error handling took 76 ms
-Loading script took 743 ms
-Loading save slot metadata took 98 ms
-Loading persistent took 1 ms
-Running init code took 145 ms
-Loading analysis data took 14 ms
-Analyze and compile ATL took 6 ms
-Reloading save slot metadata took 48 ms
-Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
-Dump and make backups took 192 ms
-Cleaning cache took 0 ms
-Making clean stores took 2 ms
-Initial gc took 92 ms
+Early init took 120 ms
+Loading error handling took 92 ms
+Loading script took 698 ms
+Loading save slot metadata took 113 ms
+Loading persistent took 0 ms
+
+File "game/deathendings.rpy", line 61: Line is followed by a block, despite not being a menu choice. Did you forget a colon at the end of the line?
+    "Take out your sword and kill the lich"
+                                           ^
 DPI scale factor: 1.250000
 nvdrs: Loaded, about to disable thread optimizations.
 nvdrs: b"Couldn't load nvlib." (can be ignored)
-Creating interface object took 29 ms
+Interface start took 3664 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 19 ms
+Loading error handling took 51 ms
+Loading script took 619 ms
+Loading save slot metadata took 71 ms
+Loading persistent took 0 ms
+Running init code took 162 ms
+Loading analysis data took 10 ms
+Analyze and compile ATL took 5 ms
+Reloading save slot metadata took 61 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 134 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 78 ms
+DPI scale factor: 1.250000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: b"Couldn't load nvlib." (can be ignored)
+Creating interface object took 1 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 3 ms
+Analyze screens took 21 ms
+Save screen analysis took 27 ms
+Save pyanalysis took 13 ms
+Save bytecode took 6 ms
+Running _start took 1 ms
+Interface start took 2152 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 30 ms
+Loading error handling took 43 ms
+Loading script took 629 ms
+Loading save slot metadata took 91 ms
+Loading persistent took 0 ms
+Running init code took 104 ms
+Loading analysis data took 11 ms
+Analyze and compile ATL took 6 ms
+Reloading save slot metadata took 61 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 134 ms
+Cleaning cache took 0 ms
+Making clean stores took 0 ms
+Initial gc took 109 ms
+DPI scale factor: 1.250000
+Creating interface object took 0 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 2 ms
+Analyze screens took 26 ms
+Save screen analysis took 34 ms
+Save pyanalysis took 0 ms
+Save bytecode took 0 ms
+Running _start took 2 ms
+Interface start took 2210 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 23 ms
+Loading error handling took 45 ms
+Loading script took 617 ms
+Loading save slot metadata took 94 ms
+Loading persistent took 0 ms
+Running init code took 118 ms
+Loading analysis data took 11 ms
+Analyze and compile ATL took 7 ms
+Reloading save slot metadata took 64 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 156 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 119 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
 Init translation took 0 ms
 Cleaning stores took 1 ms
 Load screen analysis took 1 ms
-Analyze screens took 20 ms
-Save screen analysis took 32 ms
-Save pyanalysis took 14 ms
-Save bytecode took 102 ms
+Analyze screens took 27 ms
+Save screen analysis took 36 ms
+Save pyanalysis took 1 ms
+Save bytecode took 0 ms
 Running _start took 2 ms
-Interface start took 3525 ms
+Interface start took 2643 ms
 
 Initializing gl2 renderer:
 primary display bounds: (0, 0, 1920, 1080)
@@ -43,6 +148,587 @@ Maximum texture size: 4096x4096
 Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
 Maximum texture size: 4096x4096
 Cleaning stores took 0 ms
-Load screen analysis took 45 ms
+Load screen analysis took 44 ms
 Analyze screens took 0 ms
-Running _start took 5 ms
+Running _start took 3 ms
+Resetting cache.
+Early init took 47 ms
+Loading error handling took 148 ms
+Loading script took 695 ms
+Loading save slot metadata took 110 ms
+Loading persistent took 0 ms
+Running init code took 114 ms
+Loading analysis data took 25 ms
+Analyze and compile ATL took 6 ms
+Reloading save slot metadata took 60 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 130 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 135 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 2 ms
+Analyze screens took 27 ms
+Save screen analysis took 35 ms
+Save pyanalysis took 0 ms
+Save bytecode took 5 ms
+Running _start took 2 ms
+Interface start took 2656 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 24 ms
+Loading error handling took 37 ms
+Loading script took 563 ms
+Loading save slot metadata took 84 ms
+Loading persistent took 0 ms
+Running init code took 136 ms
+Loading analysis data took 32 ms
+Analyze and compile ATL took 8 ms
+Reloading save slot metadata took 70 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 132 ms
+Cleaning cache took 1 ms
+Making clean stores took 0 ms
+Initial gc took 120 ms
+DPI scale factor: 1.250000
+Creating interface object took 0 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 2 ms
+Analyze screens took 21 ms
+Save screen analysis took 32 ms
+Save pyanalysis took 0 ms
+Save bytecode took 5 ms
+Running _start took 3 ms
+Interface start took 2415 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 27 ms
+Loading error handling took 38 ms
+Loading script took 665 ms
+Loading save slot metadata took 90 ms
+Loading persistent took 0 ms
+Running init code took 111 ms
+Loading analysis data took 29 ms
+Analyze and compile ATL took 8 ms
+Reloading save slot metadata took 59 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 168 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 146 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 2 ms
+Analyze screens took 32 ms
+Save screen analysis took 42 ms
+Save pyanalysis took 0 ms
+Save bytecode took 1 ms
+Running _start took 2 ms
+Interface start took 2467 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 38 ms
+Loading error handling took 41 ms
+Loading script took 476 ms
+Loading save slot metadata took 78 ms
+Loading persistent took 0 ms
+Running init code took 89 ms
+Loading analysis data took 24 ms
+Analyze and compile ATL took 5 ms
+Reloading save slot metadata took 54 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 121 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 106 ms
+DPI scale factor: 1.250000
+Creating interface object took 0 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 1 ms
+Analyze screens took 24 ms
+Save screen analysis took 33 ms
+Save pyanalysis took 0 ms
+Save bytecode took 4 ms
+Running _start took 1 ms
+Interface start took 2443 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 30 ms
+Loading error handling took 37 ms
+Loading script took 472 ms
+Loading save slot metadata took 79 ms
+Loading persistent took 0 ms
+Running init code took 99 ms
+Loading analysis data took 23 ms
+Analyze and compile ATL took 5 ms
+Reloading save slot metadata took 51 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 166 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 129 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
+Init translation took 0 ms
+Cleaning stores took 0 ms
+Load screen analysis took 2 ms
+Analyze screens took 29 ms
+Save screen analysis took 48 ms
+Save pyanalysis took 0 ms
+Save bytecode took 5 ms
+Running _start took 2 ms
+Interface start took 2648 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 33 ms
+Loading error handling took 38 ms
+Loading script took 521 ms
+Loading save slot metadata took 74 ms
+Loading persistent took 0 ms
+Running init code took 97 ms
+Loading analysis data took 22 ms
+Analyze and compile ATL took 5 ms
+Reloading save slot metadata took 52 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 153 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 106 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 2 ms
+Analyze screens took 27 ms
+Save screen analysis took 33 ms
+Save pyanalysis took 0 ms
+Save bytecode took 5 ms
+Running _start took 2 ms
+Interface start took 2554 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 23 ms
+Loading error handling took 33 ms
+Loading script took 430 ms
+Loading save slot metadata took 76 ms
+Loading persistent took 0 ms
+Running init code took 94 ms
+Loading analysis data took 25 ms
+Analyze and compile ATL took 6 ms
+Reloading save slot metadata took 55 ms
+Dump and make backups took 106 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 122 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
+Init translation took 0 ms
+Cleaning stores took 1 ms
+Load screen analysis took 40 ms
+Analyze screens took 2 ms
+Save screen analysis took 0 ms
+Save pyanalysis took 0 ms
+Save bytecode took 0 ms
+Running _start took 2 ms
+Interface start took 2321 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 39 ms
+Loading error handling took 47 ms
+Loading script took 740 ms
+Loading save slot metadata took 79 ms
+Loading persistent took 0 ms
+Running init code took 182 ms
+Loading analysis data took 30 ms
+Analyze and compile ATL took 6 ms
+Reloading save slot metadata took 78 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 133 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 149 ms
+DPI scale factor: 1.250000
+Creating interface object took 0 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 2 ms
+Analyze screens took 29 ms
+Save screen analysis took 40 ms
+Save pyanalysis took 1 ms
+Save bytecode took 4 ms
+Running _start took 2 ms
+Interface start took 2478 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 34 ms
+Loading error handling took 51 ms
+Loading script took 602 ms
+Loading save slot metadata took 82 ms
+Loading persistent took 1 ms
+Running init code took 102 ms
+Loading analysis data took 23 ms
+Analyze and compile ATL took 5 ms
+Reloading save slot metadata took 52 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 139 ms
+Cleaning cache took 0 ms
+Making clean stores took 0 ms
+Initial gc took 113 ms
+DPI scale factor: 1.250000
+Creating interface object took 0 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 2 ms
+Analyze screens took 24 ms
+Save screen analysis took 29 ms
+Save pyanalysis took 0 ms
+Save bytecode took 0 ms
+Running _start took 2 ms
+Interface start took 2411 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 22 ms
+Loading error handling took 44 ms
+Loading script took 650 ms
+Loading save slot metadata took 78 ms
+Loading persistent took 1 ms
+Running init code took 82 ms
+Loading analysis data took 21 ms
+Analyze and compile ATL took 5 ms
+Reloading save slot metadata took 53 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 112 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 105 ms
+DPI scale factor: 1.250000
+Creating interface object took 0 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 2 ms
+Analyze screens took 24 ms
+Save screen analysis took 28 ms
+Save pyanalysis took 0 ms
+Save bytecode took 4 ms
+Running _start took 2 ms
+Interface start took 2470 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 27 ms
+Loading error handling took 40 ms
+Loading script took 482 ms
+Loading save slot metadata took 80 ms
+Loading persistent took 0 ms
+Running init code took 102 ms
+Loading analysis data took 24 ms
+Analyze and compile ATL took 6 ms
+Reloading save slot metadata took 53 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 136 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 111 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
+Init translation took 0 ms
+Cleaning stores took 1 ms
+Load screen analysis took 1 ms
+Analyze screens took 21 ms
+Save screen analysis took 33 ms
+Save pyanalysis took 0 ms
+Save bytecode took 5 ms
+Running _start took 2 ms
+Interface start took 2475 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 38 ms
+Loading error handling took 51 ms
+Loading script took 681 ms
+Loading save slot metadata took 82 ms
+Loading persistent took 0 ms
+Running init code took 106 ms
+Loading analysis data took 33 ms
+Analyze and compile ATL took 6 ms
+Reloading save slot metadata took 59 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 122 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 121 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
+Init translation took 0 ms
+Cleaning stores took 0 ms
+Load screen analysis took 2 ms
+Analyze screens took 23 ms
+Save screen analysis took 37 ms
+Save pyanalysis took 1 ms
+Save bytecode took 4 ms
+Running _start took 2 ms
+Interface start took 2531 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 26 ms
+Loading error handling took 40 ms
+Loading script took 676 ms
+Loading save slot metadata took 86 ms
+Loading persistent took 0 ms
+Running init code took 90 ms
+Loading analysis data took 23 ms
+Analyze and compile ATL took 5 ms
+Reloading save slot metadata took 56 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 127 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 103 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
+Init translation took 0 ms
+Cleaning stores took 1 ms
+Load screen analysis took 1 ms
+Analyze screens took 21 ms
+Save screen analysis took 29 ms
+Save pyanalysis took 0 ms
+Save bytecode took 5 ms
+Running _start took 1 ms
+Interface start took 2290 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 35 ms
+Loading error handling took 46 ms
+Loading script took 608 ms
+Loading save slot metadata took 67 ms
+Loading persistent took 1 ms
+Running init code took 85 ms
+Loading analysis data took 24 ms
+Analyze and compile ATL took 6 ms
+Reloading save slot metadata took 55 ms
+Backing up script files to 'C:\\Users\\gantu\\AppData\\Roaming/RenPy/backups\\YuriGame':
+Dump and make backups took 143 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 104 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
+Init translation took 1 ms
+Cleaning stores took 0 ms
+Load screen analysis took 1 ms
+Analyze screens took 23 ms
+Save screen analysis took 29 ms
+Save pyanalysis took 0 ms
+Save bytecode took 6 ms
+Running _start took 2 ms
+Interface start took 2536 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 25 ms
+Loading error handling took 47 ms
+Loading script took 410 ms
+Loading save slot metadata took 81 ms
+Loading persistent took 0 ms
+Running init code took 105 ms
+Loading analysis data took 30 ms
+Analyze and compile ATL took 8 ms
+Reloading save slot metadata took 57 ms
+Dump and make backups took 107 ms
+Cleaning cache took 1 ms
+Making clean stores took 0 ms
+Initial gc took 123 ms
+DPI scale factor: 1.250000
+Creating interface object took 1 ms
+Init translation took 0 ms
+Cleaning stores took 1 ms
+Load screen analysis took 45 ms
+Analyze screens took 2 ms
+Save screen analysis took 0 ms
+Save pyanalysis took 0 ms
+Save bytecode took 0 ms
+Running _start took 2 ms
+Interface start took 2460 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: 'Intel'
+Renderer: 'Intel(R) Iris(R) Xe Graphics'
+Version: '4.6.0 - Build 32.0.101.5542'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(1920, 991) drawable=(1920, 991)
+Maximum texture size: 4096x4096

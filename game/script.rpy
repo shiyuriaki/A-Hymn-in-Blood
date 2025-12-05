@@ -118,7 +118,7 @@ label start:
     # These display lines of dialogue.
     $ narrator = narrator_3rd
 
-    "In a far faraway world, there once existed a land blessed by the Sun Goddess SUNNY."
+    "In a far faraway world, there once existed a land blessed by the Sun Goddess Solaine."
     "Her presence illuminated all of Yunara and breathed life into the world."
     "Under her reign, the people enjoyed endless harvest and long healthy lives."
     "But then one day, the goddess vanished and with her departure, so did her blessing disappear."
@@ -128,7 +128,7 @@ label start:
     "The world fell into eternal darkness for a millenia to come."
     #transition image
     "In a small tucked away corner of the world was the Village of Solhaven."
-    "They were a group of devoutees worshipping the Goddess SUNNY."
+    "They were a group of devoutees worshipping the Goddess Solaine."
     "Even in the time of darkness, they were still blessed with the sun's warm embrace."
     "The villagers lived in absolute utopia, knowing neither sickness nor misery."
     "But Solhaven had a tradition."
@@ -150,7 +150,7 @@ label start:
     c "The goddess has appointed you as our village's hero."
     c "At the top of the mountain in Castle Lunaris, there lurks a lich."
     c "Its presence greatly threatens the safety of Solhaven."
-    c "Thus, it is destined to be slain as we are the children of the Goddess SUNNY."
+    c "Thus, it is destined to be slain as we are the children of the Goddess Solaine."
     c "You must march up to Castle Lunaris and take down the lich, even at the cost of your life!"
     c "Do you  accept this duty?"
 
@@ -168,36 +168,51 @@ label start:
         scene bg forest with fade 
 
         "With fire burning in her chest, Lysette quickly packed her bags, grabbed her newly acquired sword and set out, determined to save her village."
-        "But her steps slowly came to a halt as color started to drain from her surroundings."
+        "But the moment she stepped outside, her steps slowly came to a halt as color started to drain from her surroundings."
+        "The temperature also drastically dropped and the chill was bone piercing."
+        #"The temperature cooled and Lysette felt cold for the first time in her life."
+        #"The chill was bone piercing and Lysette quickly found herself freezing."
         "The sky was pitch black with no sun to be seen and there was an endless expanse of forest, its boundaries stretching beyond the horizon."
         "It was a stark difference from the Village of Solhaven, where the sky was blue and the sun always shined."
         "Worry quickly settled into Lysette as this was unlike what she had anticipated."
 
-        h "I didn't expect the outside world to be this different... a colorless desolate jungle."
-        h "Not good. I don't know how to navigate through this forest and certainly don't have the luxury to waste time."
-        h "Tsk. What do I do?"
+        h_t "I didn't expect the outside world to be this different... a colorless desolate jungle."
+        h_t "Not good. If I don't navigate through this forest quickly, I will soon freeze to death."
+        #h_t "Not good. I don't know how to navigate through this forest and certainly don't have the luxury to waste time."
+        h "Oh Goddess Solaine. What should I do?"
 
         play sound "audio/goddess_entrance.mp3"
 
         g "I can help you with that."
 
-        "A mature woman's voice rang in Lysette's head, her tone laced with amusement."
+        "A gentle mature woman's voice rang in Lysette's head, reminding her of own mother's voice."
+
+        "It brought a warmth to her that instinctively made Lysette want to rely on her."
+
+        #"A mature woman's voice rang in Lysette's head, her tone laced with amusement."
 
         h "...Who are you?"
 
-        g "Relax child. I was sent by the goddess to help you on your little quest."
+        g "Relax my child. The goddess has heard of your troubles and sent me to help you on your little quest."
+
+        #g "Relax my child. I was sent by the goddess to help you on your little quest."
 
         "Lysette could almost imagine her smiling down at her."
 
-        h_t "She claims the goddess sent her to me."
-        h_t "I would be honored to receive her favor."
-        h_t "But how can I know if she's telling the truth?"
+        h_t "The goddess has heard heard my plea?"
+
+        h_t "Oh I am honored but so ashamed that I have troubled her."
+
+        #h_t "She claims the goddess sent her to me."
+        #h_t "I would be honored to receive her favor."
+        #h_t "But how can I know if she's telling the truth?"
 
         menu:
-            "Trust the voice":
+            "Greet the voice":
                 "Lysette knelt down with her head bowing, greeting the mysterious voice."
 
                 h "I am honored to be in your presence, Your Excellency."
+                h "My name is Lysette Aurindel, the hero chosen by the Village of Solhaven to slay the lych."
                 h "You help is greatly apprecieted as I have never explored outside the village before."
 
                 g "Worry not child. As long as you follow my lead, I guarantee you will meet no accidents."
@@ -213,10 +228,29 @@ label start:
 
                 jump forest_adv
             
-            "Question the voice":
+            "Inquire about the voice":
 
-                h "Please excuse my rudeness, Your Excellency but may I ask for proof that you are the goddess' messenger?"
-                h "The Goddess SUNNY is a sacred being in my heart, thus I need to be sure I'm not being deceived."
+                h "Please excuse my rudeness, Your Excellency."
+
+                h "Even if you know it, allow me to introduce myself."
+
+                h "My name is Lysette Aurindel, the hero chosen by the Village of Solhaven."
+
+                h "May I ask for your name?"
+
+                g "Hmm, sorry about this child but you can only refer to me as Your Excellency for now."
+
+                g "As the Goddess' messenger, I'm afraid I can't disclose the divine name."
+
+                h_t "A great shame"
+
+                h_t "I wonder if she's the goddess' right hand"
+
+                h "I see, Your Excellency."
+
+                h "If if it wouldn't be so rude, may I ask for proof that you are the goddess' messenger?"
+
+                h "The Goddess Solaine is a sacred being in my heart, thus I need to be sure I'm not being deceived."
 
                 g "Hmmm. Provide proof?"
 
@@ -321,12 +355,20 @@ label start:
         stop sound
         hide screen overload_sequence
         scene bg door with fade
-        h "Finally, I'm at the castle."
-        h "This journey certainly was not a short one."
-        
-        g "Then, go in and quickly slay the beast."
+        h "At last, I have arrived at the castle."
+        h "This journey certainly hasn't been a short one."
 
-        g "Remember, don't be swayed by its words."
+        g "You have done well coming this far, my child."
+
+        h "Thank you, Your Excellency."
+
+        g "But don't relax yet, the beast is very close."
+
+        g "You will come face to face with it soon."
+
+        g "Just remember, don't be swayed by its words as the lich is often deceitful and takes advantage of the naivety of kind souls like yourself."
+
+        h "I will keep it in mind."
         
         window hide
 
@@ -357,7 +399,7 @@ label start:
 
                 "Lysette quickly gathered herself and got up rubbing her head."
 
-                h "Ouch, what did I bump into? Ohh, that stings."
+                h "Ouch, what did I bump into? Oohh, that stings"
 
                 h "I think I'm bleeding."
 
@@ -365,7 +407,7 @@ label start:
 
                 g "You must quickly reach her before she flees after the noise you made."
 
-                h "Right. I don't have time to waste on this."
+                h "Right. I don't have the luxury to waste time on this."
 
                 window hide
                 play sound "audio/footsteps_in_forest.wav"

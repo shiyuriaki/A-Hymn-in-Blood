@@ -8,9 +8,9 @@ label forest_adv:
     play sound "audio/footsteps_in_forest.wav"
     #pause 0.3
 
-    show bg forest at fp_step_zoom(1.0, 1.15, 1.1)
+    show bg forest at fp_step_zoom(1.1, 1.35, 1.1)
 
-    show bg forest at fp_step_zoom(1.0, 1.25, 2.1), fp_step_bob 
+    show bg forest at fp_step_zoom(1.4, 1.65, 2.1), fp_step_bob 
 
     show bg forest at fp_step_zoom(1.0, 1.35, 2.5), fp_step_bob 
 
@@ -176,22 +176,41 @@ label forest_adv:
                     return
                   
                 "Keep walking":
-                    h "Unfortunately, I don't have time to help them."
+                    "Despite her desire to help, Lysette determinedly marched forward as the lich was priority."
+                    h "I mourn for your souls and wish to offer a prayer."
+                    h "Oh dear benevolent Goddess Solaine, please offer salvation to these poor lost souls and guide them to their resting place."
+                    h "Let them suffer no more."
+                    h "Alas, I am unable to do more to help."
+                    g "Don't be down child."
+                    g "You are benevolent and the goddess has heard your prayer."
+                    g "Worry not about their suffering."
                     jump forest_ending
                     #hide screen overload_sequence
 
         "Keep walking":
             window show
-            h "Unfortunately, I don't have time to help them."
+            "Despite her desire to help, Lysette determinedly marched forward as the lich was priority."
+            h "I mourn for your souls and wish to offer a prayer."
+            h "Oh dear benevolent Goddess Solaine, please offer salvation to these poor lost souls and guide them to their resting place."
+            h "Let them suffer no more."
+            h "Alas, I am unable to do more to help."
+            g "Don't be down child."
+            g "You are benevolent and the goddess has heard your prayer."
+            g "Worry not about their suffering."
             jump forest_ending
-            #hide screen overload_sequence
+                    #hide screen overload_sequence
            
 
 label forest_ending:
     hide screen overload_sequence
-    show bg forest at fp_step_zoom(1.0, 1.25, 2.1), fp_step_bob
+    #show bg forest at fp_step_zoom(1.0, 1.25, 2.1)
+    show bg forest at fp_step_zoom(1.65, 1.85, 3.4)
     play sound "audio/footsteps_in_forest.wav"
-    h "I can finally see the end of this forest now."
+    #show bg forest at fp_step_zoom(1.4, 1.55, 3.4)
+
+    #show bg forest at fp_step_zoom(1.6, 1.75, 2.7)
+    #show bg forest at fp_step_zoom(1.8, 1.95, 3.0)
+    #h "I can see the end of this forest now."
     jump loopingpoint
 
 

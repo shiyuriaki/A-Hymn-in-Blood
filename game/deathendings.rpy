@@ -22,7 +22,15 @@ label death_ending_1:
     with fade
     pause 2.5 
 
-    h "This hallway is marked with blood"
+    "Lysette entered a long hallway marked with blood and paused in her steps."
+
+    "As she observed the rampage in front, Lysette felt disgust at the perpetrator."
+
+    #h_t "This hallway is marked with blood"
+
+    h_t "That lych must have committed a great massacre."
+
+    h_t "I must hurry before kills more innocents."
 
     play sound "audio/footsteps_in_forest.wav"
     #pause 4.0
@@ -42,6 +50,10 @@ label death_ending_1:
 
     call cutscene_girl_falls
     #call cutscene_girl_falls 
+
+    "Lysette takes a step back, horrified by what had just witnessed."
+
+    "It was a young woman"
 
     g "Don't hesitate now. Deal the final blow while she's incapacitated!"
     
