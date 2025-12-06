@@ -97,7 +97,7 @@ style frame:
 
 screen say(who, what):
     
-    #key "mousedown_4" action ShowMenu("history")
+    key "mousedown_4" action ShowMenu("history")
 
     # TEXTBOX
     window:

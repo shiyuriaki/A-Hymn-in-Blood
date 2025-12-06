@@ -3,8 +3,8 @@
 image ctc_blink:
     "gui/ui_ctc.png"
     zoom 0.05 yalign 0.95 xalign 0.86 #Adjust these numbers to fit your own textbox
-    linear 0.45 xalign 0.857
-    linear 0.35 xalign 0.86
+    linear 0.45 alpha 1.0
+    linear 0.35 alpha 0.5
     repeat
 
 transform vpunch_loop:

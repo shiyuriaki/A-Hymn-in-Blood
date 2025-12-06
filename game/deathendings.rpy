@@ -13,10 +13,16 @@ transform recoil_back:
     linear 0.12 zoom 0.90 yoffset 40   # quick "step back"
     linear 0.20 zoom 1.0 yoffset 0     # ease back to normal
 
+transform cam_step_in(amount=0.02):
+    linear 0.3 zoom (1.0 + amount)
+
 image bg bloody hallway = "images/bg/bloody_hallway.png"
 #image bg vamp_killed = im.Scale("images/bg/killed.png", config.screen_width, config.screen_height)
 ## DEATH ENDING 1
 label death_ending_1:
+    $ cam_z = 1.0
+    camera:
+        zoom cam_z
     window hide
     scene bg bloody hallway at elongated_bg
     with fade
@@ -47,18 +53,33 @@ label death_ending_1:
     pause 4.0
     play music "audio/reitougohan_organ.mp3" fadein 1.0
 
-    call cutscene_girl_falls
+    call cutscene_girl_falls from _call_cutscene_girl_falls
     #call cutscene_girl_falls
     
     #perhaps some mechanics to show taking a step back
     "Lysette takes a step back, entranced despite what lay before her."
     #zoom onto the lich like in enterhallway in the first meeting.
     "The young woman was like a porcelain doll with skin as white as paper and features so delicate they seemed handsculpted by the goddess herself."
+    $ cam_z += 0.04
+    camera:
+        linear 0.3 zoom cam_z
     #"The blood across her across reminded Lysette of a rose, "
     "The stillness in her silhouette drew Lysette in, drawing her attention to the blood sprayed over her body."
+    $ cam_z += 0.04
+    camera:
+        linear 0.3 zoom cam_z
     "It reminded her of a rose, a piece of heaven."
+    $ cam_z += 0.04
+    camera:
+        linear 0.3 zoom cam_z
     "Its beauty so ethereal it made her heart ache."
+    $ cam_z += 0.05
+    camera:
+        linear 0.3 zoom cam_z
     "As even just a simple gaze seemed to sully her otherworldy essence."
+    $ cam_z += 0.06
+    camera:
+        linear 0.3 zoom cam_z
     "Unknowingly, Lysette has come dangerously close to the hung young woman's face, inching closer and closer until--"
     #"It was a beautiful young woman with long ."
     #"Strangely enough, Lysette felt a weird pull towards the young woman, inching closer and closer until--"
@@ -247,6 +268,8 @@ label death_ending_1:
         
         scene deadending1:
             zoom 1.3
+        camera:
+            zoom 1.0
         scene black
         with hpunch
         "The hero sees the world as she knew it being crumpled up like a piece of paper until it completely shatters."

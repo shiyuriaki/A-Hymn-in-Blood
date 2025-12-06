@@ -39,10 +39,10 @@ define gui.about = _p("""
 A visual novel created by BubbleSharks Studio
 
 \nCredits:
-\nWriter, Programming: [AMANDA]
-\nSwingset CG art: [AMANDA'S SIBLING]
-\nCG Art, Programming: [ANNA]
-\nUI, Art: [MOMETA]
+\nWriter, Programming: Riya
+\nSwingset CG art: Riya's sibling
+\nCG Art, Programming: Shiyuriaki
+\nUI, Art: CosmicJellyfish
 \nMusic: {a=https://ontama-m.com/ongaku_c_orgel.html}Ontama{/a}
 \nSFX: {a=https://pixabay.com/}Pixabay{/a}
 
@@ -139,7 +139,7 @@ define config.window_hide_transition = Dissolve(.2)
 ## Controls the default text speed. The default, 0, is infinite, while any other
 ## number is the number of characters per second to type out.
 
-default preferences.text_cps = 0
+default preferences.text_cps = 145
 
 
 ## The default auto-forward delay. Larger numbers lead to longer waits, with 0
@@ -149,7 +149,7 @@ default preferences.afm_time = 15
 
 ## Toggles Rollback (If player is allowed to go back past dialogue)
 ## Default: False
-define config.rollback_enabled = True
+define config.rollback_enabled = False
 
 ## Save directory ##############################################################
 ##
