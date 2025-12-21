@@ -93,7 +93,8 @@ label death_ending_1:
 
     h_t "I hadn't even spoked to her yet and I have already been ensnared by her trap."
 
-    "Suddenly, the lich showed signs of waking up, her eyelids twitching"
+    "Suddenly, the lich's eyelids twitching, showing signs of waking."
+
     
     menu(time=3.0, timeout="too_slow"):
         "Take out your sword and kill the lich":

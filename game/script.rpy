@@ -289,7 +289,7 @@ label start:
                         h "I simply adore the goddess so much."
                         h "But I believe you and in the goddess' grace."
                         h "I hope you accept my dearest apologies and please lend me your wisdom on this journey."
-
+                        #fix this
                         g "Apologies accepted. But next time, your insolence won't be forgiven."
                         g "Now, go forward and don't stop once you start walking."
 
